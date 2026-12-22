@@ -51,3 +51,8 @@ if (contacto.length) {
 if (config.firebase) {
   document.querySelector('#legal-likes').hidden = false;
 }
+if (config.formularioVinilos && config.correo) {
+  const p = document.querySelector('#legal-historias');
+  p.querySelector('.correo').innerHTML = `<a href="mailto:${esc(config.correo)}">${esc(config.correo)}</a>`;
+  p.hidden = false;
+}

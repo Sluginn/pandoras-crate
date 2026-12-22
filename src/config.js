@@ -8,7 +8,7 @@ export const config = {
   formulario: 'https://tally.so/r/BEBXqQ',
 
   // Segundo formulario de Tally, para recomendar vinilos. Vacío: la sección no se muestra
-  formularioVinilos: '',
+  formularioVinilos: 'https://tally.so/r/RWLzkP',
 
   // ID del proyecto de Firebase, para los likes y la tier list. Vacío: no se muestran. Ej.: 'pandoras-crate-1a2b3'
   firebase: 'pandoras-crate',
