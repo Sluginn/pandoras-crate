@@ -175,7 +175,8 @@
     "agotado": true,
     "notaCompra": null,
     "tono": "#172a4f",
-    "trasera": null
+    "trasera": null,
+    "numCaras": 2
   },
   {
     "id": "primer-dia-de-clases",
@@ -926,7 +927,8 @@
     "agotado": false,
     "notaCompra": null,
     "tono": "#4f2117",
-    "trasera": null
+    "trasera": null,
+    "numCaras": 4
   },
   {
     "id": "sempre-cor",

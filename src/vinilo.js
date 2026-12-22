@@ -52,7 +52,7 @@ function contraportada(disco) {
 
 /** Funda completa en 3D: delante, detrás, cantos y el disco asomando con sus dos caras. */
 export function vinilo3d(disco, i) {
-  const [a = '', b = ''] = disco.caras.map((c) => c.lado || '');
+  const [a = '', b = ''] = disco.numCaras ? ['A', 'B'] : disco.caras.map((c) => c.lado || '');
   return `<div class="bloque" style="--tono:${esc(disco.tono || '#2b0910')}">
     <div class="disco3d">${vinilo(disco, i, a)}${vinilo(disco, i, b, disco.fotoViniloB || disco.fotoVinilo)}</div>
     <div class="lado delante">${funda(disco, i)}</div>

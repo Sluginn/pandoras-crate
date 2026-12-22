@@ -31,6 +31,7 @@ Copia un bloque de `vinilos.json` y cambia sus datos:
 - `trasera` (opcional): foto de la contraportada, `"./portadas/id-detras.jpg"`. Sin ella se dibuja una con el tracklist.
 - `fotoViniloB` (opcional): foto de la otra cara del disco.
 - `tono`: color del lomo y de la contraportada provisional.
+- `numCaras` (opcional): cuántas caras tiene, mientras no se sepa qué canciones van en cada una.
 - `caras`: una entrada por cara. Si no sabes el reparto, una sola con `"lado": null`.
 - `agotado`: `true` cambia el botón de compra.
 - `busqueda` (opcional): texto para buscar en Spotify, YouTube y Apple Music en lugar del artista.

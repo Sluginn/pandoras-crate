@@ -11,6 +11,14 @@ export function crearFicha(discos, pedir) {
   let cara = 0;
   let giro = null;
 
+  /** "1 disco, 2 caras". Vacío si aún no se sabe cuántas caras tiene. */
+  const formato = (d) => {
+    const caras = d.numCaras || (d.caras[0]?.lado ? d.caras.length : 0);
+    if (!caras) return '';
+    const total = Math.ceil(caras / 2);
+    return `${total} ${total === 1 ? 'disco' : 'discos'}, ${caras} caras`;
+  };
+
   const pistasHTML = (d) => {
     const lado = d.caras[cara];
     if (!lado) return '<p class="pendiente">Estamos comprobando el tracklist de este disco.</p>';
@@ -37,7 +45,7 @@ export function crearFicha(discos, pedir) {
       <div class="datos">
         <h2 id="ficha-titulo">${esc(d.titulo)}</h2>
         <p class="quien">${esc(d.artista)}</p>
-        ${d.anio ? `<p>Edición en vinilo de ${esc(d.anio)}</p>` : ''}
+        ${d.anio ? `<p>Edición en vinilo de ${esc(d.anio)}${formato(d) && `<br>${formato(d)}`}</p>` : ''}
         <div class="acciones">
           ${compra ? `<a class="boton${d.agotado ? ' suave' : ''}" href="${esc(compra.url)}" target="_blank" rel="noopener${compra.afiliado ? ' sponsored' : ''}">${d.agotado ? 'Agotado en' : 'Comprar en'} ${esc(compra.tienda)}</a>` : ''}
           ${d.discogs ? `<a class="boton suave" href="${esc(d.discogs)}" target="_blank" rel="noopener">Ver en Discogs</a>` : ''}
