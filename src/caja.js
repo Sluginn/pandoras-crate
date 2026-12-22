@@ -101,10 +101,16 @@ export function crearCaja(discos, abrirFicha) {
   new ResizeObserver(pintar).observe(lista);
   pintar();
 
-  // Al entrar, la tapa se levanta y los discos asoman.
+  // Al llegar a ella, la tapa se levanta y los discos asoman.
   if (!sinMovimiento()) {
-    gsap.from('.portada .tapa', { rotateX: 0, y: '118%', duration: 1.3, ease: 'power3.inOut', delay: 0.15 });
-    gsap.from('#pila', { y: '32%', duration: 1.1, ease: 'back.out(1.3)', delay: 0.75 });
-    gsap.from('.portada .luz', { opacity: 0, scaleY: 0.3, duration: 1.2, ease: 'power2.out', delay: 0.6 });
+    const entrada = gsap.timeline({ paused: true })
+      .from('.portada .tapa', { rotateX: 0, y: '118%', duration: 1.3, ease: 'power3.inOut' }, 0)
+      .from('.portada .luz', { opacity: 0, scaleY: 0.3, duration: 1.2, ease: 'power2.out' }, 0.45)
+      .from('#pila', { y: '32%', duration: 1.1, ease: 'back.out(1.3)' }, 0.6);
+    new IntersectionObserver(([e], vigia) => {
+      if (!e.isIntersecting) return;
+      vigia.disconnect();
+      entrada.play();
+    }, { threshold: 0.35 }).observe(document.querySelector('.portada .mueble'));
   }
 }

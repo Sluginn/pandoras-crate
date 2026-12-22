@@ -6,25 +6,36 @@
 <meta name="claude:search" content="Catálogo interactivo de vinilos con forma de caja de discos. Se pasan las fundas arrastrando, se saca un disco al azar y cada uno abre su ficha con el vinilo girando, tracklist por cara y enlaces de compra. Incluye formulario para pedir canciones. Colores granate, rosa y lima.">
 <meta name="description" content="La caja de vinilos detrás de las peticiones musicales de TikTok. Rebusca, saca un disco al azar y pide tu canción.">
 <meta property="og:title" content="Pandora's Crate">
-<meta property="og:description" content="Rebusca en la caja, saca un disco al azar y pide tu canción.">
+<meta property="og:description" content="Abre la Caja de Pandora, saca un disco al azar y pide tu canción.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#4a0d18">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2317090c'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23d9f24b'/%3E%3Ccircle cx='16' cy='16' r='1.5' fill='%2317090c'/%3E%3C/svg%3E">
 </head>
 <body>
 <header>
-  <a class="marca" href="#caja">Pandora's Crate</a>
+  <a class="marca" href="#misterio">Pandora's Crate</a>
   <nav><a href="#catalogo">Catálogo</a><a href="#pedir">Pedir<span> canción</span></a><a data-tiktok hidden>TikTok</a></nav>
 </header>
 
 <main>
+  <section id="misterio">
+    <h1>Dicen que no hay que abrirla.</h1>
+    <div class="cofre" aria-hidden="true">
+      <svg class="rayos" viewBox="0 0 600 600" preserveAspectRatio="none"><path fill="url(#rayo)" d="M200 600 0 90 90 40 260 600zM240 600 170 0 290 0 330 600zM290 600 350 0 460 20 380 600zM340 600 520 60 600 130 420 600z"/></svg>
+      <div class="cuerpo"><i></i><i><b>Pandora's Crate</b></i><i></i></div>
+      <div class="cierre"></div>
+    </div>
+    <p>Dentro hay una canción. No sabrás cuál es hasta que sea tarde.</p>
+    <button class="boton" type="button" id="abrir-pandora">Abrirla de todos modos</button>
+    <a href="#catalogo">Prefiero ver los vinilos sin abrirla</a>
+  </section>
+
   <section id="caja" class="portada">
     <div class="texto">
-      <h1>Abre la caja. Ya no hay vuelta atrás.</h1>
-      <p>Estos son los vinilos de los que salen las canciones que me pedís en TikTok. Pasa las fundas con el dedo o abre la Caja de Pandora y descubre una canción al azar.</p>
+      <h2>O mete la mano y rebusca</h2>
+      <p>Estos son los vinilos de los que salen las canciones que me pedís en TikTok. Pasa las fundas con el dedo y saca la que quieras.</p>
       <div class="mandos">
-        <button class="boton" type="button" id="abrir-pandora">Caja de Pandora</button>
-        <button class="boton suave" type="button" id="azar">Disco al azar</button>
+        <button class="boton" type="button" id="azar">Disco al azar</button>
         <a class="boton suave" href="#pedir">Pedir una canción</a>
       </div>
     </div>
@@ -84,7 +95,7 @@
     <div>
       <h2>¿Falta tu vinilo favorito?</h2>
       <p>No dudes en recomendármelo.</p>
-      <p>Tu historia solo saldrá en un vídeo si marcas la casilla. <a href="#legal">Cómo uso tus datos</a>.</p>
+      <p><strong>Si me cuentas tu historia, aceptas que la use en un vídeo de TikTok</strong>, con tu usuario si lo pones. ¿Prefieres que no salga? Deja esa pregunta vacía y recomienda solo el vinilo. <a href="#legal">Cómo uso tus datos</a>.</p>
     </div>
   </section>
 </main>
@@ -97,7 +108,7 @@
     <p id="legal-datos">Esta web no usa cookies ni guarda datos tuyos.</p>
     <p id="legal-likes" hidden>Los likes son anónimos y no hacen falta cuentas. Solo se suma uno a un contador público alojado en Firebase, de Google; no guardo quién lo da. Tu navegador recuerda tus likes para no repetirlos, y puedes borrarlos quitando el corazón o limpiando los datos de la web. Para mostrar y sumar los likes, tu navegador se conecta a Google, que recibe tu dirección IP. Más información en la <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">privacidad de Firebase</a>.</p>
     <p>Los fragmentos de canciones son cortesía de iTunes y suenan directamente desde los servidores de Apple, que recibe tu dirección IP al reproducirlos. La web no guarda copias.</p>
-    <p id="legal-historias" hidden>Al recomendar un vinilo puedes contarme por qué es especial para ti. Solo usaré tu historia y tu usuario en un vídeo de TikTok si marcas la casilla de permiso. Es voluntaria y puedes recomendar sin marcarla. Si cambias de idea, escríbeme a <span class="correo"></span>: dejaré de usar tu historia, borraré tus datos y retiraré el vídeo si ya está publicado.</p>
+    <p id="legal-historias" hidden>Al recomendar un vinilo puedes contarme por qué es especial para ti. Es voluntario. Si envías tu historia, aceptas que la use en un vídeo de TikTok, con tu usuario si lo has puesto. Puedes escribirme a <span class="correo"></span> cuando quieras para pedirme que borre tus datos o que no use tu historia, y lo miraré caso por caso. No puedo asegurarte que retire un vídeo ya publicado. Nada de esto limita los derechos que te da la ley de protección de datos.</p>
     <p id="legal-contacto" hidden></p>
   </div>
 </footer>

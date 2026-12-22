@@ -109,4 +109,5 @@ export function crearPandora(discos, pedir) {
   });
   dialogo.addEventListener('close', () => { linea?.kill(); callar(); });
   document.querySelector('#abrir-pandora').addEventListener('click', abrir);
+  document.querySelector('.cofre').addEventListener('click', abrir);
 }
