@@ -1,8 +1,10 @@
 # Publica la web en GitHub Pages.
-# De momento se lanza a mano: pestaña Actions > Publicar web > Run workflow.
+# Se publica sola con cada cambio en main. También a mano: Actions > Publicar web.
 name: Publicar web
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
