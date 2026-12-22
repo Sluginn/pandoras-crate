@@ -1,0 +1,17 @@
+// Todo lo que hay que cambiar a mano está aquí.
+// Deja '' en lo que aún no tengas: la web se adapta sola.
+export const config = {
+  // Usuario de TikTok sin la @. Ej.: 'pandorascrate'
+  tiktok: '',
+
+  // Enlace del formulario de Tally. Ej.: 'https://tally.so/r/abc123'
+  formulario: '',
+
+  // ID de Amazon Afiliados. Ej.: 'pandoras-21'
+  // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.
+  amazonId: '',
+
+  // Datos del aviso legal
+  titular: '',
+  correo: '',
+};

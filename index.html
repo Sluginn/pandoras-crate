@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Pandora's Crate</title>
+<meta name="claude:search" content="Catálogo interactivo de vinilos con forma de caja de discos. Se pasan las fundas arrastrando, se saca un disco al azar y cada uno abre su ficha con el vinilo girando, tracklist por cara y enlaces de compra. Incluye formulario para pedir canciones. Colores granate, rosa y lima.">
+<meta name="description" content="La caja de vinilos detrás de las peticiones musicales de TikTok. Rebusca, saca un disco al azar y pide tu canción.">
+<meta property="og:title" content="Pandora's Crate">
+<meta property="og:description" content="Rebusca en la caja, saca un disco al azar y pide tu canción.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4a0d18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2317090c'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23d9f24b'/%3E%3Ccircle cx='16' cy='16' r='1.5' fill='%2317090c'/%3E%3C/svg%3E">
+</head>
+<body>
+<header>
+  <a class="marca" href="#caja">Pandora's Crate</a>
+  <nav><a href="#catalogo">Catálogo</a><a href="#pedir">Pedir canción</a><a data-tiktok hidden>TikTok</a></nav>
+</header>
+
+<main>
+  <section id="caja" class="portada">
+    <div class="texto">
+      <h1>Abre la caja. Ya no hay vuelta atrás.</h1>
+      <p>Estos son los vinilos de los que salen las canciones que me pedís en TikTok. Pasa las fundas con el dedo o deja que elija la caja.</p>
+      <div class="mandos">
+        <button class="boton" type="button" id="azar">Disco al azar</button>
+        <a class="boton suave" href="#pedir">Pedir una canción</a>
+      </div>
+    </div>
+    <div class="mueble">
+      <svg class="luz" viewBox="0 0 600 600" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="rayo" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#d9f24b" stop-opacity="1"/><stop offset=".45" stop-color="#f7b7b2" stop-opacity=".55"/><stop offset="1" stop-color="#f7b7b2" stop-opacity="0"/></linearGradient></defs>
+        <path fill="url(#rayo)" d="M120 600 0 90 90 40 230 600zM210 600 170 0 290 0 320 600zM300 600 350 0 460 20 400 600zM380 600 520 60 600 130 480 600z"/>
+      </svg>
+      <div class="tapa" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="hueco" aria-hidden="true"></div>
+      <div id="pila" tabindex="0" role="group" aria-label="Caja de vinilos. Flechas para pasar, Intro para sacar el disco."></div>
+      <div class="frente" aria-hidden="true"><i></i><i><b>Pandora's Crate</b></i><i></i></div>
+    </div>
+    <div class="pie">
+      <button type="button" id="anterior" aria-label="Disco anterior"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+      <button type="button" id="sacar"><span id="actual" aria-live="polite"></span><em>Sacar de la caja</em></button>
+      <button type="button" id="siguiente" aria-label="Disco siguiente"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
+    </div>
+  </section>
+
+  <section id="catalogo">
+    <div class="cabecera">
+      <h2>Todo lo que hay dentro</h2>
+      <label for="buscar">Buscar disco, artista o canción<input id="buscar" type="search" autocomplete="off"></label>
+      <div id="filtros" role="group" aria-label="Filtrar por artista"></div>
+    </div>
+    <ul id="rejilla"></ul>
+    <p id="vacio" hidden>Ese disco no está en la caja. <a href="#pedir">Pídelo</a> y a lo mejor acaba dentro.</p>
+  </section>
+
+  <section id="pedir">
+    <div>
+      <h2>¿Qué canción pongo?</h2>
+      <p id="guia">Escribe tu petición, cópiala y déjala en los comentarios de cualquier vídeo.</p>
+      <a class="boton" data-tiktok hidden>Ir a TikTok</a>
+    </div>
+    <form id="peticion">
+      <label for="cancion">Canción<input id="cancion" name="cancion" required maxlength="80" autocomplete="off"></label>
+      <label for="artista">Artista<input id="artista" name="artista" required maxlength="80" autocomplete="off"></label>
+      <button class="boton">Copiar petición</button>
+      <p id="aviso" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer id="legal">
+  <h2>Aviso legal</h2>
+  <div>
+    <p id="legal-compra">Los enlaces de compra llevan a tiendas externas y no me dan ninguna comisión. Precio, stock y envío dependen de cada tienda.</p>
+    <p>Las carátulas, los títulos y las marcas pertenecen a sus artistas y discográficas. Aparecen solo para identificar cada disco. Si eres titular de alguna y quieres que la retire, escríbeme y lo hago.</p>
+    <p>Esta web no usa cookies ni guarda datos tuyos.</p>
+    <p id="legal-contacto" hidden></p>
+  </div>
+</footer>
+
+<dialog id="ficha" aria-labelledby="ficha-titulo">
+  <button type="button" id="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <div id="ficha-cuerpo"></div>
+</dialog>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

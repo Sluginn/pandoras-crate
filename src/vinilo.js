@@ -1,0 +1,35 @@
+import { esc } from './util.js';
+
+// Colores de las fundas provisionales: [fondo, tinta, forma]
+const TINTAS = [
+  ['#e8452c', '#2b0910', '#f7b7b2'],
+  ['#f7b7b2', '#5a0f1c', '#e8452c'],
+  ['#d9f24b', '#2b0910', '#8fae12'],
+  ['#8c1c30', '#f7d9d2', '#e8452c'],
+  ['#f4ece4', '#8c1c30', '#f7b7b2'],
+  ['#f08a24', '#2b0910', '#f7d9d2'],
+  ['#3d6f8e', '#f4ece4', '#d9f24b'],
+];
+
+/** Funda: la carátula real si existe; si no, un diseño propio con el título. */
+export function funda(disco, i) {
+  const [fondo, tinta, forma] = TINTAS[i % TINTAS.length];
+  const largo = Math.max(...disco.titulo.split(' ').map((p) => p.length));
+  const cuerpo = Math.min(17, 92 / Math.max(largo, 5), disco.titulo.length > 28 ? 10.5 : 17);
+  const imagen = disco.portada
+    ? `<img src="${esc(disco.portada)}" alt="" draggable="false" loading="lazy" onerror="this.remove()">`
+    : '';
+  return `<div class="funda" style="--fondo:${fondo};--tinta:${tinta};--forma:${forma};--cuerpo:${cuerpo.toFixed(1)}cqw;--giro:${i * 47}deg">
+    <i class="forma f${i % 3}"></i>
+    <b>${esc(disco.titulo)}</b><small>${esc(disco.artista)}</small>${imagen}
+  </div>`;
+}
+
+/** Disco: el brillo queda quieto y solo gira la galleta, como en un plato real. */
+export function vinilo(disco, i, cara = 'A') {
+  const [fondo, tinta] = TINTAS[i % TINTAS.length];
+  return `<div class="disco" style="--fondo:${fondo};--tinta:${tinta};--vinilo:${esc(disco.colorVinilo || '#17090c')}">
+    <div class="gira"><div class="galleta"><span>${esc(disco.artista)}</span><b class="cara">${esc(cara)}</b></div></div>
+    <i class="brillo"></i>
+  </div>`;
+}
