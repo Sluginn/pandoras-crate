@@ -1,16 +1,18 @@
 import { config } from './config.js';
 import { esc, sinMovimiento } from './util.js';
 
-/** Formulario de Tally. Los campos ocultos "cancion" y "artista" lo rellenan solo. */
-function crearMarco(datos = {}) {
-  const url = new URL(config.formulario);
+const TITULO = 'Formulario para pedir una canción';
+
+/** Incrusta un formulario de Tally. "datos" rellena sus campos ocultos. */
+function crearMarco(formulario, titulo, datos = {}) {
+  const url = new URL(formulario);
   url.pathname = url.pathname.replace('/r/', '/embed/');
   const opciones = { transparentBackground: 1, hideTitle: 1, alignLeft: 1, ...datos };
   // encodeURIComponent y no searchParams: así los espacios van como %20 y no como +
   url.search = Object.entries(opciones).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
   const marco = document.createElement('iframe');
   marco.src = url.href;
-  marco.title = 'Formulario para pedir una canción';
+  marco.title = titulo;
   marco.loading = 'lazy';
   return marco;
 }
@@ -23,7 +25,7 @@ export function crearPeticiones() {
   let marco = null;
 
   if (config.formulario) {
-    marco = crearMarco();
+    marco = crearMarco(config.formulario, TITULO);
     forma.replaceWith(marco);
     document.querySelector('#guia').textContent = 'Rellena el formulario y me llega tu petición.';
   }
@@ -43,7 +45,7 @@ export function crearPeticiones() {
   return function pedir(cancion, artista) {
     if (marco) {
       // Un marco nuevo en vez de cambiar su src: así el botón Atrás no se atasca
-      const nuevo = crearMarco({ cancion, artista });
+      const nuevo = crearMarco(config.formulario, TITULO, { cancion, artista });
       marco.replaceWith(nuevo);
       marco = nuevo;
     } else {
@@ -54,4 +56,12 @@ export function crearPeticiones() {
     elegida.hidden = false;
     document.querySelector('#pedir').scrollIntoView({ behavior: sinMovimiento() ? 'auto' : 'smooth' });
   };
+}
+
+/** Sección para recomendar vinilos. Oculta hasta que haya formulario. */
+export function crearRecomendaciones() {
+  if (!config.formularioVinilos) return;
+  const seccion = document.querySelector('#recomendar');
+  seccion.append(crearMarco(config.formularioVinilos, 'Formulario para recomendar un vinilo'));
+  seccion.hidden = false;
 }

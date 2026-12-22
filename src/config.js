@@ -7,6 +7,9 @@ export const config = {
   // Enlace del formulario de Tally. Ej.: 'https://tally.so/r/abc123'
   formulario: 'https://tally.so/r/BEBXqQ',
 
+  // Segundo formulario de Tally, para recomendar vinilos. Vacío: la sección no se muestra
+  formularioVinilos: '',
+
   // ID de Amazon Afiliados. Ej.: 'pandoras-21'
   // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.
   amazonId: 'pandorascrate-21',

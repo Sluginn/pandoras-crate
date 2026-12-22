@@ -2,13 +2,15 @@ import '@fontsource/caprasimo/latin.css';
 import '@fontsource/caprasimo/latin-ext.css';
 import '@fontsource-variable/instrument-sans';
 import './estilos.css';
+import deseos from './datos/deseos.json';
 import discos from './datos/vinilos.json';
 import { config } from './config.js';
 import { crearCaja } from './caja.js';
 import { crearCatalogo } from './catalogo.js';
+import { crearDeseos } from './deseos.js';
 import { crearFicha } from './ficha.js';
 import { crearPandora } from './pandora.js';
-import { crearPeticiones } from './peticiones.js';
+import { crearPeticiones, crearRecomendaciones } from './peticiones.js';
 import { esc } from './util.js';
 
 crearCatalogo(discos);
@@ -16,6 +18,8 @@ const pedir = crearPeticiones();
 const abrirFicha = crearFicha(discos, pedir);
 crearCaja(discos, abrirFicha);
 crearPandora(discos, pedir);
+crearDeseos(deseos);
+crearRecomendaciones();
 
 document.querySelectorAll('[data-tiktok]').forEach((a) => {
   if (!config.tiktok) return;
@@ -29,7 +33,7 @@ if (config.amazonId) {
 }
 if (config.formulario) {
   document.querySelector('#legal-datos').innerHTML =
-    'Esta web no usa cookies propias. El formulario de peticiones es de <a href="https://tally.so/help/privacy-policy" target="_blank" rel="noopener">Tally</a>: lo que escribas ahí se guarda en su servicio y solo lo uso para elegir canciones. Si quieres que borre tu petición, escríbeme.';
+    'Esta web no usa cookies propias. Los formularios son de <a href="https://tally.so/help/privacy-policy" target="_blank" rel="noopener">Tally</a>: lo que escribas ahí se guarda en su servicio y solo lo uso para elegir canciones y vinilos. Si quieres que borre algo tuyo, escríbeme.';
 }
 const contacto = [
   config.titular && `Titular de la web: ${esc(config.titular)}.`,

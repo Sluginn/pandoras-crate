@@ -17,6 +17,7 @@ npm run build    # genera la web final en dist/
 | TikTok, Tally, Amazon, datos legales | `src/config.js` |
 | Discos | `src/datos/vinilos.json` |
 | Vídeos de TikTok | `src/datos/videos.json` |
+| Futuras compras | `src/datos/deseos.json` |
 | Carátulas | `public/portadas/` |
 | Colores y diseño | `src/estilos.css` |
 
@@ -55,6 +56,11 @@ Añade un bloque a `src/datos/videos.json`:
 `disco` es el `id` del vinilo y `cancion` el título tal como sale en `vinilos.json`. La canción enlaza a su vídeo y no se
 puede volver a pedir hasta pasados `diasSinRepetir` días (`src/config.js`). Si hay un error, la web no se publica y se queda
 la versión anterior; el motivo sale en la pestaña Actions.
+
+## Futuras compras
+
+Cada vinilo de `src/datos/deseos.json` lleva `titulo` y `artista`, y si quieres `portada` y `enlace`. Con la lista vacía,
+la sección no sale. La de recomendar vinilos tampoco, hasta poner `formularioVinilos` en `src/config.js`.
 
 ## Tally
 
