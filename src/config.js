@@ -11,7 +11,7 @@ export const config = {
   formularioVinilos: '',
 
   // ID del proyecto de Firebase, para los likes y la tier list. Vacío: no se muestran. Ej.: 'pandoras-crate-1a2b3'
-  firebase: '',
+  firebase: 'pandoras-crate',
 
   // ID de Amazon Afiliados. Ej.: 'pandoras-21'
   // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.
