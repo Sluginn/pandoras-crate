@@ -13,5 +13,5 @@ export const config = {
 
   // Datos del aviso legal
   titular: '',
-  correo: '',
+  correo: 'pandorascratesupport@gmail.com',
 };
