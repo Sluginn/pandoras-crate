@@ -25,6 +25,9 @@ export const config = {
   // Posición inicial del control de volumen, de 0 a 1. Después manda lo que elija cada persona
   volumen: 0.5,
 
+  // PRUEBA: música de Spotify mientras se navega. false: no aparece
+  musica: true,
+
   // ID de Amazon Afiliados. Ej.: 'pandoras-21'
   // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.
   amazonId: 'pandorascrate-21',

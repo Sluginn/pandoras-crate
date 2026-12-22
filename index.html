@@ -109,10 +109,36 @@
     <p id="legal-datos">Esta web no usa cookies ni guarda datos tuyos.</p>
     <p id="legal-likes" hidden>Los likes son anónimos y no hacen falta cuentas. Solo se suma uno a un contador público alojado en Firebase, de Google; no guardo quién lo da. Tu navegador recuerda tus likes para no repetirlos, y puedes borrarlos quitando el corazón o limpiando los datos de la web. Para mostrar y sumar los likes, tu navegador se conecta a Google, que recibe tu dirección IP. Más información en la <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">privacidad de Firebase</a>.</p>
     <p>Los fragmentos de canciones son cortesía de iTunes y suenan directamente desde los servidores de Apple, que recibe tu dirección IP al reproducirlos. La web no guarda copias.</p>
+    <p id="legal-musica" hidden>La música mientras navegas es opcional y usa el reproductor de Spotify. No se carga hasta que pulsas «Poner música»: entonces Spotify recibe tu dirección IP, puede usar cookies y sabe que escuchas desde esta web. Más información en su <a href="https://www.spotify.com/es/legal/privacy-policy/" target="_blank" rel="noopener">política de privacidad</a>.</p>
     <p id="legal-historias" hidden>Al recomendar un vinilo puedes contarme por qué es especial para ti. Es voluntario. Si envías tu historia, aceptas que la use en un vídeo de TikTok, con tu usuario si lo has puesto. Puedes escribirme a <span class="correo"></span> cuando quieras para pedirme que borre tus datos o que no use tu historia, y lo miraré caso por caso. No puedo asegurarte que retire un vídeo ya publicado. Nada de esto limita los derechos que te da la ley de protección de datos.</p>
     <p id="legal-contacto" hidden></p>
   </div>
 </footer>
+
+<aside id="musica" aria-label="Música mientras navegas" hidden>
+  <button type="button" id="abrir-musica"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>Música</button>
+  <div class="panel" hidden>
+    <button type="button" class="quitar" aria-label="Quitar la música"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <form>
+      <b>Música mientras navegas</b>
+      <label>¿Qué pongo?<select name="que"><option value="">Sorpréndeme con cualquiera</option></select></label>
+      <fieldset class="orden" hidden>
+        <legend>¿Cómo?</legend>
+        <label><input type="radio" name="orden" value="album" checked>En orden</label>
+        <label><input type="radio" name="orden" value="azar">Aleatorio</label>
+      </fieldset>
+      <button class="boton" type="submit">Poner música</button>
+      <p class="fallo" hidden>Spotify no responde. Puede que un bloqueador lo impida.</p>
+      <p>Suena con Spotify, que puede usar cookies. Sin iniciar sesión solo pone un trozo de cada canción.</p>
+    </form>
+    <div class="suena" hidden>
+      <p class="ahora"></p>
+      <div class="marco"></div>
+      <p class="aviso" role="status" hidden></p>
+      <div class="opciones"><button type="button" class="siguiente">Siguiente</button><button type="button" class="cambiar">Cambiar</button></div>
+    </div>
+  </div>
+</aside>
 
 <dialog id="ficha" aria-labelledby="ficha-titulo">
   <button type="button" id="cerrar" class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>

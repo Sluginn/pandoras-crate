@@ -105,9 +105,15 @@ El formulario debe tener dos campos ocultos, `cancion` y `artista`, puestos como
 
 ## Próximas compras: fichas y canciones
 
-- Cada vinilo de `src/datos/deseos.json` tiene su ficha y su enlace (`#su-id`). Las canciones salen del campo `itunes` (el número del álbum en Apple Music): después de añadir uno, ejecuta `node herramientas/fragmentos.js`.
+- Cada vinilo de `src/datos/deseos.json` tiene su ficha y su enlace (`#su-id`). Las canciones salen del campo `itunes` (el número del álbum en Apple Music): después de añadir uno, ejecuta `node herramientas/fragmentos.js`. Si el vinilo trae canciones que no están en el álbum digital, van en `extras`, y `caras` dice cuántas lleva cada lado.
 - Cuando lo compres, pásalo a `vinilos.json` con el mismo `id` y quítalo de `deseos.json`: el enlace seguirá siendo el mismo.
 
 ## Sonido del cofre
 
 `src/efectos.js` lo genera con Web Audio (golpes, cerradura, bisagra y campanas), sin grabaciones de nadie. Sigue al control de volumen y a «Quitar sonido».
+
+## Música mientras navegas (prueba)
+
+- `src/reproductor.js` usa el reproductor oficial de Spotify. Se quita entero con `musica: false` en `src/config.js`.
+- El campo `spotify` de cada disco es su álbum (o álbumes) en Spotify; en una canción, su tema suelto. Después de cambiarlo: `node herramientas/spotify.js`. Manda el tracklist del vinilo: lo que no esté en Spotify se salta.
+- Spotify no deja controlar el volumen desde la web ni quitar su reproductor de la vista, y sin iniciar sesión solo suena un trozo de cada canción.

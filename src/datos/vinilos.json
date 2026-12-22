@@ -6,6 +6,10 @@
     "anio": 2026,
     "colorVinilo": null,
     "portada": "./portadas/el-vendedor-de-rosas.jpg",
+    "spotify": [
+      "0BfyrvKdq69jR1HuHEn6cR",
+      "3Ncm7dO1yiziwMiIy2NOkd"
+    ],
     "compra": "https://cuatronueve49.com/products/vinilo-vendedor-de-rosas?variant=66768288579933",
     "discogs": null,
     "caras": [
@@ -78,12 +82,12 @@
           },
           {
             "titulo": "ENAMORAO DE UNA SICARIA (bonus track)",
-            "duracion": null,
+            "duracion": "2:38",
             "itunes": 6806997497
           },
           {
             "titulo": "MALDAADES (bonus track)",
-            "duracion": null,
+            "duracion": "2:04",
             "itunes": 6806997499
           }
         ]
@@ -103,6 +107,7 @@
     "anio": 2025,
     "colorVinilo": null,
     "portada": "./portadas/portate-bien.jpg",
+    "spotify": "3kledHeySuGr5oXC39ncnl",
     "compra": "https://apparell.com/en/products/portate-bien-edicion-en-vinilo",
     "discogs": "https://www.discogs.com/release/36520393-Mvrk-P%C3%B3rtate-Bien",
     "caras": [
@@ -199,6 +204,7 @@
     "anio": 2026,
     "colorVinilo": null,
     "portada": "./portadas/primer-dia-de-clases.jpg",
+    "spotify": "5r8T7S23cVDSd7a045h4N5",
     "compra": "https://moramerch.com/es/products/lo-mismo-de-siempre-exclusivo-para-ustedes",
     "discogs": "https://www.discogs.com/release/37378299-Mora-PRIMER-D%C3%8DA-DE-CLASES",
     "caras": [
@@ -285,6 +291,7 @@
     "anio": 2026,
     "colorVinilo": null,
     "portada": "./portadas/microdosis.jpg",
+    "spotify": "0QLDQG7Jx78rEUDW03IhHC",
     "compra": "https://moramerch.com/es/products/lo-mismo-de-siempre-exclusivo-para-ustedes",
     "discogs": "https://www.discogs.com/release/37378485-Mora-MICRODOSIS",
     "caras": [
@@ -368,6 +375,7 @@
     "anio": 2026,
     "colorVinilo": null,
     "portada": "./portadas/paraiso.jpg",
+    "spotify": "7b3PrkHcWx17AQwlI2M1Uc",
     "compra": "https://moramerch.com/es/products/lo-mismo-de-siempre-exclusivo-para-ustedes",
     "discogs": "https://www.discogs.com/release/37378560-Mora-Para%C3%ADso",
     "caras": [
@@ -453,6 +461,7 @@
     "anio": 2026,
     "colorVinilo": null,
     "portada": "./portadas/estrella.jpg",
+    "spotify": "0SoJvPHbKVhvmVJOp3kzp3",
     "compra": "https://moramerch.com/es/products/lo-mismo-de-siempre-exclusivo-para-ustedes",
     "discogs": "https://www.discogs.com/release/37378611-Mora-ESTRELLA",
     "caras": [
@@ -541,6 +550,7 @@
     "anio": 2026,
     "colorVinilo": null,
     "portada": "./portadas/lo-mismo-de-siempre.jpg",
+    "spotify": "3beZ5DRcWVTpXaU3ViLIF6",
     "compra": "https://moramerch.com/es/products/lo-mismo-de-siempre-exclusivo-para-ustedes",
     "discogs": "https://www.discogs.com/release/37378641-Mora-LO-MISMO-DE-SIEMPRE",
     "caras": [
@@ -632,6 +642,7 @@
     "anio": 2025,
     "colorVinilo": "#e9dcc0",
     "portada": "./portadas/don-kbrn.jpg",
+    "spotify": "77WXheyyYBkqqz6Q19l37a",
     "compra": "https://shop.eladiocarrion.com/products/don-kbrn-original-version-vinyl",
     "discogs": "https://www.discogs.com/release/34733052-Eladio-Carrion-DON-KBRN",
     "caras": [
@@ -706,7 +717,8 @@
           },
           {
             "titulo": "Mosh Pit Musik",
-            "duracion": "2:40"
+            "duracion": "2:40",
+            "spotify": "64zvGHyTuzS5hcY1qI9Hjb"
           },
           {
             "titulo": "Cómodo",
@@ -758,6 +770,7 @@
     "anio": 2024,
     "colorVinilo": null,
     "portada": "./portadas/buenas-noches.jpg",
+    "spotify": "3V2ApPxUSquOkjLQU3wmjh",
     "compra": "https://apparell.com/products/buenas-noches-edicion-en-vinilo",
     "discogs": "https://www.discogs.com/release/34685733-Quevedo-Buenas-Noches",
     "caras": [
@@ -868,6 +881,7 @@
     "anio": 2025,
     "colorVinilo": null,
     "portada": "./portadas/destino-2014.jpg",
+    "spotify": "5KvIYKPV17rdUz4ZrTz7Qx",
     "compra": null,
     "discogs": "https://www.discogs.com/es/release/33815154-Raul-Clyde-Destino-2014",
     "caras": [
@@ -921,7 +935,8 @@
           {
             "titulo": "Tuenti Remix (con SAIKO)",
             "itunes": 1656970408,
-            "duracion": "3:04"
+            "duracion": "3:04",
+            "spotify": "1ZkIxbmM3ZUhn2OayBdwe5"
           },
           {
             "titulo": "holaA:$ (extended version)",
@@ -977,6 +992,7 @@
     "anio": 2026,
     "colorVinilo": null,
     "portada": "./portadas/sempre-cor.jpg",
+    "spotify": "5gVMBQdY1LTlHMjsS0KVVX",
     "compra": "https://apparell.com/collections/c-mari/products/sempre-cor-edicion-en-vinilo",
     "discogs": "https://www.discogs.com/es/release/38701431-C-Mar%C3%AD-Sempre-Cor",
     "caras": [
@@ -1080,6 +1096,7 @@
     "anio": 2024,
     "colorVinilo": "#9b7dcf",
     "portada": "./portadas/cyberpunk-edgerunners.jpg",
+    "spotify": "0j3Idieeln2mEJKdhfCzPb",
     "compra": "https://www.amazon.es/B-s-Cyberpunk-Edgerunners-Vinilo/dp/B0CLV6CSFH",
     "discogs": "https://www.discogs.com/release/30171440-Akira-Yamaoka-Marcin-Przyby%C5%82owicz-PT-Adamczyk-Cyberpunk-Edgerunners-Original-Series-Soundtrack",
     "caras": [
@@ -1088,7 +1105,8 @@
         "pistas": [
           {
             "titulo": "This Fffire (Franz Ferdinand)",
-            "duracion": null
+            "duracion": null,
+            "spotify": "6WkBM8cOY4aREMoPDB8gTK"
           },
           {
             "titulo": "Opening Credits",
@@ -1145,7 +1163,8 @@
           },
           {
             "titulo": "Let You Down (Dawid Podsiadło)",
-            "duracion": null
+            "duracion": null,
+            "spotify": "6Efhl5xyn7MsuGhyboRThX"
           }
         ]
       }

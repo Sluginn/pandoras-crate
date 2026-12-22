@@ -12,6 +12,7 @@ import { crearFicha } from './ficha.js';
 import { crearLikes } from './likes.js';
 import { crearPandora } from './pandora.js';
 import { crearPeticiones, crearRecomendaciones } from './peticiones.js';
+import { crearReproductor } from './reproductor.js';
 import { crearSonido } from './sonido.js';
 import { crearTier } from './tier.js';
 import { esc } from './util.js';
@@ -26,6 +27,7 @@ crearDeseos(deseos);
 crearRecomendaciones();
 crearTier(discos, deseos);
 crearLikes();
+crearReproductor(discos, deseos);
 
 document.querySelectorAll('[data-tiktok]').forEach((a) => {
   if (!config.tiktok) return;
@@ -50,6 +52,7 @@ if (contacto.length) {
   p.innerHTML = contacto.join(' ');
   p.hidden = false;
 }
+if (config.musica) document.querySelector('#legal-musica').hidden = false;
 if (config.firebase) {
   document.querySelector('#legal-likes').hidden = false;
 }

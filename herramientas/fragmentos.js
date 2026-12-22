@@ -48,16 +48,28 @@ for (const deseo of leer('../src/datos/deseos.json')) {
   if (!deseo.itunes) continue;
   const r = await fetch(`https://itunes.apple.com/lookup?id=${deseo.itunes}&entity=song&country=ES&limit=200`);
   const [album, ...pistas] = (await r.json()).results;
+  const duracion = (ms) => `${Math.floor(ms / 60000)}:${String(Math.floor(ms / 1000) % 60).padStart(2, '0')}`;
+  const convertir = (p) => ({
+    titulo: p.trackName.replace(/([([])feat\. /i, '$1con '),
+    ...(/^varios/i.test(deseo.artista) && { artista: p.artistName }),
+    duracion: duracion(p.trackTimeMillis),
+    ...(p.previewUrl && { audio: p.previewUrl, enlace: p.trackViewUrl.replace(/&uo=\d+/, '') }),
+  });
+  const lista = pistas.filter((p) => p.kind === 'song').map(convertir);
+  // Canciones que trae el vinilo y no el álbum digital: van al final
+  for (const { titulo, itunes, spotify, duracion: dura } of deseo.extras ?? []) {
+    const suya = itunes && (await (await fetch(`https://itunes.apple.com/lookup?id=${itunes}&country=ES`)).json()).results[0];
+    lista.push({ ...(suya ? convertir(suya) : { duracion: dura }), titulo, spotify });
+  }
+  // `caras` dice cuántas canciones lleva cada lado del vinilo
+  const reparto = Object.entries(deseo.caras ?? { '': lista.length });
+  if (reparto.reduce((n, [, k]) => n + k, 0) !== lista.length) throw new Error(`${deseo.titulo}: las caras no suman ${lista.length} canciones`);
+  let desde = 0;
   futuras[deseo.id] = {
     anio: Number(album.releaseDate.slice(0, 4)),
-    pistas: pistas.filter((p) => p.kind === 'song').map((p) => ({
-      titulo: p.trackName.replace(/([([])feat\. /i, '$1con '),
-      ...(/^varios/i.test(deseo.artista) && { artista: p.artistName }),
-      duracion: `${Math.floor(p.trackTimeMillis / 60000)}:${String(Math.floor(p.trackTimeMillis / 1000) % 60).padStart(2, '0')}`,
-      ...(p.previewUrl && { audio: p.previewUrl, enlace: p.trackViewUrl.replace(/&uo=\d+/, '') }),
-    })),
+    caras: reparto.map(([lado, k]) => { desde += k; return { lado, pistas: lista.slice(desde - k, desde) }; }),
   };
-  console.log(`${deseo.titulo}: ${futuras[deseo.id].pistas.length} de ${album.trackCount} (${album.collectionName}, ${album.artistName})`);
+  console.log(`${deseo.titulo}: ${lista.length} de ${album.trackCount} (${album.collectionName}, ${album.artistName})`);
   await new Promise((ok) => { setTimeout(ok, 1500); });
 }
 writeFileSync(new URL('../src/datos/canciones-deseos.json', import.meta.url), `${JSON.stringify(futuras, null, 1)}\n`);

@@ -43,6 +43,9 @@ function seguir() {
   requestAnimationFrame(seguir);
 }
 
+/** Avisos para el reproductor de música, que se aparta mientras suena un fragmento. */
+export const alSonar = { empieza() {}, acaba() {}, parar: () => { if (actual) callar(); } };
+
 const claveDe = (disco, titulo) => `${disco.id}|${titulo}`;
 
 /** Fragmento oficial de una canción, o undefined si iTunes no lo tiene. */
@@ -62,7 +65,9 @@ function rotular(texto) {
 export function callar() {
   turno += 1;
   audio.pause();
+  const sonaba = actual;
   actual = null;
+  if (sonaba) alSonar.acaba();
   rotular('Escuchar');
 }
 
@@ -83,6 +88,7 @@ export async function sonar(disco, titulo) {
   actual = claveDe(disco, titulo);
   const inicio = trozo.inicio || 0;
   tope = inicio + config.segundosFragmento;
+  alSonar.empieza();
   if (audio.src !== trozo.audio) audio.src = trozo.audio;
   audio.muted = false;
   audio.volume = 0;

@@ -43,6 +43,10 @@ export function crearFicha(discos, deseos, pedir) {
       .join('')}</ol>${lado.lado ? '' : d.futura ? '<p class="nota">Canciones y orden del álbum digital. El vinilo puede cambiar alguna.</p>' : '<p class="nota">Orden del álbum. El reparto por caras está sin confirmar.</p>'}`;
   };
 
+  const selectorCaras = (d) => (d.caras.length > 1 ? `<div class="caras" role="group" aria-label="Cara del disco">${d.caras
+    .map((c, n) => `<button type="button" data-cara="${n}" aria-pressed="${n === 0}">Cara ${esc(c.lado)}</button>`)
+    .join('')}</div>` : '');
+
   const datosFutura = (d) => `
         <h2 id="ficha-titulo">${esc(d.titulo)}</h2>
         <p class="quien">${esc(d.artista)}</p>
@@ -53,6 +57,7 @@ export function crearFicha(discos, deseos, pedir) {
           ${botonLike(claveFutura(d), d.titulo)}
         </div>
         ${conAfiliados(d) ? '<p class="nota">El enlace a Amazon es de afiliado: si compras, gano una pequeña comisión y a ti te cuesta lo mismo.</p>' : ''}
+        ${selectorCaras(d)}
         <div id="pistas">${pistasHTML(d)}</div>`;
 
   function pintar(i) {
@@ -83,9 +88,7 @@ export function crearFicha(discos, deseos, pedir) {
         ${compra ? `<p class="nota">${d.notaCompra ? `${esc(d.notaCompra)} ` : ''}${compra.afiliado
           ? 'Enlace de afiliado: si compras, gano una pequeña comisión y a ti te cuesta lo mismo.'
           : 'Enlace a una tienda externa. No gano nada si compras.'}</p>` : ''}
-        ${d.caras.length > 1 ? `<div class="caras" role="group" aria-label="Cara del disco">${d.caras
-          .map((c, n) => `<button type="button" data-cara="${n}" aria-pressed="${n === 0}">Cara ${esc(c.lado)}</button>`)
-          .join('')}</div>` : ''}
+        ${selectorCaras(d)}
         <div id="pistas">${pistasHTML(d)}</div>`}
       </div>`;
 
@@ -147,13 +150,13 @@ export function crearFicha(discos, deseos, pedir) {
 
   /** Las canciones de las próximas compras se descargan al abrir la primera. */
   async function completar(d) {
-    if (!d.futura || d.caras[0].pistas.length) return;
+    if (!d.futura || d.caras[0]?.pistas.length) return;
     const { default: datos } = await import('./datos/canciones-deseos.json');
     const suyo = datos[d.id];
     if (!suyo) { d.caras = []; return; }
     d.anio = suyo.anio;
-    d.caras = [{ lado: '', pistas: suyo.pistas }];
-    sumarFragmentos(d.id, Object.fromEntries(suyo.pistas.filter((p) => p.audio).map((p) => [p.titulo, p])));
+    d.caras = suyo.caras;
+    sumarFragmentos(d.id, Object.fromEntries(suyo.caras.flatMap((c) => c.pistas).filter((p) => p.audio).map((p) => [p.titulo, p])));
   }
 
   async function segunHash(e) {
