@@ -239,6 +239,12 @@ body:has(dialog[open]) { overflow: hidden; }
 .lado .funda { box-shadow: none; border-radius: 0; }
 .dentro.der { background-position: 100% 0; transform: translateZ(calc(var(--g) / 2 - 2px)); }
 .dentro.izq { background-position: 0 0; transform: translateZ(calc(var(--g) / 2 - 1px)) rotateY(180deg); }
+/* Papel plateado: la franja de luz cruza las dos hojas al girar la funda */
+.dentro.plata::after {
+  opacity: 1; mix-blend-mode: hard-light; background-size: 400% 100%; background-position: var(--luz, 50%) 0;
+  background-image: linear-gradient(105deg, #8a8d92 30%, #c9ccd0 42%, #fff 49%, #fff 51%, #dfe8ee 56%, #8a8d92 70%);
+}
+.dentro.plata.der::after { background-position-x: calc(var(--luz, 50%) + 33.3%); }
 .detras {
   transform: rotateY(180deg) translateZ(calc(var(--g) / 2)); background: var(--tono); color: var(--claro); container-type: inline-size;
   display: flex; flex-direction: column; justify-content: space-between; gap: 3cqw; padding: 7%; overflow: hidden;

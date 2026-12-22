@@ -26,6 +26,7 @@ export function girable(soporte) {
     disco.style.left = `${48 - 46 * Math.min(1, a * 2.5)}%`;
     bloque.classList.toggle('abierta', a > 0);
     bloque.style.setProperty('--reflejo', (Math.abs(Math.sin((angulo.y * Math.PI) / 180)) * 0.3).toFixed(3));
+    bloque.style.setProperty('--luz', `${(50 + angulo.y * 1.1 + angulo.x * 0.8).toFixed(1)}%`); // brillo del papel plateado
     boton.textContent = porDetras() ? 'Ver por delante' : 'Ver por detrás';
   }
 

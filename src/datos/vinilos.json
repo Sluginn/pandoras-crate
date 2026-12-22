@@ -81,8 +81,9 @@
     ],
     "agotado": false,
     "notaCompra": null,
-    "tono": "#4f2217",
-    "trasera": null
+    "tono": "#2a4a94",
+    "trasera": "./portadas/el-vendedor-de-rosas-detras.jpg",
+    "interior": "./portadas/el-vendedor-de-rosas-interior.jpg"
   },
   {
     "id": "portate-bien",
@@ -342,8 +343,9 @@
     ],
     "agotado": true,
     "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
-    "tono": "#3e3528",
-    "trasera": null
+    "tono": "#7d7360",
+    "trasera": "./portadas/microdosis-detras.jpg",
+    "interior": "./portadas/microdosis-interior.jpg"
   },
   {
     "id": "paraiso",
@@ -424,8 +426,10 @@
     ],
     "agotado": true,
     "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
-    "tono": "#4f3617",
-    "trasera": null
+    "tono": "#c93540",
+    "trasera": "./portadas/paraiso-detras.jpg",
+    "interior": "./portadas/paraiso-interior.jpg",
+    "interiorPlateado": true
   },
   {
     "id": "estrella",
@@ -505,8 +509,9 @@
     ],
     "agotado": true,
     "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
-    "tono": "#173c4f",
-    "trasera": null
+    "tono": "#55788c",
+    "trasera": "./portadas/estrella-detras.jpg",
+    "interior": "./portadas/estrella-interior.jpg"
   },
   {
     "id": "lo-mismo-de-siempre",
@@ -594,8 +599,9 @@
     ],
     "agotado": true,
     "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
-    "tono": "#4a341c",
-    "trasera": null
+    "tono": "#8c3a4f",
+    "trasera": "./portadas/lo-mismo-de-siempre-detras.jpg",
+    "interior": "./portadas/lo-mismo-de-siempre-interior.jpg"
   },
   {
     "id": "don-kbrn",
@@ -718,8 +724,9 @@
     ],
     "agotado": true,
     "notaCompra": null,
-    "tono": "#4f2e17",
-    "trasera": null
+    "tono": "#4a3350",
+    "trasera": "./portadas/don-kbrn-detras.jpg",
+    "interior": "./portadas/don-kbrn-interior.jpg"
   },
   {
     "id": "buenas-noches",
@@ -1031,8 +1038,9 @@
     ],
     "agotado": true,
     "notaCompra": null,
-    "tono": "#1a374c",
-    "trasera": null
+    "tono": "#8a2742",
+    "trasera": "./portadas/sempre-cor-detras.jpg",
+    "interior": "./portadas/sempre-cor-interior.jpg"
   },
   {
     "id": "cyberpunk-edgerunners",

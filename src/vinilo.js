@@ -54,12 +54,13 @@ function contraportada(disco) {
 export function vinilo3d(disco, i) {
   const [a = '', b = ''] = disco.numCaras ? ['A', 'B'] : disco.caras.map((c) => c.lado || '');
   const dentro = disco.interior ? `background-image:url('${esc(disco.interior)}')` : '';
+  const papel = disco.interiorPlateado ? ' plata' : '';
   return `<div class="bloque" style="--tono:${esc(disco.tono || '#2b0910')}">
     <div class="disco3d">${vinilo(disco, i, a)}${vinilo(disco, i, b, disco.fotoViniloB || disco.fotoVinilo)}</div>
-    ${dentro ? `<div class="lado dentro der" style="${dentro}"></div>` : ''}
+    ${dentro ? `<div class="lado dentro der${papel}" style="${dentro}"></div>` : ''}
     <div class="hoja">
       <div class="lado delante">${funda(disco, i)}</div>
-      ${dentro ? `<div class="lado dentro izq" style="${dentro}"></div>` : ''}
+      ${dentro ? `<div class="lado dentro izq${papel}" style="${dentro}"></div>` : ''}
     </div>
     <div class="lado detras">${contraportada(disco)}</div>
     <i class="canto lomo"><span>${esc(disco.artista)} · ${esc(disco.titulo)}</span></i>
