@@ -6,36 +6,45 @@ const ESTADOS = {
   disponible: 'Disponible en vinilo',
   preventa: 'En preventa',
   agotado: 'Agotado',
-  'no-existe': 'No ha salido en vinilo',
-  'no-encontrado': 'Aún no lo he encontrado en vinilo',
+  'sin-confirmar': 'Stock sin confirmar',
+  'no-oficial': 'Sin vinilo oficial',
 };
+const STOCK = { no: 'agotado', 'sin-confirmar': 'sin confirmar' };
+const dia = (fecha) => new Date(`${fecha}T12:00`).toLocaleDateString('es-ES', { day: 'numeric', month: 'short' });
 
 /** Vinilos por comprar, en el orden de deseos.json. La sección no se muestra mientras la lista esté vacía. */
 export function crearDeseos(deseos) {
   if (!deseos.length) return;
   const seccion = document.querySelector('#deseos');
+  const ultima = deseos.flatMap((d) => d.tiendas || []).map((t) => t.comprobado).sort().at(-1);
   let hayAfiliados = false;
 
   const tienda = (t) => {
     const compra = enlaceCompra(t.enlace);
     hayAfiliados ||= compra.afiliado;
     // Sin precio en Amazon: sus normas de afiliados no dejan escribirlo a mano, porque cambia
-    const precio = t.precio && compra.tienda !== 'Amazon' ? ` <span>${esc(t.precio)}</span>` : '';
-    return `<a href="${esc(compra.url)}" target="_blank" rel="noopener${compra.afiliado ? ' sponsored' : ''}">${esc(t.nombre || compra.tienda)}${precio}</a>`;
+    const datos = [
+      compra.tienda !== 'Amazon' && t.precio,
+      STOCK[t.stock],
+      t.comprobado !== ultima && `visto el ${dia(t.comprobado)}`,
+    ].filter(Boolean).join(', ');
+    return `<li><a href="${esc(compra.url)}" target="_blank" rel="noopener${compra.afiliado ? ' sponsored' : ''}">${esc(t.nombre || compra.tienda)}</a> <span>${esc(datos)}</span></li>`;
   };
 
-  seccion.querySelector('ul').innerHTML = deseos
+  seccion.querySelector('.lista-deseos').innerHTML = deseos
     .map((d, i) => `<li>
       ${funda(d, i + 2)}
       <div>
         <b>${esc(d.titulo)}</b><span>${esc(d.artista)}</span>
         <p class="estado ${esc(d.estado || '')}">${ESTADOS[d.estado] || 'Buscando tienda'}</p>
-        ${d.tiendas?.length ? `<p class="tiendas">${d.tiendas.map(tienda).join('')}</p>` : ''}
+        ${d.tiendas?.length ? `<ul class="tiendas">${d.tiendas.map(tienda).join('')}</ul>` : ''}
         ${d.nota ? `<p class="detalle">${esc(d.nota)}</p>` : ''}
         ${botonLike(claveFutura(d), d.titulo)}
       </div></li>`)
     .join('');
   seccion.querySelector('.nota').hidden = !hayAfiliados;
-  seccion.querySelector('.revisado').hidden = !deseos.some((d) => d.tiendas?.length);
+  const revisado = seccion.querySelector('.revisado');
+  revisado.hidden = !ultima;
+  revisado.textContent = `Precios y stock comprobados el ${ultima && dia(ultima)}, salvo que ponga otra fecha. Pueden haber cambiado.`;
   seccion.hidden = false;
 }

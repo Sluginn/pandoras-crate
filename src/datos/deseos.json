@@ -4,159 +4,382 @@
     "titulo": "Un Verano Sin Ti",
     "artista": "Bad Bunny",
     "portada": "./deseos/un-verano-sin-ti.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "no-oficial",
+    "tiendas": [],
+    "nota": "Los vinilos que se venden no son oficiales."
   },
   {
     "id": "tres-creus",
     "titulo": "TRES CREUS",
     "artista": "Hoke",
     "portada": "./deseos/tres-creus.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "sin-confirmar",
+    "tiendas": [
+      {
+        "nombre": "Tienda de Hoke",
+        "enlace": "https://hokebbo.com/products/vinilo-tres-creus",
+        "precio": null,
+        "stock": "sin-confirmar",
+        "comprobado": "2026-12-22"
+      },
+      {
+        "nombre": "Discogs (reventa)",
+        "enlace": "https://www.discogs.com/es/sell/release/35521426",
+        "precio": "desde 87 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "Editado por el propio Hoke."
   },
   {
     "id": "sayonara",
     "titulo": "SAYONARA",
     "artista": "Álvaro Díaz",
     "portada": "./deseos/sayonara.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "disponible",
+    "tiendas": [
+      {
+        "nombre": "Universal Music España",
+        "enlace": "https://universalmusiconline.es/products/alvaro-diaz-sayonara-vinilo-picture-disc-color-plata-2lp",
+        "precio": "49,99 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      },
+      {
+        "nombre": "Fnac",
+        "enlace": "https://www.fnac.es/a11299462/Alvaro-Diaz-Sayonara-2-Vinilos-Picture-Disc-Disco",
+        "precio": "54,99 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "2 discos ilustrados. En Fnac tarda de 10 a 15 días."
   },
   {
     "id": "yhlqmdlg",
     "titulo": "YHLQMDLG",
     "artista": "Bad Bunny",
     "portada": "./deseos/yhlqmdlg.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "agotado",
+    "tiendas": [],
+    "nota": "Solo queda de segunda mano. Circulan copias falsas."
   },
   {
     "id": "timelezz",
     "titulo": "Timelezz",
     "artista": "Jhayco",
     "portada": "./deseos/timelezz.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "disponible",
+    "tiendas": [
+      {
+        "nombre": "Universal Music Latin (EE. UU.)",
+        "enlace": "https://shop.universalmusica.com/products/timelezz-2lp-vinyl",
+        "precio": "37,99 $",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "Viene de EE. UU.: de 2 a 4 semanas, con envío y aduana aparte."
   },
   {
     "id": "el-madrileno",
     "titulo": "El Madrileño",
     "artista": "C. Tangana",
     "portada": "./deseos/el-madrileno.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "disponible",
+    "tiendas": [
+      {
+        "nombre": "El Corte Inglés",
+        "enlace": "https://www.elcorteingles.es/musica/A39427254-el-madrileno-lp-vinilo/",
+        "precio": "26,99 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      },
+      {
+        "nombre": "Fnac",
+        "enlace": "https://www.fnac.es/a8173721/C-Tangana-El-madrileno-Vinilo-Disco",
+        "precio": "25,99 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "En Fnac tarda de 8 a 10 días."
   },
   {
     "id": "x-100pre",
     "titulo": "X 100PRE",
     "artista": "Bad Bunny",
     "portada": "./deseos/x-100pre.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "sin-confirmar",
+    "tiendas": [
+      {
+        "nombre": "Music Direct (EE. UU.)",
+        "enlace": "https://www.musicdirect.com/music/vinyl/bad-bunny-x-100pre-colored-vinyl-2lp/",
+        "precio": "24,99 $",
+        "stock": "sin-confirmar",
+        "comprobado": "2026-12-22"
+      },
+      {
+        "nombre": "Amazon España",
+        "enlace": "https://www.amazon.es/dp/B07TKNFSHS",
+        "precio": null,
+        "stock": "sin-confirmar",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "2 discos de color. Desde EE. UU. la aduana va aparte."
   },
   {
     "id": "primera-musa",
     "titulo": "PRIMERA MUSA",
     "artista": "Omar Courtz",
     "portada": "./deseos/primera-musa.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "agotado",
+    "tiendas": [
+      {
+        "nombre": "Tienda de Omar Courtz",
+        "enlace": "https://ousishop.com/products/primera-musa-vinyl",
+        "precio": "42,95 €",
+        "stock": "no",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "Edición rosa con purpurina."
   },
   {
     "id": "el-baifo",
     "titulo": "EL BAIFO",
     "artista": "Quevedo",
     "portada": "./deseos/el-baifo.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "disponible",
+    "tiendas": [
+      {
+        "nombre": "Fnac",
+        "enlace": "https://www.fnac.es/a13826363/Quevedo-El-baifo-2-Vinilos-Amarillo-Azul-transparente-Disco",
+        "precio": "48,99 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      },
+      {
+        "nombre": "Tienda de Quevedo",
+        "enlace": "https://quevedo.store/products/vinilo-el-baifo",
+        "precio": "49,99 €",
+        "stock": "no",
+        "comprobado": "2026-12-21"
+      },
+      {
+        "nombre": "Amazon España",
+        "enlace": "https://www.amazon.es/dp/B0HTR96MD6",
+        "precio": null,
+        "stock": "sin-confirmar",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "2 discos, amarillo y azul."
   },
   {
     "id": "nadie-sabe-lo-que-va-a-pasar-manana",
     "titulo": "nadie sabe lo que va a pasar mañana",
     "artista": "Bad Bunny",
     "portada": "./deseos/nadie-sabe-lo-que-va-a-pasar-manana.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "sin-confirmar",
+    "tiendas": [
+      {
+        "nombre": "Muziker",
+        "enlace": "https://www.muziker.pt/bad-bunny-nadie-sabe-lo-que-va-a-pasar-manana-metallic-blue-coloured-2-lp",
+        "precio": "70,50 €",
+        "stock": "sin-confirmar",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "2 discos azules, por encargo en una tienda portuguesa."
   },
   {
     "id": "data",
     "titulo": "DATA",
     "artista": "Tainy",
     "portada": "./deseos/data.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "agotado",
+    "tiendas": [],
+    "nota": "Edición limitada. Solo queda de segunda mano, y varias copias nuevas no son oficiales."
   },
   {
     "id": "los-de-la-nueva-era",
     "titulo": "LOS DE LA NUEVA ERA",
     "artista": "Raul Clyde y Sergi El Combo",
     "portada": "./deseos/los-de-la-nueva-era.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "agotado",
+    "tiendas": [
+      {
+        "nombre": "Cuatro Nueve",
+        "enlace": "https://cuatronueve49.com/products/vinilo-portada-ldlne",
+        "precio": "19,49 €",
+        "stock": "no",
+        "comprobado": "2026-12-22"
+      }
+    ]
   },
   {
     "id": "oasis",
     "titulo": "OASIS",
     "artista": "J Balvin y Bad Bunny",
     "portada": "./deseos/oasis.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "disponible",
+    "tiendas": [
+      {
+        "nombre": "Universal Music España",
+        "enlace": "https://universalmusiconline.es/products/j-balvin-bad-bunny-oasis-vinilo-0602508037429",
+        "precio": "31,99 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      }
+    ]
   },
   {
     "id": "omakase",
     "titulo": "OMAKASE",
     "artista": "Álvaro Díaz",
     "portada": "./deseos/omakase.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "disponible",
+    "tiendas": [
+      {
+        "nombre": "Universal Music España",
+        "enlace": "https://universalmusiconline.es/products/alvaro-diaz-omakase-vinilo-picture-disc-2lp",
+        "precio": "59,99 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      },
+      {
+        "nombre": "iMusic",
+        "enlace": "https://imusic.es/music/0600574160201/alvaro-diaz-2026-omakase-2lp-picture-disc-vinyl-lp",
+        "precio": "47,99 €",
+        "stock": "sin-confirmar",
+        "comprobado": "2026-12-22"
+      },
+      {
+        "nombre": "Amazon España",
+        "enlace": "https://www.amazon.es/dp/B0HJ2T1TKH",
+        "precio": null,
+        "stock": "sin-confirmar",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "2 discos ilustrados."
   },
   {
     "id": "debi-tirar-mas-fotos",
     "titulo": "DeBÍ TiRAR MáS FOToS",
     "artista": "Bad Bunny",
     "portada": "./deseos/debi-tirar-mas-fotos.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "disponible",
+    "tiendas": [
+      {
+        "nombre": "Discos Ega",
+        "enlace": "https://discosega.es/inicio/16763-bad-bunny-debi-tirar-mas-fotos-2lps-vinilo-color-blanco-opaco-0199806106600.html",
+        "precio": "49,95 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      },
+      {
+        "nombre": "Fnac (otros vendedores)",
+        "enlace": "https://www.fnac.es/a12645068/Bad-Bunny-Debi-tirar-mas-fotos-2-Vinilos-Blanco-Disco",
+        "precio": "45,99 €",
+        "stock": "sin-confirmar",
+        "comprobado": "2026-12-20"
+      }
+    ],
+    "nota": "2 discos blancos. Últimas unidades."
   },
   {
     "id": "famouz",
     "titulo": "Famouz",
     "artista": "Jhayco",
     "portada": "./deseos/famouz.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "disponible",
+    "tiendas": [
+      {
+        "nombre": "Universal Music Latin (EE. UU.)",
+        "enlace": "https://shop.universalmusica.com/products/famouz-2lp-vinyl-translucide-blue",
+        "precio": "37,99 $",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "2 discos azules. Viene de EE. UU.: de 2 a 4 semanas, con envío y aduana aparte."
   },
   {
     "id": "gta-vi-the-album",
     "titulo": "Grand Theft Auto VI: The Album",
     "artista": "Varios artistas",
     "portada": "./deseos/gta-vi-the-album.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "disponible",
+    "tiendas": [
+      {
+        "nombre": "Fnac",
+        "enlace": "https://www.fnac.es/a13513505/Varios-Artistas-Grand-Theft-Auto-VI-The-Album-2-Vinilos-Disco",
+        "precio": "39,99 €",
+        "stock": "si",
+        "comprobado": "2026-12-20"
+      },
+      {
+        "nombre": "Black Vinyl Records Spain",
+        "enlace": "https://www.blackvinylrecordsspain.com/en/products/grand-theft-auto-vi-the-album-black-2lp-vinyl",
+        "precio": "48,95 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      },
+      {
+        "nombre": "Urban Vinyls",
+        "enlace": "https://www.urban-vinyls.es/products/grand-theft-auto-vi-the-album",
+        "precio": "49,99 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "2 discos. Hay ediciones de varios colores."
   },
   {
     "id": "las-que-no-iban-a-salir",
     "titulo": "LAS QUE NO IBAN A SALIR",
     "artista": "Bad Bunny",
     "portada": "./deseos/las-que-no-iban-a-salir.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "no-oficial",
+    "tiendas": [],
+    "nota": "Los vinilos que se venden no son oficiales."
   },
   {
     "id": "por-si-manana-no-estoy",
     "titulo": "POR SI MAÑANA NO ESTOY",
     "artista": "Omar Courtz",
     "portada": "./deseos/por-si-manana-no-estoy.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "disponible",
+    "tiendas": [
+      {
+        "nombre": "Tienda de Omar Courtz",
+        "enlace": "https://ousishop.com/products/vinyl-psmne",
+        "precio": "42,95 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "El envío se paga aparte."
   },
   {
     "id": "el-ultimo-tour-del-mundo",
     "titulo": "EL ÚLTIMO TOUR DEL MUNDO",
     "artista": "Bad Bunny",
     "portada": "./deseos/el-ultimo-tour-del-mundo.jpg",
-    "estado": null,
-    "tiendas": []
+    "estado": "agotado",
+    "tiendas": [
+      {
+        "nombre": "Discogs (reventa)",
+        "enlace": "https://www.discogs.com/sell/release/22352281",
+        "precio": "desde 275 $",
+        "stock": "sin-confirmar",
+        "comprobado": "2026-12-22"
+      }
+    ],
+    "nota": "2 discos. Solo queda de segunda mano, desde EE. UU."
   }
 ]

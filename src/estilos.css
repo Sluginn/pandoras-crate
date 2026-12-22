@@ -182,15 +182,16 @@ input { min-height: 48px; padding: 8px 14px; width: 100%; font-size: 17px; backg
 /* Futuras compras: mismas tarjetas que el catálogo, sin disco porque aún no lo tengo */
 #deseos { background: #ee6a4d; color: var(--hondo); padding: 64px var(--margen) 72px; }
 #deseos .cabecera { margin-bottom: 36px; }
-#deseos ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 32px 36px; }
-#deseos li { display: grid; grid-template-columns: clamp(116px, 34vw, 150px) minmax(0, 1fr); gap: 16px; align-items: start; }
-#deseos li > div:last-child { display: grid; justify-items: start; gap: 2px; }
-#deseos li b { font: 400 19px/1.15 var(--titulo); overflow-wrap: anywhere; }
+.lista-deseos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 32px 36px; }
+.lista-deseos > li { display: grid; grid-template-columns: clamp(116px, 34vw, 150px) minmax(0, 1fr); gap: 16px; align-items: start; }
+.lista-deseos > li > div:last-child { display: grid; justify-items: start; gap: 2px; }
+.lista-deseos b { font: 400 19px/1.15 var(--titulo); overflow-wrap: anywhere; }
 .estado { margin: 8px 0 2px; padding: 3px 9px; border: 2px solid var(--hondo); border-radius: 4px; font-size: 14px; font-weight: 700; line-height: 1.25; }
 .estado.disponible, .estado.preventa { background: var(--hondo); color: var(--claro); }
-.tiendas { display: flex; flex-wrap: wrap; column-gap: 16px; }
-.tiendas a { min-height: 44px; display: inline-flex; align-items: center; gap: 6px; font-weight: 650; text-underline-offset: 4px; }
-.tiendas span { font-weight: 400; font-variant-numeric: tabular-nums; }
+.tiendas { list-style: none; margin: 4px 0 0; padding: 0; }
+.tiendas li { padding: 5px 0; line-height: 1.3; }
+.tiendas a { font-weight: 650; text-underline-offset: 4px; padding: 6px 0; }
+.tiendas span { display: block; font-size: 15px; font-variant-numeric: tabular-nums; }
 .detalle { font-size: 14px; line-height: 1.35; }
 .revisado { margin-top: 32px; font-size: 15px; }
 #deseos .nota { margin-top: 8px; }

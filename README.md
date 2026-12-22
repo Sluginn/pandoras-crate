@@ -65,11 +65,12 @@ Salen en el orden de `src/datos/deseos.json`: para reordenarlos, mueve los bloqu
 
 - `id`: único, en minúsculas y con guiones. No lo cambies: los likes se guardan con él.
 - `titulo`, `artista` y `portada` (`"./deseos/id.jpg"`).
-- `estado`: `disponible`, `preventa`, `agotado`, `no-existe`, `no-encontrado` o `null` si está sin mirar.
-- `tiendas`: lista de `{ "nombre", "enlace", "precio" }`. En Amazon el precio no se muestra.
+- `estado`: `disponible`, `preventa`, `agotado`, `sin-confirmar`, `no-oficial` o `null` si está sin mirar.
+- `tiendas`: lista de `{ "nombre", "enlace", "precio", "stock", "comprobado" }`. `stock` es `si`, `no` o `sin-confirmar`, y
+  `comprobado`, la fecha (AAAA-MM-DD). En Amazon el precio no se muestra y el ID de afiliado se añade solo.
 - `nota` (opcional): un detalle corto.
 
-La fecha de la última comprobación está en `index.html`. Con la lista vacía, la sección no sale. La de recomendar vinilos tampoco, hasta poner `formularioVinilos` en `src/config.js`.
+Con la lista vacía, la sección no sale. La de recomendar vinilos tampoco, hasta poner `formularioVinilos` en `src/config.js`.
 
 ## Likes y tier list
 
