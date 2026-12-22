@@ -21,9 +21,10 @@
   <section id="caja" class="portada">
     <div class="texto">
       <h1>Abre la caja. Ya no hay vuelta atrás.</h1>
-      <p>Estos son los vinilos de los que salen las canciones que me pedís en TikTok. Pasa las fundas con el dedo o deja que elija la caja.</p>
+      <p>Estos son los vinilos de los que salen las canciones que me pedís en TikTok. Pasa las fundas con el dedo o abre la Caja de Pandora y descubre una canción al azar.</p>
       <div class="mandos">
-        <button class="boton" type="button" id="azar">Disco al azar</button>
+        <button class="boton" type="button" id="abrir-pandora">Caja de Pandora</button>
+        <button class="boton suave" type="button" id="azar">Disco al azar</button>
         <a class="boton suave" href="#pedir">Pedir una canción</a>
       </div>
     </div>
@@ -81,8 +82,27 @@
 </footer>
 
 <dialog id="ficha" aria-labelledby="ficha-titulo">
-  <button type="button" id="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <button type="button" id="cerrar" class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
   <div id="ficha-cuerpo"></div>
+</dialog>
+<dialog id="pandora" aria-label="Caja de Pandora">
+  <button type="button" class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <div class="mueble" aria-hidden="true">
+    <svg class="luz" viewBox="0 0 600 600" preserveAspectRatio="none"><path fill="url(#rayo)" d="M120 600 0 90 90 40 230 600zM210 600 170 0 290 0 320 600zM300 600 350 0 460 20 400 600zM380 600 520 60 600 130 480 600z"/></svg>
+    <div class="tapa"><i></i><i></i><i></i></div>
+    <div class="hueco"></div>
+    <div class="ventana"><div class="sorpresa estuche"></div></div>
+    <div class="frente"><i></i><i><b>Pandora's Crate</b></i><i></i></div>
+  </div>
+  <div class="resultado">
+    <h2></h2>
+    <p class="quien"></p>
+    <p class="voz" role="status"></p>
+    <div class="final">
+      <div class="opciones"></div>
+      <div class="opciones"><button type="button" id="otra">Abrir otra vez</button><button type="button" id="ver-disco">Ver el disco</button></div>
+    </div>
+  </div>
 </dialog>
 <script type="module" src="/src/main.js"></script>
 </body>

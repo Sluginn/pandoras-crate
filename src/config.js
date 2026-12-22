@@ -11,6 +11,9 @@ export const config = {
   // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.
   amazonId: 'pandorascrate-21',
 
+  // Días que tienen que pasar desde el vídeo para poder pedir otra vez esa canción
+  diasSinRepetir: 30,
+
   // Datos del aviso legal
   titular: '',
   correo: 'pandorascratesupport@gmail.com',

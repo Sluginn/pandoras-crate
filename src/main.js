@@ -7,6 +7,7 @@ import { config } from './config.js';
 import { crearCaja } from './caja.js';
 import { crearCatalogo } from './catalogo.js';
 import { crearFicha } from './ficha.js';
+import { crearPandora } from './pandora.js';
 import { crearPeticiones } from './peticiones.js';
 import { esc } from './util.js';
 
@@ -14,6 +15,7 @@ crearCatalogo(discos);
 const pedir = crearPeticiones();
 const abrirFicha = crearFicha(discos, pedir);
 crearCaja(discos, abrirFicha);
+crearPandora(discos, pedir);
 
 document.querySelectorAll('[data-tiktok]').forEach((a) => {
   if (!config.tiktok) return;

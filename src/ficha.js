@@ -1,5 +1,6 @@
 import gsap from 'gsap';
-import { dondeEscuchar, enlaceCompra, esc, sinMovimiento } from './util.js';
+import { estado, opciones } from './canciones.js';
+import { enlaceCompra, esc, sinMovimiento } from './util.js';
 import { funda, vinilo } from './vinilo.js';
 
 /** Ficha de un disco. Cada una tiene su enlace (#id), ideal para compartir en TikTok. */
@@ -13,12 +14,9 @@ export function crearFicha(discos, pedir) {
     if (!lado) return '<p class="pendiente">Estamos comprobando el tracklist de este disco.</p>';
     return `<p class="nota">Toca una canción para pedirla o escucharla.</p><ol>${lado.pistas
       .map((p, n) => `<li><details name="pista">
-        <summary><span>${n + 1}. ${esc(p.titulo)}</span>${p.duracion ? `<time>${esc(p.duracion)}</time>` : ''}</summary>
+        <summary><span>${n + 1}. ${esc(p.titulo)}${estado(d, p.titulo).video ? ' <em>En TikTok</em>' : ''}</span>${p.duracion ? `<time>${esc(p.duracion)}</time>` : ''}</summary>
         <div class="opciones">
-          <button type="button" data-pedir="${n}">Pedir canción</button>
-          ${dondeEscuchar(d, p.titulo)
-            .map(([sitio, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${sitio}</a>`)
-            .join('')}
+          ${opciones(d, p.titulo)}
         </div>
       </details></li>`)
       .join('')}</ol>${lado.lado ? '' : '<p class="nota">Orden del álbum. El reparto por caras está sin confirmar.</p>'}`;
@@ -53,10 +51,10 @@ export function crearFicha(discos, pedir) {
       if (e.target.dataset.cara && n !== cara) darLaVuelta(d, n);
     });
     cuerpo.querySelector('#pistas').addEventListener('click', (e) => {
-      const n = e.target.dataset.pedir;
-      if (n === undefined) return;
+      const { pedir: titulo } = e.target.dataset;
+      if (!titulo) return;
       dialogo.close();
-      pedir(d.caras[cara].pistas[n].titulo, d.artista);
+      pedir(titulo, d.artista);
     });
     cuerpo.querySelector('#copiar').addEventListener('click', async (e) => {
       const boton = e.currentTarget;

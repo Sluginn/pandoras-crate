@@ -103,8 +103,8 @@ export function crearCaja(discos, abrirFicha) {
 
   // Al entrar, la tapa se levanta y los discos asoman.
   if (!sinMovimiento()) {
-    gsap.from('.tapa', { rotateX: 0, y: '118%', duration: 1.3, ease: 'power3.inOut', delay: 0.15 });
+    gsap.from('.portada .tapa', { rotateX: 0, y: '118%', duration: 1.3, ease: 'power3.inOut', delay: 0.15 });
     gsap.from('#pila', { y: '32%', duration: 1.1, ease: 'back.out(1.3)', delay: 0.75 });
-    gsap.from('.luz', { opacity: 0, scaleY: 0.3, duration: 1.2, ease: 'power2.out', delay: 0.6 });
+    gsap.from('.portada .luz', { opacity: 0, scaleY: 0.3, duration: 1.2, ease: 'power2.out', delay: 0.6 });
   }
 }

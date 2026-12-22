@@ -16,6 +16,7 @@ npm run build    # genera la web final en dist/
 | --- | --- |
 | TikTok, Tally, Amazon, datos legales | `src/config.js` |
 | Discos | `src/datos/vinilos.json` |
+| Vídeos de TikTok | `src/datos/videos.json` |
 | Carátulas | `public/portadas/` |
 | Colores y diseño | `src/estilos.css` |
 
@@ -29,6 +30,25 @@ Copia un bloque de `vinilos.json` y cambia sus datos:
 - `caras`: una entrada por cara. Si no sabes el reparto, una sola con `"lado": null`.
 - `agotado`: `true` cambia el botón de compra.
 - `busqueda` (opcional): texto para buscar en Spotify, YouTube y Apple Music en lugar del artista.
+
+## Apuntar un vídeo de TikTok
+
+Añade un bloque a `src/datos/videos.json`:
+
+```json
+[
+  {
+    "disco": "lo-mismo-de-siempre",
+    "cancion": "BANDIDA",
+    "enlace": "https://www.tiktok.com/@pandorascrate/video/123",
+    "fecha": "2026-12-22"
+  }
+]
+```
+
+`disco` es el `id` del vinilo y `cancion` el título tal como sale en `vinilos.json`. La canción enlaza a su vídeo y no se
+puede volver a pedir hasta pasados `diasSinRepetir` días (`src/config.js`). Si hay un error, la web no se publica y se queda
+la versión anterior; el motivo sale en la pestaña Actions.
 
 ## Tally
 

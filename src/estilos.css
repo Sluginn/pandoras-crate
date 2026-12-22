@@ -169,7 +169,7 @@ dialog {
 }
 dialog::backdrop { background: #1a0509e6; }
 body:has(dialog[open]) { overflow: hidden; }
-#cerrar { position: absolute; z-index: 5; top: 10px; right: 10px; width: 48px; height: 48px; display: grid; place-items: center; border: 0; border-radius: 6px; background: var(--hondo); }
+.cerrar { position: absolute; z-index: 5; top: 10px; right: 10px; width: 48px; height: 48px; display: grid; place-items: center; border: 0; border-radius: 6px; background: var(--hondo); }
 .escena { background: var(--rosa); padding: 72px 0 40px; overflow: hidden; }
 .grande { width: min(56vw, 300px); margin-left: max(16px, calc(50% - min(56vw, 300px) * .74)); perspective: 900px; }
 .grande .disco { inset: 2% auto auto 48%; width: 96%; height: 96%; }
@@ -185,15 +185,42 @@ summary { display: flex; justify-content: space-between; gap: 12px; padding: 10p
 summary::-webkit-details-marker { display: none; }
 summary:hover, details[open] summary { color: var(--lima); }
 .opciones { display: flex; flex-wrap: wrap; gap: 8px; padding: 2px 0 14px; }
-.opciones > * {
+.opciones > :not(p) {
   display: inline-flex; align-items: center; min-height: 44px; padding: 6px 14px; border: 2px solid currentColor;
   border-radius: 6px; background: none; font-size: 16px; font-weight: 600; text-decoration: none;
 }
-.opciones button { background: var(--lima); border-color: var(--lima); color: var(--hondo); }
+.opciones .fuerte { background: var(--lima); border-color: var(--lima); color: var(--hondo); }
 .opciones a:hover { color: var(--lima); }
 .pendiente { padding: 14px 0; border-block: 1px solid #fbe9e433; }
 .acciones { display: flex; flex-wrap: wrap; gap: 10px; }
 .nota { font-size: 15px; }
+.espera { flex-basis: 100%; font-size: 16px; }
+summary em { font-style: normal; font-size: 14px; font-weight: 650; color: var(--rosa); white-space: nowrap; margin-left: 6px; }
+
+/* Caja de Pandora: a pantalla completa, pensada también para grabarla en vertical */
+#pandora {
+  --s: min(58vw, 31dvh); width: 100vw; height: 100dvh; max-height: none; border-radius: 0; padding: 12px var(--margen) 24px;
+}
+#pandora[open] { display: grid; justify-items: center; align-content: safe center; gap: 24px; overflow-x: hidden; }
+#pandora .luz { opacity: .9; }
+.ventana { inset: -20% -10% calc(var(--s) * .04); overflow: hidden; }
+.sorpresa { position: absolute; left: calc(var(--s) * .22); bottom: calc(var(--s) * .16); width: var(--s); }
+.sorpresa .gira { animation: giro 1.8s linear infinite; }
+.resultado { width: 100%; min-height: 350px; align-content: start; text-align: center; display: grid; gap: 12px; }
+.resultado h2 { font-size: clamp(36px, 10vw, 76px); overflow-wrap: anywhere; min-height: 1.05em; }
+.resultado .rueda { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--rosa); }
+.resultado .quien { max-width: none; }
+.resultado .opciones { justify-content: center; }
+.resultado .espera { max-width: none; }
+.voz { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (min-width: 900px) {
+  #pandora { --s: min(34vw, 48dvh); }
+  #pandora[open] { grid-template-columns: 1fr 1.1fr; align-items: center; column-gap: 5vw; }
+  .resultado { text-align: left; align-content: center; }
+  .resultado h2 { font-size: clamp(44px, 5.6vw, 84px); }
+  .resultado .opciones { justify-content: flex-start; }
+}
+
 @media (min-width: 800px) {
   #ficha-cuerpo { display: grid; grid-template-columns: 1.1fr 1fr; min-height: 600px; }
   .escena { padding: 40px 0; overflow: clip; }

@@ -1,0 +1,93 @@
+import gsap from 'gsap';
+import { estado, opciones } from './canciones.js';
+import { esc, sinMovimiento } from './util.js';
+import { funda, vinilo } from './vinilo.js';
+
+const RELLENO = /interludio|skit|^intro$/i; // cortes que no son canciones
+
+/** Caja de Pandora: se abre la caja y sale una canción cualquiera de la colección. */
+export function crearPandora(discos, pedir) {
+  const dialogo = document.querySelector('#pandora');
+  const hueco = dialogo.querySelector('.sorpresa');
+  const titulo = dialogo.querySelector('h2');
+  const quien = dialogo.querySelector('.quien');
+  const acciones = dialogo.querySelector('.final');
+  const voz = dialogo.querySelector('.voz');
+  const canciones = discos.flatMap((disco, i) => disco.caras
+    .flatMap((c) => c.pistas)
+    .filter((p) => !RELLENO.test(p.titulo))
+    .map((p) => ({ disco, i, titulo: p.titulo })));
+  let bolsa = [];
+  let linea = null;
+  let elegida = null;
+
+  /** Saca de una bolsa barajada: no repite hasta que han salido todas. */
+  function sacar() {
+    if (!bolsa.length) {
+      const libres = canciones.filter((c) => !estado(c.disco, c.titulo).espera);
+      bolsa = gsap.utils.shuffle([...(libres.length ? libres : canciones)]);
+    }
+    return bolsa.pop();
+  }
+
+  function revelar() {
+    const { disco, titulo: nombre } = elegida;
+    titulo.textContent = nombre;
+    titulo.classList.remove('rueda');
+    quien.innerHTML = `${esc(disco.artista)}<br>${esc(disco.titulo)}`;
+    acciones.querySelector('.opciones').innerHTML = opciones(disco, nombre);
+    voz.textContent = `Ha salido ${nombre}, de ${disco.artista}`;
+  }
+
+  function abrir() {
+    linea?.kill();
+    elegida = sacar();
+    hueco.innerHTML = vinilo(elegida.disco, elegida.i) + funda(elegida.disco, elegida.i);
+    quien.innerHTML = '&nbsp;<br>&nbsp;';
+    voz.textContent = '';
+    if (!dialogo.open) dialogo.showModal();
+    dialogo.scrollTop = 0;
+    const [tapa, luz, mueble, fondo] = ['.tapa', '.luz', '.mueble', '.hueco'].map((s) => dialogo.querySelector(s));
+    const disco = hueco.querySelector('.disco');
+    if (sinMovimiento()) { gsap.set(disco, { yPercent: -38 }); revelar(); return; }
+
+    titulo.classList.add('rueda');
+    const rueda = { n: 0 };
+    let visto = -1;
+    const girar = () => {
+      const n = Math.floor(rueda.n);
+      if (n === visto) return;
+      visto = n;
+      titulo.textContent = gsap.utils.random(canciones).titulo;
+    };
+    gsap.set(mueble, { rotate: 0, x: 0 });
+    linea = gsap.timeline()
+      .set(acciones, { autoAlpha: 0 })
+      .set(luz, { opacity: 0, scaleY: 0.2 })
+      .set(tapa, { rotateX: 0, y: '118%' })
+      .set(hueco, { y: '95%', autoAlpha: 0 })
+      .set(fondo, { autoAlpha: 0 })
+      .to(rueda, { n: 34, duration: 2.7, ease: 'power2.out', onUpdate: girar }, 0)
+      .to(mueble, { rotate: 1.6, x: 5, duration: 0.07, repeat: 13, yoyo: true, ease: 'sine.inOut' }, 0.1)
+      .to(mueble, { rotate: 0, x: 0, duration: 0.1 }, 1.1)
+      .to(tapa, { rotateX: -28, y: 0, duration: 0.6, ease: 'back.out(1.6)' }, 1.2)
+      .set([hueco, fondo], { autoAlpha: 1 }, 1.3)
+      .to(luz, { opacity: 0.9, scaleY: 1, duration: 0.7, ease: 'power2.out' }, 1.3)
+      .add(revelar, 2.75)
+      .fromTo(titulo, { scale: 1.25 }, { scale: 1, duration: 0.5, ease: 'back.out(2)', immediateRender: false }, 2.75)
+      .to(hueco, { y: 0, duration: 0.8, ease: 'back.out(1.5)' }, 2.6)
+      .to(disco, { yPercent: -38, duration: 0.7, ease: 'power3.out' }, 3.1)
+      .to(acciones, { autoAlpha: 1, duration: 0.4 }, 3.3);
+  }
+
+  dialogo.addEventListener('click', (e) => {
+    const boton = e.target.closest('button');
+    if (!boton) return;
+    if (boton.id === 'otra') { abrir(); return; }
+    dialogo.close();
+    if (boton.id === 'ver-disco') location.hash = elegida.disco.id;
+    if (boton.dataset.pedir) pedir(boton.dataset.pedir, elegida.disco.artista);
+  });
+  dialogo.addEventListener('close', () => linea?.kill());
+  document.querySelector('#abrir-pandora').addEventListener('click', abrir);
+}
