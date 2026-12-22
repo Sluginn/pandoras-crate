@@ -40,6 +40,7 @@ header a { text-decoration: none; display: inline-flex; align-items: center; min
 .marca { font: 400 clamp(17px, 4.8vw, 21px)/1 var(--titulo); }
 header a { white-space: nowrap; }
 nav { font-size: clamp(15px, 4vw, 17px); display: flex; gap: clamp(14px, 2.5vw, 30px); }
+nav span { white-space: pre; }
 nav a:hover { color: var(--lima); }
 
 /* Portada y caja */
@@ -196,3 +197,4 @@ time { float: right; margin-left: 12px; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 @media (max-width: 420px) { .caras button { padding: 6px 11px; } }
+@media (max-width: 480px) { nav span { display: none; } nav { gap: 12px; } header { gap: 10px; } }

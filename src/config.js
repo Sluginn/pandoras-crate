@@ -2,7 +2,7 @@
 // Deja '' en lo que aún no tengas: la web se adapta sola.
 export const config = {
   // Usuario de TikTok sin la @. Ej.: 'pandorascrate'
-  tiktok: '',
+  tiktok: 'pandorascrate',
 
   // Enlace del formulario de Tally. Ej.: 'https://tally.so/r/abc123'
   formulario: '',
