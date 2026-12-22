@@ -1,5 +1,6 @@
 import videos from './datos/videos.json';
 import { config } from './config.js';
+import { botonLike, claveCancion } from './likes.js';
 import { dondeEscuchar, esc } from './util.js';
 
 const clave = (id, titulo) => `${id}|${titulo.trim().toLowerCase()}`;
@@ -30,5 +31,6 @@ export function opciones(disco, titulo) {
     ${video ? `<a class="${espera ? 'fuerte' : ''}" href="${esc(video.enlace)}" target="_blank" rel="noopener">Ver el vídeo</a>` : ''}
     ${dondeEscuchar(disco, titulo)
       .map(([sitio, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${sitio}</a>`)
-      .join('')}`;
+      .join('')}
+    ${botonLike(claveCancion(disco, titulo), titulo)}`;
 }

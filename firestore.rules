@@ -1,0 +1,26 @@
+rules_version = '2';
+
+// Pegar en Firebase: Firestore > Reglas > Publicar.
+// Todo está cerrado salvo el contador de likes, que solo admite sumar o quitar 1 a una clave por petición.
+service cloud.firestore {
+  match /databases/{base}/documents {
+    match /likes/totales {
+      allow get: if true;
+      allow create: if votoValido({});
+      allow update: if votoValido(resource.data);
+    }
+
+    function votoValido(antes) {
+      let despues = request.resource.data;
+      let clave = despues.ultimo;
+      return clave is string
+        // d_ disco, c_ canción, f_ futura compra
+        && clave.matches('^[dcf]_[a-z0-9_-]{1,120}$')
+        && despues.size() <= 2000
+        && despues.diff(antes).affectedKeys().hasOnly([clave, 'ultimo'])
+        && despues[clave] is int
+        && despues[clave] >= 0
+        && despues[clave] - antes.get(clave, 0) in [1, -1];
+    }
+  }
+}

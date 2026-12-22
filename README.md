@@ -62,6 +62,13 @@ la versión anterior; el motivo sale en la pestaña Actions.
 Cada vinilo de `src/datos/deseos.json` lleva `titulo` y `artista`, y si quieres `portada` y `enlace`. Con la lista vacía,
 la sección no sale. La de recomendar vinilos tampoco, hasta poner `formularioVinilos` en `src/config.js`.
 
+## Likes y tier list
+
+Funcionan con Firestore, el plan gratuito de Firebase, sin tarjeta ni cuentas de usuario. Se activan poniendo el ID del
+proyecto en `firebase` (`src/config.js`) y publicando las reglas de `firestore.rules`. Se guarda un único documento,
+`likes/totales`, con un contador por vinilo (`d_`), canción (`c_`) y futura compra (`f_`). No se guarda quién vota, así que
+el ranking es orientativo: alguien puede votar otra vez desde otro navegador.
+
 ## Tally
 
 El formulario debe tener dos campos ocultos, `cancion` y `artista`, puestos como respuesta por defecto de sus preguntas. Así se rellena solo al pedir una canción desde un disco.

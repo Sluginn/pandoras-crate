@@ -2,6 +2,7 @@ import gsap from 'gsap';
 import { estado, opciones } from './canciones.js';
 import { enlaceCompra, esc, sinMovimiento } from './util.js';
 import { girable } from './girar.js';
+import { botonLike, claveDisco } from './likes.js';
 import { vinilo3d } from './vinilo.js';
 
 /** Ficha de un disco. Cada una tiene su enlace (#id), ideal para compartir en TikTok. */
@@ -53,6 +54,7 @@ export function crearFicha(discos, pedir) {
           ${compra ? `<a class="boton${d.agotado ? ' suave' : ''}" href="${esc(compra.url)}" target="_blank" rel="noopener${compra.afiliado ? ' sponsored' : ''}">${d.agotado ? 'Agotado en' : 'Comprar en'} ${esc(compra.tienda)}</a>` : ''}
           ${d.discogs ? `<a class="boton suave" href="${esc(d.discogs)}" target="_blank" rel="noopener">Ver en Discogs</a>` : ''}
           <button class="boton suave" type="button" id="copiar">Copiar enlace</button>
+          ${botonLike(claveDisco(d), d.titulo)}
         </div>
         ${compra ? `<p class="nota">${d.notaCompra ? `${esc(d.notaCompra)} ` : ''}${compra.afiliado
           ? 'Enlace de afiliado: si compras, gano una pequeña comisión y a ti te cuesta lo mismo.'

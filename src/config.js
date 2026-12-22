@@ -10,6 +10,9 @@ export const config = {
   // Segundo formulario de Tally, para recomendar vinilos. Vacío: la sección no se muestra
   formularioVinilos: '',
 
+  // ID del proyecto de Firebase, para los likes y la tier list. Vacío: no se muestran. Ej.: 'pandoras-crate-1a2b3'
+  firebase: '',
+
   // ID de Amazon Afiliados. Ej.: 'pandoras-21'
   // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.
   amazonId: 'pandorascrate-21',

@@ -1,3 +1,4 @@
+import { botonLike, claveDisco } from './likes.js';
 import { esc } from './util.js';
 import { funda, vinilo } from './vinilo.js';
 
@@ -14,7 +15,7 @@ export function crearCatalogo(discos) {
     .map((d, i) => `<li><a href="#${esc(d.id)}">
       <span class="estuche">${vinilo(d, i)}${funda(d, i)}</span>
       <b>${esc(d.titulo)}</b><span>${esc(d.artista)}</span>
-    </a></li>`)
+    </a>${botonLike(claveDisco(d), d.titulo)}</li>`)
     .join('');
   const tarjetas = [...rejilla.children];
 

@@ -147,6 +147,38 @@ input { min-height: 48px; padding: 8px 14px; width: 100%; font-size: 17px; backg
 }
 
 /* Peticiones y pie */
+/* Likes: ocultos hasta que Firebase responde */
+.like { display: none; }
+.con-likes .like {
+  display: inline-flex; align-items: center; justify-self: start; gap: 7px; min-height: 44px; padding: 6px 12px 6px 0; border: 0;
+  background: none; color: inherit; font-weight: 650; font-variant-numeric: tabular-nums;
+}
+.like svg { width: 24px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linejoin: round; transition: transform .2s; }
+.like:hover svg { transform: scale(1.15); }
+.like[aria-pressed=true] svg { fill: currentColor; }
+.opciones .like, .acciones .like { padding-inline: 8px; }
+.resultado .like, .datos .like { color: var(--lima); }
+
+/* Tier list */
+#tier { background: var(--hondo); padding: 64px var(--margen) 72px; }
+#tier .cabecera { margin-bottom: 28px; }
+.pestanas { display: flex; flex-wrap: wrap; gap: 8px; grid-column: 1 / -1; }
+.pestanas button { min-height: 44px; padding: 6px 18px; border: 2px solid currentColor; border-radius: 6px; background: none; font-weight: 600; }
+.pestanas button[aria-pressed=true] { background: var(--lima); border-color: var(--lima); color: var(--hondo); }
+.niveles { display: grid; gap: 6px; }
+.nivel { display: grid; grid-template-columns: clamp(56px, 9vw, 104px) minmax(0, 1fr); min-height: 104px; background: var(--granate); }
+.nivel > b { display: grid; place-items: center; font: 400 clamp(34px, 5vw, 56px)/1 var(--titulo); color: var(--hondo); background: var(--lima); }
+.nivel:nth-child(2) > b { background: var(--rosa); }
+.nivel:nth-child(3) > b { background: #ee6a4d; }
+.nivel:nth-child(4) > b { background: #b98a86; }
+.nivel ul { list-style: none; margin: 0; padding: 12px; display: flex; flex-wrap: wrap; gap: 14px; }
+.nivel li { width: clamp(84px, 11vw, 124px); }
+.nivel a { display: grid; gap: 2px; text-decoration: none; }
+.nivel a > span { font-size: 15px; font-weight: 650; line-height: 1.2; margin-top: 6px; overflow-wrap: anywhere; }
+.nivel a > small { font-size: 14px; }
+.nivel a:hover > span { color: var(--lima); }
+.vacia { padding: 28px; background: var(--granate); max-width: none; }
+
 /* Futuras compras: mismas tarjetas que el catálogo, sin disco porque aún no lo tengo */
 #deseos { background: #ee6a4d; color: var(--hondo); padding: 64px var(--margen) 72px; }
 #deseos .cabecera { margin-bottom: 36px; }
