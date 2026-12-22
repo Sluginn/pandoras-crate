@@ -42,6 +42,7 @@ export function crearReproductor(discos, deseos) {
   let ultima = { posicion: 0, dura: 0, pausa: true };
   let saltando = false;
   let pausadoPorOtro = false;
+  let hastaPausa = 0; // Spotify tarda un poco en parar y aún manda datos de que suena
   let vez = 0; // al cerrar o cambiar, lo que estuviera a medias se descarta
 
   caja.hidden = false;
@@ -80,6 +81,7 @@ export function crearReproductor(discos, deseos) {
   /** Spotify no avisa de que una canción ha terminado: se deduce de la posición. */
   function alActualizar({ data }) {
     const { position, duration, isPaused } = data;
+    if (pausadoPorOtro && !isPaused && performance.now() < hastaPausa) return;
     if (saltando) {
       if (isPaused || !duration || position > duration - 1500) return; // aún manda datos de la anterior
       saltando = false;
@@ -142,9 +144,10 @@ export function crearReproductor(discos, deseos) {
 
   // Nunca suenan a la vez un fragmento de iTunes y Spotify
   alSonar.empieza = () => {
-    if (!mando || ultima.pausa) return;
+    if (!mando || pausadoPorOtro || (ultima.pausa && !saltando)) return;
     mando.pause();
     pausadoPorOtro = true;
+    hastaPausa = performance.now() + 2000;
   };
   alSonar.acaba = () => {
     if (!mando || !pausadoPorOtro) return;
