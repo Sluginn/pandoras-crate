@@ -1,6 +1,7 @@
 import gsap from 'gsap';
 import { estado, opciones } from './canciones.js';
 import { config } from './config.js';
+import { callarEfectos, prepararEfectos, sonarCofre } from './efectos.js';
 import { callar, preparar, sonar } from './sonido.js';
 import { esc, sinMovimiento } from './util.js';
 import { funda, vinilo } from './vinilo.js';
@@ -51,7 +52,7 @@ export function crearPandora(discos, pedir) {
     sinSonido = !sinSonido;
     try { localStorage.setItem('silencio', sinSonido ? '1' : '0'); } catch { /* modo privado */ }
     rotularSonido();
-    if (sinSonido) callar(); else sonar(elegida.disco, elegida.titulo);
+    if (sinSonido) { callar(); callarEfectos(); } else sonar(elegida.disco, elegida.titulo);
   }
   rotularSonido();
 
@@ -98,7 +99,8 @@ export function crearPandora(discos, pedir) {
     linea?.kill();
     callar();
     elegida = sacar();
-    if (!mudo()) preparar(elegida.disco, elegida.titulo);
+    callarEfectos();
+    if (!mudo()) { preparar(elegida.disco, elegida.titulo); prepararEfectos(); }
     quien.innerHTML = '&nbsp;<br>&nbsp;';
     voz.textContent = '';
     if (!dialogo.open) dialogo.showModal();
@@ -120,6 +122,7 @@ export function crearPandora(discos, pedir) {
     sitioDialogo.classList.add('listo');
     const { linea: cofreAbre, revela } = cofre.abrir(elegida.disco);
     if (!cofreAbre) { gsap.set(acciones, { autoAlpha: 1 }); revelar(); return; }
+    if (!mudo()) sonarCofre(revela - 2.5);
     linea = gsap.timeline()
       .set(acciones, { autoAlpha: 0 })
       .add(cofreAbre, 0)
@@ -136,6 +139,7 @@ export function crearPandora(discos, pedir) {
     if (sinMovimiento()) { gsap.set(disco, { yPercent: -38 }); revelar(); return; }
 
     gsap.set(mueble, { rotate: 0, x: 0 });
+    if (!mudo()) sonarCofre();
     linea = gsap.timeline()
       .set(acciones, { autoAlpha: 0 })
       .set(luz, { opacity: 0, scaleY: 0.2 })
@@ -168,6 +172,7 @@ export function crearPandora(discos, pedir) {
     turno += 1;
     linea?.kill();
     callar();
+    callarEfectos();
     if (cofre) { cofre.cerrar(); cofre.montar(sitioInicio); }
   });
   document.querySelector('#abrir-pandora').addEventListener('click', abrir);

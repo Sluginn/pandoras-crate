@@ -18,7 +18,7 @@ export function crearTier(discos, deseos) {
     Canciones: discos.flatMap((d, i) => d.caras.flatMap((c) => c.pistas)
       .map((p) => ({ d, i, titulo: p.titulo, clave: claveCancion(d, p.titulo), enlace: d.id }))),
     ...(deseos.length && {
-      'Futuras compras': deseos.map((d, i) => ({ d, i: i + 2, titulo: d.titulo, clave: claveFutura(d), enlace: 'deseos' })),
+      'Futuras compras': deseos.map((d, i) => ({ d, i: i + 2, titulo: d.titulo, clave: claveFutura(d), enlace: d.id })),
     }),
   };
   let grupo = 'Vinilos';

@@ -22,20 +22,20 @@ export function estado(disco, titulo) {
 }
 
 /** Botones de una canción: pedirla, ver su vídeo y escucharla. */
-export function opciones(disco, titulo) {
+export function opciones(disco, titulo, artista) {
   const { video, espera } = estado(disco, titulo);
   const fecha = espera?.toLocaleDateString('es-ES', { day: 'numeric', month: 'long' });
   const trozo = fragmento(disco, titulo);
   return `
-    ${espera
+    ${disco.futura ? '' : espera
       ? `<p class="espera">Ya ha salido en TikTok. Se podrá volver a pedir el ${fecha}.</p>`
       : `<button class="fuerte" type="button" data-pedir="${esc(titulo)}">Pedir canción</button>`}
     ${video ? `<a class="${espera ? 'fuerte' : ''}" href="${esc(video.enlace)}" target="_blank" rel="noopener">Ver el vídeo</a>` : ''}
     ${botonSonido(disco, titulo)}
-    ${dondeEscuchar(disco, titulo)
+    ${dondeEscuchar(artista ? { artista } : disco, titulo)
       .map(([sitio, url]) => [sitio, sitio === 'Apple Music' && trozo ? trozo.enlace : url])
       .map(([sitio, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${sitio}</a>`)
       .join('')}
-    ${botonLike(claveCancion(disco, titulo), titulo)}
+    ${disco.futura ? '' : botonLike(claveCancion(disco, titulo), titulo)}
     ${trozo ? `<p class="cortesia">Fragmento cortesía de iTunes.${controlVolumen()}</p>` : ''}`;
 }

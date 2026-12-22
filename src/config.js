@@ -23,7 +23,7 @@ export const config = {
   segundosFragmento: 10,
 
   // Posición inicial del control de volumen, de 0 a 1. Después manda lo que elija cada persona
-  volumen: 0.4,
+  volumen: 0.5,
 
   // ID de Amazon Afiliados. Ej.: 'pandoras-21'
   // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.

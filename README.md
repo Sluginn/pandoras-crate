@@ -102,3 +102,12 @@ El formulario debe tener dos campos ocultos, `cancion` y `artista`, puestos como
 - La caja plana de antes sigue guardada: sale si el navegador no tiene WebGL, o con `cofre: 'plano'` en `src/config.js`. Para compararlas: `?cofre=plano`.
 - Mientras carga se ve `public/cofre.webp`, una foto del propio cofre en la misma postura. Si cambias el cofre, repítela: `npx vite` y abre `/herramientas/cartel.html`, que la descarga.
 - `volumen` en `src/config.js` es el volumen inicial de los fragmentos. Cada persona lo cambia con el control y el navegador lo recuerda; en iPhone no sale porque Apple no deja.
+
+## Próximas compras: fichas y canciones
+
+- Cada vinilo de `src/datos/deseos.json` tiene su ficha y su enlace (`#su-id`). Las canciones salen del campo `itunes` (el número del álbum en Apple Music): después de añadir uno, ejecuta `node herramientas/fragmentos.js`.
+- Cuando lo compres, pásalo a `vinilos.json` con el mismo `id` y quítalo de `deseos.json`: el enlace seguirá siendo el mismo.
+
+## Sonido del cofre
+
+`src/efectos.js` lo genera con Web Audio (golpes, cerradura, bisagra y campanas), sin grabaciones de nadie. Sigue al control de volumen y a «Quitar sonido».

@@ -1,4 +1,5 @@
 // Busca en iTunes el fragmento oficial de cada canción y actualiza src/datos/fragmentos.json.
+// También saca las canciones de las próximas compras a src/datos/canciones-deseos.json.
 // Solo guarda enlaces, nunca el audio. Uso: node herramientas/fragmentos.js
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -40,4 +41,24 @@ for (const disco of discos) {
   console.log(`${disco.titulo}: ${Object.keys(salida[disco.id]).length} de ${mias.length} (iTunes: ${pistas.map((p) => p.trackName).filter((n) => !mias.some((m) => limpiar(m.titulo) === limpiar(n))).join(' | ')})`);
   await new Promise((ok) => { setTimeout(ok, 1500); });
 }
+
+// Próximas compras: las canciones son las del álbum en iTunes, en su orden
+const futuras = {};
+for (const deseo of leer('../src/datos/deseos.json')) {
+  if (!deseo.itunes) continue;
+  const r = await fetch(`https://itunes.apple.com/lookup?id=${deseo.itunes}&entity=song&country=ES&limit=200`);
+  const [album, ...pistas] = (await r.json()).results;
+  futuras[deseo.id] = {
+    anio: Number(album.releaseDate.slice(0, 4)),
+    pistas: pistas.filter((p) => p.kind === 'song').map((p) => ({
+      titulo: p.trackName.replace(/([([])feat\. /i, '$1con '),
+      ...(/^varios/i.test(deseo.artista) && { artista: p.artistName }),
+      duracion: `${Math.floor(p.trackTimeMillis / 60000)}:${String(Math.floor(p.trackTimeMillis / 1000) % 60).padStart(2, '0')}`,
+      ...(p.previewUrl && { audio: p.previewUrl, enlace: p.trackViewUrl.replace(/&uo=\d+/, '') }),
+    })),
+  };
+  console.log(`${deseo.titulo}: ${futuras[deseo.id].pistas.length} de ${album.trackCount} (${album.collectionName}, ${album.artistName})`);
+  await new Promise((ok) => { setTimeout(ok, 1500); });
+}
+writeFileSync(new URL('../src/datos/canciones-deseos.json', import.meta.url), `${JSON.stringify(futuras, null, 1)}\n`);
 writeFileSync(destino, `${JSON.stringify(salida, null, 2)}\n`);

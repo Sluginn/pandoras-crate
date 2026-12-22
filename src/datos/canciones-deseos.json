@@ -1,0 +1,2110 @@
+{
+ "un-verano-sin-ti": {
+  "anio": 2022,
+  "pistas": [
+   {
+    "titulo": "Moscow Mule",
+    "duracion": "4:05",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/3a/85/9b3a85d7-3544-0a83-76cf-18dd022e143b/mzaf_2334221945359492587.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/moscow-mule/1622045624?i=1622045625"
+   },
+   {
+    "titulo": "Después de la Playa",
+    "duracion": "3:50",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/c6/a0/f6c6a092-1690-3328-907d-280a8ba6adac/mzaf_4195200870757777362.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/despu%C3%A9s-de-la-playa/1622045624?i=1622045626"
+   },
+   {
+    "titulo": "Me Porto Bonito",
+    "duracion": "2:58",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/84/a2/9a84a2ea-eb19-12e2-2aaf-627fdee22545/mzaf_17649029454870883985.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/me-porto-bonito/1622045624?i=1622045634"
+   },
+   {
+    "titulo": "Tití Me Preguntó",
+    "duracion": "4:03",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/c1/61/eec16130-2d09-e5a6-891e-21178c56436a/mzaf_507894679185476986.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/tit%C3%AD-me-pregunt%C3%B3/1622045624?i=1622045635"
+   },
+   {
+    "titulo": "Un Ratito",
+    "duracion": "2:56",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/b5/bc/43b5bce5-570b-785a-689b-93cd9a54dc66/mzaf_15429211941515184697.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/un-ratito/1622045624?i=1622045637"
+   },
+   {
+    "titulo": "Yo No Soy Celoso",
+    "duracion": "3:50",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/9e/72/c19e725f-8c6a-f827-be0c-eef1598f0f6b/mzaf_9479140931594813474.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/yo-no-soy-celoso/1622045624?i=1622045640"
+   },
+   {
+    "titulo": "Tarot",
+    "duracion": "3:57",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/23/dd/9323ddbb-4a2c-249b-9e39-88703c567f41/mzaf_12486720115800977792.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/tarot/1622045624?i=1622045643"
+   },
+   {
+    "titulo": "Neverita",
+    "duracion": "2:53",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/26/dd/2326dd0b-f117-306c-8454-be8934ffb402/mzaf_18297346266039659444.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/neverita/1622045624?i=1622045948"
+   },
+   {
+    "titulo": "La Corriente",
+    "duracion": "3:18",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/0c/b8/4a0cb8ab-b0e3-baff-14d2-2b7490168e16/mzaf_6396147887223988741.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-corriente/1622045624?i=1622045951"
+   },
+   {
+    "titulo": "Efecto",
+    "duracion": "3:33",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/ec/7b/4eec7bd9-982c-bb39-4acb-77d724502e8a/mzaf_9582878707075648609.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/efecto/1622045624?i=1622045954"
+   },
+   {
+    "titulo": "Party",
+    "duracion": "3:47",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/e9/37/eae937e1-34a1-b47d-8f99-e725e30a51db/mzaf_12388599992272735639.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/party/1622045624?i=1622045955"
+   },
+   {
+    "titulo": "Aguacero",
+    "duracion": "3:30",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/fa/03/98fa0366-fd41-b3ee-2307-c1a5b6f68050/mzaf_4495795716019268936.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/aguacero/1622045624?i=1622045958"
+   },
+   {
+    "titulo": "Enséñame a Bailar",
+    "duracion": "2:56",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/5c/bc/d25cbc2c-9333-e77b-116b-97aa3df37dbd/mzaf_17984155223864039749.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ens%C3%A9%C3%B1ame-a-bailar/1622045624?i=1622045961"
+   },
+   {
+    "titulo": "Ojitos Lindos",
+    "duracion": "4:18",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/ae/81/72ae81c2-4ef3-b998-40b6-563c0609509f/mzaf_12868850384306577273.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ojitos-lindos/1622045624?i=1622045962"
+   },
+   {
+    "titulo": "Dos Mil 16",
+    "duracion": "3:28",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/34/81/2c3481a8-c0a1-ce8f-760c-da9debedc7a2/mzaf_4753365874605227736.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/dos-mil-16/1622045624?i=1622045964"
+   },
+   {
+    "titulo": "El Apagón",
+    "duracion": "3:21",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/1a/d2/881ad258-4d49-a5d0-3b35-1b318d527197/mzaf_3975222456564799946.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/el-apag%C3%B3n/1622045624?i=1622046221"
+   },
+   {
+    "titulo": "Otro Atardecer",
+    "duracion": "4:04",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/5f/85/3e5f858c-d5e2-76d2-f093-6e3e738b15af/mzaf_11064066927076408850.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/otro-atardecer/1622045624?i=1622046222"
+   },
+   {
+    "titulo": "Un Coco",
+    "duracion": "3:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/fe/3c/23fe3c8e-f711-f1aa-09a7-0ee6d722ce0b/mzaf_12118970714648286716.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/un-coco/1622045624?i=1622046230"
+   },
+   {
+    "titulo": "Andrea",
+    "duracion": "5:39",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/a6/31/05a631fa-1b1b-34da-8142-d52aeb58eebf/mzaf_13202829663887568334.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/andrea/1622045624?i=1622046232"
+   },
+   {
+    "titulo": "Me Fui de Vacaciones",
+    "duracion": "3:00",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/1a/db/a91adb07-ba1b-4560-b1f1-961fec8654dc/mzaf_8216769890898312299.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/me-fui-de-vacaciones/1622045624?i=1622046237"
+   },
+   {
+    "titulo": "Un Verano Sin Ti",
+    "duracion": "2:28",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/21/aa/2921aa77-0a9b-4771-a6e9-2db85f177444/mzaf_11940520242658716528.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/un-verano-sin-ti/1622045624?i=1622046238"
+   },
+   {
+    "titulo": "Agosto",
+    "duracion": "2:19",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/01/91/3a019166-5b98-0bc0-6fc8-f932c083698d/mzaf_482821382924691081.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/agosto/1622045624?i=1622046243"
+   },
+   {
+    "titulo": "Callaita",
+    "duracion": "4:10",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/02/45/a40245c1-ab0e-273b-3ea8-d9fd621fed4c/mzaf_4314948787458058017.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/callaita/1622045624?i=1622046245"
+   }
+  ]
+ },
+ "tres-creus": {
+  "anio": 2024,
+  "pistas": [
+   {
+    "titulo": "Aimbot",
+    "duracion": "1:43",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/66/6d/bb666dc6-811e-6d51-5865-9c11cc4e763e/mzaf_15461739043278186019.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/aimbot/1784121564?i=1784121568"
+   },
+   {
+    "titulo": "Telekinesis",
+    "duracion": "1:07",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/77/e2/4d77e2cb-0da1-4630-d9d9-039cc1f18f99/mzaf_9747212252518073496.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/telekinesis/1784121564?i=1784121570"
+   },
+   {
+    "titulo": "ABC",
+    "duracion": "3:01",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/68/75/a2687563-89fa-98f6-2246-4513a9c926de/mzaf_1007349736808479752.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/abc/1784121564?i=1784121572"
+   },
+   {
+    "titulo": "Masa Madre",
+    "duracion": "2:06",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/05/20/ae05206c-0e34-62ba-b563-8a7bb6400441/mzaf_1521731670105787854.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/masa-madre/1784121564?i=1784121573"
+   },
+   {
+    "titulo": "M.A.N.",
+    "duracion": "3:13",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/bb/f6/3ebbf69e-7666-2260-3cd1-d84aa392bbad/mzaf_6334056730103319991.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/m-a-n/1784121564?i=1784121575"
+   },
+   {
+    "titulo": "Infrarrojo / Ultravioleta",
+    "duracion": "2:23",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/0d/2b/490d2b84-dd96-63bd-6de6-4a4eee059bf0/mzaf_804100945654704595.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/infrarrojo-ultravioleta/1784121564?i=1784121578"
+   },
+   {
+    "titulo": "Triple Six",
+    "duracion": "2:06",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/30/1a/b0301a5e-87bf-e80d-e024-f90b66c6f688/mzaf_15064750471788785392.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/triple-six/1784121564?i=1784121579"
+   },
+   {
+    "titulo": "Dálmatas",
+    "duracion": "2:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/72/20/4b7220df-a0ec-5044-5d2e-b82ac6aab013/mzaf_14928400060224599910.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/d%C3%A1lmatas/1784121564?i=1784121580"
+   },
+   {
+    "titulo": "Nos Creíamos Kies",
+    "duracion": "3:32",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/49/a4/3e49a454-b9bc-6c51-cba6-bbcdf7deb2ba/mzaf_6649659674923367392.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/nos-cre%C3%ADamos-kies/1784121564?i=1784121582"
+   },
+   {
+    "titulo": "Tres Creus",
+    "duracion": "2:09",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/e3/82/18e38215-33ef-a000-c892-677712065806/mzaf_3052998260313886431.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/tres-creus/1784121564?i=1784121583"
+   }
+  ]
+ },
+ "sayonara": {
+  "anio": 2024,
+  "pistas": [
+   {
+    "titulo": "TE VI EN MIS PESADILLAS",
+    "duracion": "2:36",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/70/33/677033fe-7116-9341-cef6-73d80ec27e72/mzaf_11129126809874545521.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/te-vi-en-mis-pesadillas/1742298801?i=1742298810"
+   },
+   {
+    "titulo": "KAWA",
+    "duracion": "2:24",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/77/fe/c277fef9-aa1e-4e59-0624-e170c9ca61a7/mzaf_5818415566382434894.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/kawa/1742298801?i=1742298814"
+   },
+   {
+    "titulo": "GATITAS SANDUNGUERAS VOL.1",
+    "duracion": "2:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/fa/fa/cefafa62-2ef4-2d1e-97a2-481b7df91ff1/mzaf_13735617006320892939.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/gatitas-sandungueras-vol-1/1742298801?i=1742298815"
+   },
+   {
+    "titulo": "PLN",
+    "duracion": "2:45",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/b9/f9/81b9f9f2-89eb-b335-b10c-1d8bd9509535/mzaf_829104454402715281.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/pln/1742298801?i=1742298816"
+   },
+   {
+    "titulo": "FATAL FANTASSY",
+    "duracion": "2:28",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/66/c0/9766c01c-2c2f-9167-13f8-8d9af58a9fe8/mzaf_8612956303389696181.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/fatal-fantassy/1742298801?i=1742298817"
+   },
+   {
+    "titulo": "LENTITO",
+    "duracion": "3:23",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/fa/ec/09faec6b-8a4b-3e21-cb6c-8c0a1631cc28/mzaf_12441287147738155967.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/lentito/1742298801?i=1742298824"
+   },
+   {
+    "titulo": "1000CANCIONES",
+    "duracion": "4:06",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/c4/45/58c445e3-2934-aa6f-a06c-13984c69008f/mzaf_3812195550883792220.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/1000canciones/1742298801?i=1742298827"
+   },
+   {
+    "titulo": "BYAK",
+    "duracion": "3:36",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/bb/25/f0bb25bf-a1e6-5a7f-b4f1-4a2f0b6d2120/mzaf_7655940955662331993.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/byak/1742298801?i=1742299131"
+   },
+   {
+    "titulo": "SIN PODERES",
+    "duracion": "3:26",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/14/4a/e5144a15-bf8a-c784-7cbc-ead3a82db9dd/mzaf_5489843871004070701.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sin-poderes/1742298801?i=1742299134"
+   },
+   {
+    "titulo": "MAMI 100PRE SABE (INTERLUDE)",
+    "duracion": "2:17",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/42/7a/23427ac7-0e4d-3f70-a532-314dfa1ea382/mzaf_4972376529448714677.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/mami-100pre-sabe-interlude/1742298801?i=1742299135"
+   },
+   {
+    "titulo": "EN PR NO HACE FRÍO",
+    "duracion": "3:01",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/94/77/aa94779e-3c0f-a054-1143-5358a07b0d6a/mzaf_11289741500628271454.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/en-pr-no-hace-fr%C3%ADo/1742298801?i=1742299154"
+   },
+   {
+    "titulo": "A MI NOMBRE",
+    "duracion": "3:28",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/16/d6/e916d6b2-a94e-8e69-d3a9-5e2a8e355cf4/mzaf_3216979159088617615.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/a-mi-nombre/1742298801?i=1742299309"
+   },
+   {
+    "titulo": "QUIÉN TE QUIERE COMO EL NENE",
+    "duracion": "3:03",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/14/80/191480b1-91c6-ac64-5816-c8ab33dbbb54/mzaf_17448104524506201262.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/qui%C3%A9n-te-quiere-como-el-nene/1742298801?i=1742299312"
+   },
+   {
+    "titulo": "MAJIN BUU",
+    "duracion": "2:56",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/1e/3e/f91e3ec2-b71c-fa08-3cc6-e1ec7ad1a071/mzaf_3272715666885286865.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/majin-buu/1742298801?i=1742299321"
+   },
+   {
+    "titulo": "YOKO",
+    "duracion": "3:27",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/ab/ac/d3abacd4-c8e9-dcc3-edc5-ea712654d3bc/mzaf_4221263252898779544.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/yoko/1742298801?i=1742299324"
+   },
+   {
+    "titulo": "QUIZÁS SI QUIZÁS NO",
+    "duracion": "3:23",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/0d/a7/050da762-1e72-0f93-c96f-57fb2d36dd8f/mzaf_10029435406623564154.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/quiz%C3%A1s-si-quiz%C3%A1s-no/1742298801?i=1742299325"
+   },
+   {
+    "titulo": "RAMONA FLOWERS",
+    "duracion": "3:00",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/94/e8/e094e802-159b-bde6-ef4d-12248122f311/mzaf_6404877679205322021.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ramona-flowers/1742298801?i=1742299326"
+   },
+   {
+    "titulo": "FUNERAL",
+    "duracion": "2:29",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/e7/74/f6e77466-9942-d139-40e9-dac0506d5816/mzaf_6715241577475631437.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/funeral/1742298801?i=1742299333"
+   },
+   {
+    "titulo": "GOLDEN GUN",
+    "duracion": "4:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/91/0e/09910ec7-2d88-d9f2-215b-10bd8d4e5ae0/mzaf_13730788541460933188.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/golden-gun/1742298801?i=1742299334"
+   },
+   {
+    "titulo": "NO LLORES SI ME VOY",
+    "duracion": "2:40",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/5b/93/0e5b93c6-ea16-2794-efbc-f83cf79fce91/mzaf_3310189560183654798.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/no-llores-si-me-voy/1742298801?i=1742299335"
+   }
+  ]
+ },
+ "yhlqmdlg": {
+  "anio": 2020,
+  "pistas": [
+   {
+    "titulo": "Si Veo a Tu Mamá",
+    "duracion": "2:50",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/cd/a2/b3cda27f-382a-ed21-b6b9-2d6d1d4c5bbe/mzaf_15368178672903748165.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/si-veo-a-tu-mam%C3%A1/1500776322?i=1500776323"
+   },
+   {
+    "titulo": "La Difícil",
+    "duracion": "2:43",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/bb/07/3dbb070e-7def-6973-fb9d-a2ba6e23ade2/mzaf_10872476211479128210.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-dif%C3%ADcil/1500776322?i=1500776327"
+   },
+   {
+    "titulo": "Pero Ya No",
+    "duracion": "2:40",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/4c/8e/884c8ebc-c213-4f9e-2ebc-22b748d66fff/mzaf_6660624276214368078.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/pero-ya-no/1500776322?i=1500776329"
+   },
+   {
+    "titulo": "La Santa",
+    "duracion": "3:26",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/6e/c5/ad6ec577-7790-bba5-12cb-5f78c87e07f9/mzaf_4789972617466519274.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-santa/1500776322?i=1500776330"
+   },
+   {
+    "titulo": "Yo Perreo Sola",
+    "duracion": "2:52",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/45/0c/dd450c77-20ac-97a8-4b6f-189de32647b5/mzaf_3088503985720431976.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/yo-perreo-sola/1500776322?i=1500776331"
+   },
+   {
+    "titulo": "Bichiyal",
+    "duracion": "3:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/f0/fa/71f0faaa-bd26-006b-6060-6f6700bbe0fe/mzaf_1676135694668797571.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/bichiyal/1500776322?i=1500776332"
+   },
+   {
+    "titulo": "Soliá",
+    "duracion": "2:39",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/d8/4b/e9d84bc4-48ab-cd48-4114-f72359e62d68/mzaf_6762542665764117915.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/soli%C3%A1/1500776322?i=1500776338"
+   },
+   {
+    "titulo": "La Zona",
+    "duracion": "2:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/72/1a/ab721ae7-6281-e3a7-ea65-bab65a0d20ae/mzaf_4876322880574549450.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-zona/1500776322?i=1500776345"
+   },
+   {
+    "titulo": "Qué Malo",
+    "duracion": "2:47",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/69/27/6d6927d3-0094-43fc-0bd9-5d4642e4669d/mzaf_15517638883767534752.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/qu%C3%A9-malo/1500776322?i=1500776918"
+   },
+   {
+    "titulo": "Vete",
+    "duracion": "3:12",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/ed/26/9eed26a0-2242-8bb7-6232-03248ff65f38/mzaf_11531603017291507693.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/vete/1500776322?i=1500776923"
+   },
+   {
+    "titulo": "Ignorantes",
+    "duracion": "3:30",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/cd/6f/e5cd6f7a-846c-791b-6ecc-519f85fa94da/mzaf_1308995959799076230.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ignorantes/1500776322?i=1500776927"
+   },
+   {
+    "titulo": "A Tu Merced",
+    "duracion": "2:55",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/ec/ef/17eceff9-59e2-3dbc-2395-eb83903b7d03/mzaf_3226979305489942701.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/a-tu-merced/1500776322?i=1500776929"
+   },
+   {
+    "titulo": "Una Vez",
+    "duracion": "3:52",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/c0/41/46c041e9-f14c-8603-5085-02a5f3b47f56/mzaf_11164911546524632035.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/una-vez/1500776322?i=1500776933"
+   },
+   {
+    "titulo": "Safaera",
+    "duracion": "4:55",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/ba/e3/ddbae3c9-29ea-d596-96ba-dd322272c5f6/mzaf_14005940560076990317.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/safaera/1500776322?i=1500776935"
+   },
+   {
+    "titulo": "25/8",
+    "duracion": "4:03",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/36/f2/9a36f259-8848-2071-4c41-4824e67a495b/mzaf_14902156511595530735.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/25-8/1500776322?i=1500776940"
+   },
+   {
+    "titulo": "Está Cabrón Ser Yo",
+    "duracion": "3:47",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/b9/fb/6db9fb6a-e82d-88f9-e6fe-528228bfb696/mzaf_3381254398597382905.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/est%C3%A1-cabr%C3%B3n-ser-yo/1500776322?i=1500776941"
+   },
+   {
+    "titulo": "Puesto Pa' Guerrial",
+    "duracion": "3:10",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/3c/97/1b3c97cb-46b4-d6d5-484b-cd8266cfb87d/mzaf_10196114829341647339.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/puesto-pa-guerrial/1500776322?i=1500776942"
+   },
+   {
+    "titulo": "P FKN R",
+    "duracion": "4:18",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/a9/6f/4ca96fbb-0de5-1be1-158a-cc9ce067efd3/mzaf_8742129972001016938.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/p-fkn-r/1500776322?i=1500777216"
+   },
+   {
+    "titulo": "Hablamos Mañana",
+    "duracion": "4:00",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/cf/c7/5acfc710-72c4-1e94-48f6-e6fc16027ce7/mzaf_840494307773623293.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/hablamos-ma%C3%B1ana/1500776322?i=1500777233"
+   },
+   {
+    "titulo": "<3",
+    "duracion": "2:37",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/12/e7/6f12e7b5-23f1-7deb-d082-9e13b6d64ad7/mzaf_2161178922395802461.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/3/1500776322?i=1500777234"
+   }
+  ]
+ },
+ "timelezz": {
+  "anio": 2021,
+  "pistas": [
+   {
+    "titulo": "Dilema",
+    "duracion": "2:00",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/b7/89/36b7891e-03e9-2164-c0d9-6718c127e2b6/mzaf_8682435170481079067.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/dilema/1582681346?i=1582681347"
+   },
+   {
+    "titulo": "Tokyo",
+    "duracion": "3:22",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/20/76/57207629-5458-132b-0f24-5dd360b6034e/mzaf_3363387678773401162.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/tokyo/1582681346?i=1582681822"
+   },
+   {
+    "titulo": "Esta Dejá",
+    "duracion": "4:01",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/e3/85/ade38518-b108-9079-e65d-0bcca03e92d0/mzaf_12111206175898767262.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/esta-dej%C3%A1/1582681346?i=1582682161"
+   },
+   {
+    "titulo": "Ley Seca",
+    "duracion": "4:23",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/4c/d2/fb4cd28e-265b-2c0d-8c0c-cdd4e945ef13/mzaf_11589574392039886839.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ley-seca/1582681346?i=1582682921"
+   },
+   {
+    "titulo": "Los Rompediskoteca",
+    "duracion": "3:02",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/78/10/8b781023-7cb4-cfe2-ad46-554047c95985/mzaf_8190162384933334813.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/los-rompediskoteca/1582681346?i=1582683269"
+   },
+   {
+    "titulo": "En Mi Cuarto",
+    "duracion": "3:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/a2/3c/aaa23c37-05c8-a3dd-2746-06efc538b8a1/mzaf_6408003310677001725.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/en-mi-cuarto/1582681346?i=1582683803"
+   },
+   {
+    "titulo": "Mi Vicio",
+    "duracion": "3:40",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/72/49/0872499b-cd12-6f40-4d44-045760b173c5/mzaf_16072819993365066410.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/mi-vicio/1582681346?i=1582683804"
+   },
+   {
+    "titulo": "Dale Como Es",
+    "duracion": "3:07",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/4c/c9/564cc966-b134-ea3b-d5ef-f86120b22646/mzaf_14230138284229044613.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/dale-como-es/1582681346?i=1582684751"
+   },
+   {
+    "titulo": "Nos Matamos",
+    "duracion": "4:30",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/f0/00/7cf00027-dedd-ffe5-d16d-db65ca2956aa/mzaf_15292798422950850627.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/nos-matamos/1582681346?i=1582685180"
+   },
+   {
+    "titulo": "Ropa Interior",
+    "duracion": "4:10",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/cd/c5/aecdc573-93d1-806a-3994-38509a8ed152/mzaf_16643248443571365246.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ropa-interior/1582681346?i=1582685754"
+   },
+   {
+    "titulo": "Los Bandoleros",
+    "duracion": "4:33",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/68/d5/2768d5c5-4895-ffe7-86e9-a967cc3dd3fe/mzaf_6010950411350342926.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/los-bandoleros/1582681346?i=1582686622"
+   },
+   {
+    "titulo": "Me Extraña",
+    "duracion": "3:54",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/27/03/85270312-4920-430c-3490-7707412afb35/mzaf_2534930506499037132.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/me-extra%C3%B1a/1582681346?i=1582687348"
+   },
+   {
+    "titulo": "Dile (Homenaje)",
+    "duracion": "3:48",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/25/27/762527de-ca04-b762-07bb-43a4b5bc71a8/mzaf_8756321351516462327.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/dile-homenaje/1582681346?i=1582687728"
+   },
+   {
+    "titulo": "Christian Dior",
+    "duracion": "2:26",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/fc/14/ecfc14e9-c6df-6936-4c35-bf49a36c681f/mzaf_2532745394878386704.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/christian-dior/1582681346?i=1582688154"
+   },
+   {
+    "titulo": "Los Bo",
+    "duracion": "3:58",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/15/d3/ce15d302-2e72-0599-33f5-e94f0f48d121/mzaf_9339817150630704233.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/los-bo/1582681346?i=1582688476"
+   },
+   {
+    "titulo": "Kobe En LA 2.0",
+    "duracion": "6:31",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/21/2c/06212c83-8dd6-7f4c-0747-048727e5800e/mzaf_12464002514834380132.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/kobe-en-la-2-0/1582681346?i=1582688926"
+   },
+   {
+    "titulo": "Eternamente",
+    "duracion": "3:29",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/ec/36/1fec36a6-e955-b2ba-9ab8-bcf6752e5a1f/mzaf_9904228426287456798.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/eternamente/1582681346?i=1582689968"
+   }
+  ]
+ },
+ "el-madrileno": {
+  "anio": 2021,
+  "pistas": [
+   {
+    "titulo": "Demasiadas Mujeres",
+    "duracion": "2:33",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/07/b1/4807b1cf-b666-af4f-cde2-d14ceac58c44/mzaf_5263350513850309867.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/demasiadas-mujeres/1548535189?i=1548535190"
+   },
+   {
+    "titulo": "Tú Me Dejaste De Querer",
+    "duracion": "3:18",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/c0/d9/a4c0d90a-666d-6e06-c6e3-dc589f0c1afc/mzaf_16687581266652500887.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/t%C3%BA-me-dejaste-de-querer/1548535189?i=1548535191"
+   },
+   {
+    "titulo": "Comerte Entera",
+    "duracion": "2:54",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/d0/1e/c7d01ee2-7bd6-f445-dbc4-c672dedac4de/mzaf_2273044280618064118.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/comerte-entera/1548535189?i=1548535192"
+   },
+   {
+    "titulo": "Nunca Estoy",
+    "duracion": "2:42",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/04/f7/6104f7db-890a-9c4c-28e6-8ba584977927/mzaf_1359533978395966563.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/nunca-estoy/1548535189?i=1548535194"
+   },
+   {
+    "titulo": "Párteme La Cara",
+    "duracion": "2:47",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/b0/7d/24b07d78-ad33-3197-4ee0-4e16cd68ed91/mzaf_18314863769798848655.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/p%C3%A1rteme-la-cara/1548535189?i=1548535195"
+   },
+   {
+    "titulo": "Ingobernable",
+    "duracion": "3:07",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/c3/0f/83c30fc8-b2fb-e9c6-fab5-506526b29feb/mzaf_18218397826655066746.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ingobernable/1548535189?i=1548535196"
+   },
+   {
+    "titulo": "Nominao",
+    "duracion": "2:56",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/8f/53/c78f537e-3eb4-7fb3-9b4b-74084cf4568e/mzaf_8841169683073646043.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/nominao/1548535189?i=1548535198"
+   },
+   {
+    "titulo": "Un Veneno (G-Mix)",
+    "duracion": "3:13",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/1a/d6/871ad609-9745-8e5f-0a2e-baced5da203a/mzaf_1138150394661863250.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/un-veneno-g-mix/1548535189?i=1548535199"
+   },
+   {
+    "titulo": "Te Olvidaste",
+    "duracion": "3:07",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/3d/c9/9f3dc95d-6e59-1d2e-164a-c636611b789f/mzaf_8058244745524812778.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/te-olvidaste/1548535189?i=1548535203"
+   },
+   {
+    "titulo": "Muriendo De Envidia",
+    "duracion": "3:02",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/06/8e/d8068e70-2867-6edb-9c65-2d68bd644b89/mzaf_8521913514540656791.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/muriendo-de-envidia/1548535189?i=1548535956"
+   },
+   {
+    "titulo": "CAMBIA!",
+    "duracion": "3:08",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/78/db/d278db6b-251b-94cc-8f2d-46d594d80fcc/mzaf_353046118547096587.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/cambia/1548535189?i=1548535962"
+   },
+   {
+    "titulo": "Cuándo Olvidaré",
+    "duracion": "3:09",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/89/bf/c489bf17-c83e-6dac-7ca5-9d1498054508/mzaf_5994606134470591742.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/cu%C3%A1ndo-olvidar%C3%A9/1548535189?i=1548535964"
+   },
+   {
+    "titulo": "Los Tontos",
+    "duracion": "3:12",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/a4/2f/c5a42ff2-a770-bcf9-78ba-77024bd29705/mzaf_3487118848343902607.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/los-tontos/1548535189?i=1548535965"
+   },
+   {
+    "titulo": "Hong Kong",
+    "duracion": "3:23",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/df/dc/f6dfdc5c-9fb5-b059-68ed-fa8350d73365/mzaf_9000791339356762799.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/hong-kong/1548535189?i=1548535967"
+   }
+  ]
+ },
+ "x-100pre": {
+  "anio": 2018,
+  "pistas": [
+   {
+    "titulo": "NI BIEN NI MAL",
+    "duracion": "3:56",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/a7/dc/97a7dc0b-3412-8bf9-6d3d-affa5cce0ac6/mzaf_14104158146329838429.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ni-bien-ni-mal/1447554595?i=1447554607"
+   },
+   {
+    "titulo": "200 MPH (con Diplo)",
+    "duracion": "2:50",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/74/84/047484db-cf02-e855-3f74-22cce928eeee/mzaf_4875017951959287951.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/200-mph-feat-diplo/1447554595?i=1447554817"
+   },
+   {
+    "titulo": "¿Quién Tú Eres?",
+    "duracion": "2:39",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/1a/2c/df1a2cea-9066-004c-66ff-dd0a38ae8063/mzaf_5950546822752002239.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/qui%C3%A9n-t%C3%BA-eres/1447554595?i=1447554903"
+   },
+   {
+    "titulo": "Caro",
+    "duracion": "3:49",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/f3/f9/48f3f913-8611-5dae-b9f7-b7e99e9618d0/mzaf_9554157280783761668.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/caro/1447554595?i=1447554906"
+   },
+   {
+    "titulo": "Tenemos Que Hablar",
+    "duracion": "3:44",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/00/f5/c800f5d0-7161-a839-7e19-ec937e6e1ad3/mzaf_6694416135833366170.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/tenemos-que-hablar/1447554595?i=1447554971"
+   },
+   {
+    "titulo": "Otra Noche en Miami",
+    "duracion": "3:53",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/bb/1a/a9bb1a7e-9b23-8d9f-9f9e-226b1df72f2a/mzaf_12214025847237217238.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/otra-noche-en-miami/1447554595?i=1447554973"
+   },
+   {
+    "titulo": "Ser Bichote",
+    "duracion": "3:13",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/0c/75/3c0c750a-b301-542c-25ef-7c1c4c502c74/mzaf_1448772016572412241.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ser-bichote/1447554595?i=1447554975"
+   },
+   {
+    "titulo": "Si Estuviésemos Juntos",
+    "duracion": "2:49",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/54/b9/7954b9c3-9015-47b4-4921-edf5b5da9871/mzaf_1677484927020451272.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/si-estuvi%C3%A9semos-juntos/1447554595?i=1447554981"
+   },
+   {
+    "titulo": "Solo de Mí",
+    "duracion": "3:17",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/79/62/cb7962e3-98a0-ca91-ffc7-3c374a331351/mzaf_18194306686486355534.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/solo-de-m%C3%AD/1447554595?i=1447554983"
+   },
+   {
+    "titulo": "Cuando Perriabas",
+    "duracion": "3:08",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/4c/62/ea4c62fe-d5bc-d8e6-397e-8c5f9a659829/mzaf_16529720606986832893.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/cuando-perriabas/1447554595?i=1447554987"
+   },
+   {
+    "titulo": "La Romana (con El Alfa)",
+    "duracion": "5:00",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/68/da/6768da23-2a87-1a61-3e0c-6343bbf7def2/mzaf_12566167496288218150.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-romana-feat-el-alfa/1447554595?i=1447554992"
+   },
+   {
+    "titulo": "Como Antes",
+    "duracion": "3:50",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/a5/2f/b5a52fc3-2a27-524a-b269-daf91056ee3a/mzaf_17890468728398963214.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/como-antes/1447554595?i=1447554997"
+   },
+   {
+    "titulo": "RLNDT",
+    "duracion": "4:44",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/27/1b/c9271b94-c0e0-62b1-2db7-334be9fa892c/mzaf_15269687580062839579.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/rlndt/1447554595?i=1447555302"
+   },
+   {
+    "titulo": "Estamos Bien",
+    "duracion": "3:28",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/2b/1f/fc2b1f38-b2af-4ba6-e144-26e8442f8586/mzaf_16057425778477285662.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/estamos-bien/1447554595?i=1447555306"
+   },
+   {
+    "titulo": "MÍA (con Drake)",
+    "duracion": "3:30",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/ad/b6/72adb69d-18a8-a7cd-4534-bba34deb9486/mzaf_14761776520883767907.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/m%C3%ADa-feat-drake/1447554595?i=1447555315"
+   }
+  ]
+ },
+ "primera-musa": {
+  "anio": 2024,
+  "pistas": [
+   {
+    "titulo": "I N T R O",
+    "duracion": "2:44",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/6b/c3/fb6bc377-0796-be8c-ac95-1889058cf260/mzaf_7193441223011868863.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/i-n-t-r-o/1760193416?i=1760193431"
+   },
+   {
+    "titulo": "G O D D E S S",
+    "duracion": "2:35",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/28/01/67280100-6f5d-466c-1de0-c49013107b05/mzaf_1486150378772907956.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/g-o-d-d-e-s-s/1760193416?i=1760193681"
+   },
+   {
+    "titulo": "H E A V Y",
+    "duracion": "3:18",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/3b/f5/6a3bf595-64b6-d9a3-c809-8b078c993fb5/mzaf_1338949026964222965.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/h-e-a-v-y/1760193416?i=1760193693"
+   },
+   {
+    "titulo": "P I E N S O E N S E X X X O",
+    "duracion": "3:33",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/46/29/034629ad-07b8-c851-4d89-50a2d40efc03/mzaf_10079046539317348965.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/p-i-e-n-s-o-e-n-s-e-x-x-x-o/1760193416?i=1760193704"
+   },
+   {
+    "titulo": "UNA NOTi",
+    "duracion": "3:20",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/c7/f9/dec7f9c3-699a-9b8e-5eb7-0e7b6f894d9e/mzaf_12570208640210778724.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/una-noti/1760193416?i=1760193803"
+   },
+   {
+    "titulo": "M U S A E L E V Á",
+    "duracion": "3:07",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/20/cc/ca20cca0-28b7-6f41-035e-a943ccecdb17/mzaf_2850108821122280176.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/m-u-s-a-e-l-e-v-%C3%A1/1760193416?i=1760193823"
+   },
+   {
+    "titulo": "DRIPPEO KBRON",
+    "duracion": "3:18",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/5e/46/f05e465d-3d19-14e2-564f-160647d27f41/mzaf_8985729987801613240.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/drippeo-kbron/1760193416?i=1760193962"
+   },
+   {
+    "titulo": "P I E N S A S E N M I (con Luar La L)",
+    "duracion": "3:50",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/21/61/7e2161fc-63a7-10c3-fe18-3c8b0fec803c/mzaf_1532238416524092240.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/p-i-e-n-s-a-s-e-n-m-i-feat-luar-la-l/1760193416?i=1760194073"
+   },
+   {
+    "titulo": "⁠P o l v o s Q u e N o S e O l v i d a n",
+    "duracion": "3:04",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/68/13/94681363-9af2-5802-7a7d-15365ffa609e/mzaf_3389642612117936341.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/p-o-l-v-o-s-q-u-e-n-o-s-e-o-l-v-i-d-a-n/1760193416?i=1760194192"
+   },
+   {
+    "titulo": "I N T E R L U D I O",
+    "duracion": "3:12",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/a4/b1/c1a4b1a1-2190-2504-a7ca-7099530808df/mzaf_2487477211853687699.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/i-n-t-e-r-l-u-d-i-o/1760193416?i=1760194198"
+   },
+   {
+    "titulo": "2 K 1 6",
+    "duracion": "4:05",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/2a/75/282a75e3-a793-ab33-fd79-f7453109bae3/mzaf_6463348901700402221.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/2-k-1-6/1760193416?i=1760194202"
+   },
+   {
+    "titulo": "S I T E G U S T A N L A S G A T A S",
+    "duracion": "2:53",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/1f/f3/991ff375-306c-6a83-84d5-1bff0639b6a3/mzaf_9932554388921488605.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/s-i-t-e-g-u-s-t-a-n-l-a-s-g-a-t-a-s/1760193416?i=1760194214"
+   },
+   {
+    "titulo": "A L O C A - T",
+    "duracion": "2:58",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/3d/10/9c3d10f8-d15e-c1d5-23f7-4722c4719aab/mzaf_5114115244621554940.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/a-l-o-c-a-t/1760193416?i=1760194216"
+   },
+   {
+    "titulo": "S E X P L A Y L I S T 1",
+    "duracion": "3:57",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/af/9e/1eaf9ebd-a989-3189-ea81-af5f4bc5ef19/mzaf_2671721658785690103.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/s-e-x-p-l-a-y-l-i-s-t-1/1760193416?i=1760194553"
+   },
+   {
+    "titulo": "Q U E V A S H A C E R H O Y ?",
+    "duracion": "3:44",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/ef/18/e8ef18a8-a9bf-ea3b-9a48-f2ab555388fb/mzaf_15081476866880385094.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/q-u-e-v-a-s-h-a-c-e-r-h-o-y/1760193416?i=1760194559"
+   },
+   {
+    "titulo": "SERIO CON ESE Q",
+    "duracion": "4:07",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/55/74/3f557474-a1c5-aa5c-30ea-c2e8cb5ab338/mzaf_7254088461462459079.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/serio-con-ese-q/1760193416?i=1760194570"
+   },
+   {
+    "titulo": "⁠LUCES DE COLORES",
+    "duracion": "3:36",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/1f/0a/401f0aa2-0c7f-d068-5641-c8cdd965b9bb/mzaf_15649874839346671474.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/luces-de-colores/1760193416?i=1760194670"
+   }
+  ]
+ },
+ "el-baifo": {
+  "anio": 2026,
+  "pistas": [
+   {
+    "titulo": "ESTÁ EN CASA",
+    "duracion": "2:12",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/00/63/32006347-5590-0716-3a75-9cd7b98e013d/mzaf_2658068943248993211.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/est%C3%A1-en-casa/1894271358?i=1894271852"
+   },
+   {
+    "titulo": "CAPRICHOSO",
+    "duracion": "3:06",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/32/c8/2332c85f-58cc-e2f1-a1d3-3d53b80dc8e0/mzaf_5446836070869261366.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/caprichoso/1894271358?i=1894271853"
+   },
+   {
+    "titulo": "EL BAIFO",
+    "duracion": "3:19",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/34/a3/c734a39c-06c2-e2b7-36fd-672478720e3b/mzaf_15516643874232489760.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/el-baifo/1894271358?i=1894271855"
+   },
+   {
+    "titulo": "GÁLDAR",
+    "duracion": "3:02",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/f9/1c/b9f91cae-01a4-57b8-4929-2f27f99b8226/mzaf_9140577514374207989.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/g%C3%A1ldar/1894271358?i=1894271856"
+   },
+   {
+    "titulo": "SCANDIC",
+    "duracion": "3:01",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/8d/1c/dc8d1c47-cd02-600e-d2c5-8ab91025fd64/mzaf_7741449409796681762.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/scandic/1894271358?i=1894271857"
+   },
+   {
+    "titulo": "AL GOLPITO",
+    "duracion": "3:27",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/5c/58/cc5c58bc-3736-63e4-59b2-2bfc484608d4/mzaf_5503085011171594554.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/al-golpito/1894271358?i=1894271858"
+   },
+   {
+    "titulo": "2010YPICO",
+    "duracion": "3:10",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/08/d1/b608d141-a09f-9f68-eeb0-eedf491651eb/mzaf_13675497771712282581.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/2010ypico/1894271358?i=1894271861"
+   },
+   {
+    "titulo": "ALGO VA A PASAR",
+    "duracion": "4:08",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/86/a5/4886a5f5-ad55-426e-a64f-93832014ccba/mzaf_8005038109542436944.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/algo-va-a-pasar/1894271358?i=1894271864"
+   },
+   {
+    "titulo": "HOOKAH Y CALOR",
+    "duracion": "3:32",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/28/76/192876ea-a73e-2b21-8292-0d6bc6377d30/mzaf_12970841793047654535.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/hookah-y-calor/1894271358?i=1894271865"
+   },
+   {
+    "titulo": "FLAKITO",
+    "duracion": "3:14",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/a0/f4/cca0f4ea-6493-fc67-8d19-8553d0e09f03/mzaf_2376602889358287282.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/flakito/1894271358?i=1894271866"
+   },
+   {
+    "titulo": "MI BALCÓN",
+    "duracion": "4:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/90/b8/0990b834-dade-84de-bd85-3223fbd07fbc/mzaf_11848586514659548749.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/mi-balc%C3%B3n/1894271358?i=1894271867"
+   },
+   {
+    "titulo": "LA GRACIOSA",
+    "duracion": "4:17",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/2d/c2/6a2dc234-d6ae-cc90-66d4-f783bea14f5e/mzaf_2192027966791797708.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-graciosa/1894271358?i=1894272112"
+   },
+   {
+    "titulo": "NI BORRACHO",
+    "duracion": "4:08",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/d0/80/37d08007-f890-ed31-a747-9100ac667f2b/mzaf_3723444280142002916.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ni-borracho/1894271358?i=1894272114"
+   },
+   {
+    "titulo": "HIJO DE VOLCÁN",
+    "duracion": "5:48",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/ac/f1/f7acf141-dda7-ed55-f0b9-9f36fa308068/mzaf_14342799998235098152.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/hijo-de-volc%C3%A1n/1894271358?i=1894272119"
+   }
+  ]
+ },
+ "nadie-sabe-lo-que-va-a-pasar-manana": {
+  "anio": 2023,
+  "pistas": [
+   {
+    "titulo": "NADIE SABE",
+    "duracion": "6:19",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/69/6d/50696ddb-a775-c891-a0c9-61e4c5002706/mzaf_13363756983336479891.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/nadie-sabe/1710982865?i=1710982870"
+   },
+   {
+    "titulo": "MONACO",
+    "duracion": "4:27",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/20/e1/aa20e16d-6a31-75d8-f929-b3d15402d014/mzaf_17931258878377910738.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/monaco/1710982865?i=1710982872"
+   },
+   {
+    "titulo": "FINA",
+    "duracion": "3:36",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/2a/4b/922a4b90-3dde-c8e1-97f9-d610743e58f3/mzaf_2438940676305701570.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/fina/1710982865?i=1710983187"
+   },
+   {
+    "titulo": "HIBIKI",
+    "duracion": "3:28",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/cf/a4/d4cfa4fb-b94c-7dbc-4141-86710241f0f3/mzaf_14103554806807714088.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/hibiki/1710982865?i=1710983189"
+   },
+   {
+    "titulo": "MR. OCTOBER",
+    "duracion": "3:09",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/68/f3/ad68f34f-897a-0988-0c6f-b6a228e7c46f/mzaf_14312081941548417042.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/mr-october/1710982865?i=1710983193"
+   },
+   {
+    "titulo": "CYBERTRUCK",
+    "duracion": "3:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/21/5a/55215a1f-5347-ac64-1a73-51dd79b27784/mzaf_14136676008117607438.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/cybertruck/1710982865?i=1710983194"
+   },
+   {
+    "titulo": "VOU 787",
+    "duracion": "2:03",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/9a/77/4f9a776b-23ce-877f-03e5-966de543859f/mzaf_11944417217944518372.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/vou-787/1710982865?i=1710983195"
+   },
+   {
+    "titulo": "SEDA",
+    "duracion": "3:10",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/8a/17/578a17d4-3ab9-b379-92ec-5fbfb1c9505c/mzaf_4863485028599427699.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/seda/1710982865?i=1710983196"
+   },
+   {
+    "titulo": "GRACIAS POR NADA",
+    "duracion": "2:57",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/2a/cf/532acfbf-bc5d-0cdb-fd0e-21c13e91bb37/mzaf_7342393327582022930.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/gracias-por-nada/1710982865?i=1710983197"
+   },
+   {
+    "titulo": "TELÉFONO NUEVO",
+    "duracion": "5:54",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/6a/1b/b96a1b64-62dc-9555-699a-604fc62622b8/mzaf_9543728108472609779.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/tel%C3%A9fono-nuevo/1710982865?i=1710983202"
+   },
+   {
+    "titulo": "BABY NUEVA",
+    "duracion": "4:00",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/51/a4/5d51a412-de62-e2fd-def4-a5614b80cd0d/mzaf_1730067430688505959.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/baby-nueva/1710982865?i=1710983204"
+   },
+   {
+    "titulo": "MERCEDES CAROTA",
+    "duracion": "3:22",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/31/bd/a131bded-5148-dbd7-ba05-15939462b3fe/mzaf_6894260651523882272.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/mercedes-carota/1710982865?i=1710983266"
+   },
+   {
+    "titulo": "LOS PITS",
+    "duracion": "4:10",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/ed/b6/e6edb6b0-db9c-8ce6-79ac-d79398f7b0c4/mzaf_10616780024206562553.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/los-pits/1710982865?i=1710983267"
+   },
+   {
+    "titulo": "VUELVE CANDY B",
+    "duracion": "4:26",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/bd/d2/f0bdd25e-b95e-a3a2-6872-fde0a0c07cb9/mzaf_5984653253227559582.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/vuelve-candy-b/1710982865?i=1710983268"
+   },
+   {
+    "titulo": "BATICANO",
+    "duracion": "4:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/19/86/9f198699-682b-bf70-c79b-abacec44a41e/mzaf_6458569164932360839.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/baticano/1710982865?i=1710983271"
+   },
+   {
+    "titulo": "NO ME QUIERO CASAR",
+    "duracion": "3:45",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/09/c0/8809c0f5-7169-7219-49a6-d30edfeb448e/mzaf_4788092368644578104.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/no-me-quiero-casar/1710982865?i=1710983272"
+   },
+   {
+    "titulo": "WHERE SHE GOES",
+    "duracion": "3:51",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/82/2d/ad822dea-6b44-13de-2593-7604181fde02/mzaf_13281917994889460607.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/where-she-goes/1710982865?i=1710983273"
+   },
+   {
+    "titulo": "THUNDER Y LIGHTNING",
+    "duracion": "3:37",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/6f/c6/b76fc66b-8f49-4e91-09fc-132af31b26db/mzaf_508455745398554703.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/thunder-y-lightning/1710982865?i=1710983276"
+   },
+   {
+    "titulo": "PERRO NEGRO",
+    "duracion": "2:42",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/66/2f/7d662f25-7023-0301-f9dc-0e8ce7155a56/mzaf_11838409189562420602.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/perro-negro/1710982865?i=1710983279"
+   },
+   {
+    "titulo": "EUROPA :)",
+    "duracion": "0:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/51/85/f3518543-4eb9-af88-bb9f-8c41037f3c47/mzaf_2071955918292935018.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/europa/1710982865?i=1710983281"
+   },
+   {
+    "titulo": "ACHO PR",
+    "duracion": "5:59",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/15/7a/13157ad4-d799-3413-8f61-2f54472a689f/mzaf_9454714767975601887.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/acho-pr/1710982865?i=1710983282"
+   },
+   {
+    "titulo": "UN PREVIEW",
+    "duracion": "2:45",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/38/42/753842ef-552a-be59-4e3f-8ade625dc4bd/mzaf_13312280848277164966.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/un-preview/1710982865?i=1710983288"
+   }
+  ]
+ },
+ "data": {
+  "anio": 2023,
+  "pistas": [
+   {
+    "titulo": "obstáculo",
+    "duracion": "2:15",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/8a/ca/a38acac4-4ed8-57bb-0457-8ef08451c3b0/mzaf_14262109607703429382.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/obst%C3%A1culo/1709197767?i=1709197768"
+   },
+   {
+    "titulo": "PASIEMPRE (con Myke Towers, Omar Courtz & Arca)",
+    "duracion": "5:55",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/25/58/66255851-6008-ec40-6433-5794a01c3434/mzaf_10968838677451568152.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/pasiempre-feat-myke-towers-omar-courtz-arca/1709197767?i=1709197771"
+   },
+   {
+    "titulo": "Todavía",
+    "duracion": "3:23",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/7d/3f/027d3f2d-c4d5-0dec-498c-cfcc4e2f85f8/mzaf_11053969096299134826.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/todav%C3%ADa/1709197767?i=1709197775"
+   },
+   {
+    "titulo": "FANTASMA  AVC",
+    "duracion": "4:45",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/e5/ae/c7e5aefb-794a-db03-5544-dec9a9200271/mzaf_9137848724130700528.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/fantasma-avc/1709197767?i=1709197778"
+   },
+   {
+    "titulo": "MOJABI GHOST",
+    "duracion": "3:52",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/2c/3b/de2c3bf5-6e75-b830-df0b-08d5f8db9c18/mzaf_6562350594306714289.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/mojabi-ghost/1709197767?i=1709197783"
+   },
+   {
+    "titulo": "11 Y ONCE",
+    "duracion": "3:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/c1/d9/8cc1d989-ebf1-e3e2-6c54-57c2a7c15afb/mzaf_10567637638253107407.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/11-y-once/1709197767?i=1709197784"
+   },
+   {
+    "titulo": "desde las 10 (KANY’S INTERLUDE)",
+    "duracion": "1:00",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/23/fe/8623fea4-d4eb-0e75-59cf-1cd6375fdb9f/mzaf_11477399272421893370.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/desde-las-10-kanys-interlude/1709197767?i=1709198147"
+   },
+   {
+    "titulo": "mañana",
+    "duracion": "2:55",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/be/76/d5be7663-f2b8-c8bf-e4fc-d375bb1c0b3e/mzaf_5895843658452487107.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ma%C3%B1ana/1709197767?i=1709198148"
+   },
+   {
+    "titulo": "BUENOS AIRES",
+    "duracion": "1:58",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/94/c3/f394c38b-d5b5-74f7-28e4-4c35d1fb4293/mzaf_1635880556711537180.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/buenos-aires/1709197767?i=1709198149"
+   },
+   {
+    "titulo": "COLMILLO (con Jowell & Randy)",
+    "duracion": "4:25",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/c0/b1/d2c0b138-4f53-88c9-3397-fa1ea72c4100/mzaf_14758887349414242781.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/colmillo-feat-jowell-randy/1709197767?i=1709198152"
+   },
+   {
+    "titulo": "LA BABY (con Sech)",
+    "duracion": "3:02",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/48/31/ba48313c-aaf3-6fe0-0a02-f8b2b68478b9/mzaf_11141491327105245755.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-baby-feat-sech/1709197767?i=1709198153"
+   },
+   {
+    "titulo": "me jodí...",
+    "duracion": "3:21",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/50/11/e650116b-3b24-d67b-a115-2c1b053d9751/mzaf_4031672930514552795.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/me-jod%C3%AD/1709197767?i=1709198156"
+   },
+   {
+    "titulo": "VOLVER (con Rauw Alejandro)",
+    "duracion": "3:05",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/76/17/987617f2-eef6-960e-41b8-1502828eeff8/mzaf_8469094667266854677.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/volver-feat-rauw-alejandro/1709197767?i=1709198308"
+   },
+   {
+    "titulo": "EN VISTO",
+    "duracion": "2:33",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/8e/fb/ae8efb5b-f502-1f70-7ff4-6c1c404eba80/mzaf_3372869159618908077.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/en-visto/1709197767?i=1709198322"
+   },
+   {
+    "titulo": "Lo Siento BB:/",
+    "duracion": "3:26",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/7c/ea/3c7ceaf0-16f4-e078-d49b-f2340be6f64e/mzaf_4278940909918936451.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/lo-siento-bb/1709197767?i=1709198323"
+   },
+   {
+    "titulo": "si preguntas por mí",
+    "duracion": "3:35",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/16/c2/7716c2c7-0af6-c49d-3da7-2ff3e67ab16b/mzaf_3073115173313202193.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/si-preguntas-por-m%C3%AD/1709197767?i=1709198417"
+   },
+   {
+    "titulo": "Sci-Fi",
+    "duracion": "3:17",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/c0/24/98c02465-337b-6900-72ad-484e1de3a6c6/mzaf_4031418470353752550.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sci-fi/1709197767?i=1709198420"
+   },
+   {
+    "titulo": "CORLEONE INTERLUDE",
+    "duracion": "1:30",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/53/12/b15312fa-1f09-cb4c-1ff0-f1ce589cfe32/mzaf_16638298993136780940.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/corleone-interlude/1709197767?i=1709198424"
+   },
+   {
+    "titulo": "PARANORMAL",
+    "duracion": "3:17",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/96/0a/46960a6b-c4da-64b6-25f9-8abd7407b7da/mzaf_16567379905305097810.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/paranormal/1709197767?i=1709198425"
+   },
+   {
+    "titulo": "SACRIFICIO",
+    "duracion": "2:29",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/e8/9e/e6e89e0b-1c2e-fcba-d6d1-f67a6c46686e/mzaf_9694448858391531359.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sacrificio/1709197767?i=1709198431"
+   }
+  ]
+ },
+ "los-de-la-nueva-era": {
+  "anio": 2025,
+  "pistas": [
+   {
+    "titulo": "LOS DE LA NUEVA ERA",
+    "duracion": "2:41",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/6b/3a/c76b3ac5-6ec2-5bad-5d88-05bd613d57d2/mzaf_11460943247120064678.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/los-de-la-nueva-era/1834126492?i=1834126495"
+   },
+   {
+    "titulo": "PELoLISo (con Sergi El Combo)",
+    "duracion": "3:26",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/d0/0b/5bd00ba9-d6fc-daa3-1a28-7340acae55bf/mzaf_13316684961256799471.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/peloliso-feat-sergi-el-combo/1834126492?i=1834126737"
+   },
+   {
+    "titulo": "EL MENUuU",
+    "duracion": "2:42",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/c4/9c/3fc49c6b-f3df-e974-3f04-bb0a4cd834b7/mzaf_5679070370076973056.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/el-menuuu/1834126492?i=1834126742"
+   },
+   {
+    "titulo": "tu contactO (con Xiyo, Fernandezz & Sergi El Combo)",
+    "duracion": "3:36",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/be/b4/84beb403-0e9e-550c-084c-48c286904cb9/mzaf_9062019875845002648.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/tu-contacto-feat-xiyo-fernandezz-sergi-el-combo/1834126492?i=1834126747"
+   },
+   {
+    "titulo": "AMNESIA",
+    "duracion": "2:41",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/6d/86/276d867b-9427-7a3d-89f6-4e555d692c81/mzaf_9546437876373020391.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/amnesia/1834126492?i=1834126749"
+   }
+  ]
+ },
+ "oasis": {
+  "anio": 2019,
+  "pistas": [
+   {
+    "titulo": "MOJAITA",
+    "duracion": "3:07",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/42/86/c24286a3-9d6c-7056-e1f7-7707138b7538/mzaf_8709536272658992544.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/mojaita/1470146332?i=1470146792"
+   },
+   {
+    "titulo": "YO LE LLEGO",
+    "duracion": "4:09",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/93/d1/f693d199-a0c6-aea4-9a0c-3ac17d0a6bbd/mzaf_18170810707829095530.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/yo-le-llego/1470146332?i=1470146793"
+   },
+   {
+    "titulo": "CUIDAO POR AHÍ",
+    "duracion": "3:18",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/b5/99/09b5998d-941a-2b51-b5f5-367bca250a66/mzaf_16653302930141994095.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/cuidao-por-ah%C3%AD/1470146332?i=1470146798"
+   },
+   {
+    "titulo": "QUÉ PRETENDES",
+    "duracion": "3:42",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/27/25/9a2725fe-b8a3-1e27-f0e5-1372969d4677/mzaf_3228593275219281054.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/qu%C3%A9-pretendes/1470146332?i=1470146805"
+   },
+   {
+    "titulo": "LA CANCIÓN",
+    "duracion": "4:02",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/5f/ef/cf5fef49-8ab0-0d0b-f17a-d820cdca1d88/mzaf_3693019759359818051.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-canci%C3%B3n/1470146332?i=1470146813"
+   },
+   {
+    "titulo": "UN PESO (con Marciano Cantero)",
+    "duracion": "4:37",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/54/3a/4f543ad7-04d4-2103-e3c2-3b9433f56469/mzaf_2638668794866058623.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/un-peso-feat-marciano-cantero/1470146332?i=1470147061"
+   },
+   {
+    "titulo": "ODIO",
+    "duracion": "4:30",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/54/63/60546387-ac20-0598-62bd-f152105c4a94/mzaf_959394239418275181.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/odio/1470146332?i=1470147065"
+   },
+   {
+    "titulo": "COMO UN BEBÉ (con Mr Eazi)",
+    "duracion": "3:38",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/fc/89/e5fc8933-b447-874f-8ce2-1f2c857d385e/mzaf_12194544074690898868.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/como-un-beb%C3%A9-feat-mr-eazi/1470146332?i=1470147066"
+   }
+  ]
+ },
+ "omakase": {
+  "anio": 2026,
+  "pistas": [
+   {
+    "titulo": "SICHEF.",
+    "duracion": "1:56",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/7e/82/cf7e82ea-0ad8-12b8-783c-2726ff8c06ae/mzaf_11100972042072083326.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sichef/6771082594?i=6771082599"
+   },
+   {
+    "titulo": "MDF.",
+    "duracion": "2:33",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/a8/52/a9a85236-994e-4d65-63af-591ef856ec75/mzaf_5785339212599614092.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/mdf/6771082594?i=6771082601"
+   },
+   {
+    "titulo": "SELEDA.",
+    "duracion": "2:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/cc/14/59cc1479-9aee-8b6f-58b5-9987de135a67/mzaf_1421863286408992992.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/seleda/6771082594?i=6771082607"
+   },
+   {
+    "titulo": "BIMEL.",
+    "duracion": "2:41",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/b0/77/1eb0778c-49de-67ee-01dd-c44d8e5431a8/mzaf_10579641690111286096.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/bimel/6771082594?i=6771082705"
+   },
+   {
+    "titulo": "PIENSO EN TI.",
+    "duracion": "3:29",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/61/b3/f161b343-e250-f3ce-7b24-5f9b9ea15c30/mzaf_4891489688356453824.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/pienso-en-ti/6771082594?i=6771082723"
+   },
+   {
+    "titulo": "PERDISTE EL EMMY.",
+    "duracion": "4:03",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/f9/d6/4ff9d6c9-4e72-78d4-2cc0-b482a1a34a12/mzaf_8523956512977657306.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/perdiste-el-emmy/6771082594?i=6771082725"
+   },
+   {
+    "titulo": "TREINEL.",
+    "duracion": "2:44",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/a7/76/dda7761d-c5f3-7a6e-e8b6-e115dee284ac/mzaf_5398956363299839803.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/treinel/6771082594?i=6771082727"
+   },
+   {
+    "titulo": "EN LA MISMA CIUDAD.",
+    "duracion": "3:34",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/4c/c5/ab4cc556-3f5c-5002-a6a9-0aef8ba1493d/mzaf_3418547134639132428.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/en-la-misma-ciudad/6771082594?i=6771082730"
+   },
+   {
+    "titulo": "KILO.",
+    "duracion": "3:27",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/cd/e4/77cde468-3409-9fba-6a60-13ddadb13434/mzaf_16064066970868022053.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/kilo/6771082594?i=6771082795"
+   },
+   {
+    "titulo": "BABYRECORDS.",
+    "duracion": "2:29",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/ef/4b/b9ef4b40-95d0-1125-a5f8-28dce14316ee/mzaf_3882317389972384746.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/babyrecords/6771082594?i=6771082797"
+   },
+   {
+    "titulo": "SPACEXXX.",
+    "duracion": "2:44",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/36/d6/4c36d631-f5b7-d2cf-313d-22b08ea643bd/mzaf_13189107317749618716.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/spacexxx/6771082594?i=6771082800"
+   },
+   {
+    "titulo": "MALASNOTICIAS.",
+    "duracion": "3:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/2d/eb/e52deb02-7d3c-a653-7904-c0f67bfee897/mzaf_7303988907731644503.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/malasnoticias/6771082594?i=6771082804"
+   },
+   {
+    "titulo": "INAROW62.",
+    "duracion": "3:26",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/14/41/11144189-a3f1-935e-c850-8b4bd419e76e/mzaf_6832143927251692352.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/inarow62/6771082594?i=6771082807"
+   },
+   {
+    "titulo": "NO PODEMOS SER AMIGOS.",
+    "duracion": "3:23",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/b1/7f/2cb17ff1-d78f-63a7-de73-353eaea93470/mzaf_5995714279816360865.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/no-podemos-ser-amigos/6771082594?i=6771082811"
+   },
+   {
+    "titulo": "OVELNAIT.",
+    "duracion": "3:34",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/53/46/8f5346fb-b206-f480-48e3-19a9d427398c/mzaf_10631724287272363353.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ovelnait/6771082594?i=6771082814"
+   },
+   {
+    "titulo": "LAULTIMACENA.",
+    "duracion": "3:57",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/c1/3a/bfc13a15-d949-daab-185e-db1e5eae5ba4/mzaf_5105289880754575500.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/laultimacena/6771082594?i=6771082818"
+   }
+  ]
+ },
+ "debi-tirar-mas-fotos": {
+  "anio": 2025,
+  "pistas": [
+   {
+    "titulo": "NUEVAYoL",
+    "duracion": "3:03",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/97/55/2e97555a-1ed3-9e07-de57-07e1213186c9/mzaf_7594924455925081680.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/nuevayol/1787022393?i=1787022572"
+   },
+   {
+    "titulo": "VOY A LLeVARTE PA PR",
+    "duracion": "2:36",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/a3/b6/04a3b623-a232-494a-2edf-80fb0b2eb426/mzaf_4844324965502281486.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/voy-a-llevarte-pa-pr/1787022393?i=1787022587"
+   },
+   {
+    "titulo": "BAILE INoLVIDABLE",
+    "duracion": "6:07",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/ea/38/3aea38e3-106b-db96-7beb-5d2bc02bdf70/mzaf_17568275540135957611.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/baile-inolvidable/1787022393?i=1787022842"
+   },
+   {
+    "titulo": "PERFuMITO NUEVO",
+    "duracion": "3:20",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/65/40/79654042-6486-a0dd-8421-69395831066b/mzaf_9104539868690068618.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/perfumito-nuevo/1787022393?i=1787022980"
+   },
+   {
+    "titulo": "WELTiTA",
+    "duracion": "3:07",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/38/20/fa382077-6038-507d-d043-054d8b716a2a/mzaf_9850027962155209593.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/weltita/1787022393?i=1787022993"
+   },
+   {
+    "titulo": "VeLDÁ",
+    "duracion": "3:55",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/12/88/5d128874-630c-6a49-8338-1b0b5d927e6a/mzaf_5594290469332929228.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/veld%C3%A1/1787022393?i=1787022999"
+   },
+   {
+    "titulo": "EL CLúB",
+    "duracion": "3:42",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/03/f1/5803f105-264c-82f1-9ae6-38d19cf85507/mzaf_1750694838330927439.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/el-cl%C3%BAb/1787022393?i=1787023008"
+   },
+   {
+    "titulo": "KETU TeCRÉ",
+    "duracion": "4:10",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/b4/a3/6bb4a33e-ae88-ed30-d4ef-5ab83391dfd6/mzaf_13948523974848459571.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ketu-tecr%C3%A9/1787022393?i=1787023283"
+   },
+   {
+    "titulo": "BOKeTE",
+    "duracion": "3:35",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/d2/1a/4fd21ae4-6814-6ca2-ef56-4b8fc87cc319/mzaf_4710589038482095505.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/bokete/1787022393?i=1787023288"
+   },
+   {
+    "titulo": "KLOuFRENS",
+    "duracion": "3:19",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/7f/0e/157f0e07-bf0c-9b20-a280-934068e7e194/mzaf_17726143982854325993.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/kloufrens/1787022393?i=1787023297"
+   },
+   {
+    "titulo": "TURiSTA",
+    "duracion": "3:10",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/d3/06/25d306b1-5945-28fd-4929-01989d2167e8/mzaf_5509319358451232894.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/turista/1787022393?i=1787023670"
+   },
+   {
+    "titulo": "CAFé CON RON",
+    "duracion": "3:48",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/38/8f/57388fad-59e3-e11f-4147-500341594b86/mzaf_6984117293309341445.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/caf%C3%A9-con-ron/1787022393?i=1787023682"
+   },
+   {
+    "titulo": "PIToRRO DE COCO",
+    "duracion": "3:26",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/70/0b/44700b1e-49bb-cf42-556c-9a86a2ad6d69/mzaf_9113194764678012750.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/pitorro-de-coco/1787022393?i=1787023693"
+   },
+   {
+    "titulo": "LO QUE LE PASÓ A HAWAii",
+    "duracion": "3:49",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/05/26/130526d9-4ce5-4871-3858-b2ac79773028/mzaf_16078866261354513181.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/lo-que-le-pas%C3%B3-a-hawaii/1787022393?i=1787023918"
+   },
+   {
+    "titulo": "EoO",
+    "duracion": "3:24",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/b7/ad/bbb7adc0-e19a-de2c-f5fa-7aa7597c018f/mzaf_3830528517982749933.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/eoo/1787022393?i=1787023929"
+   },
+   {
+    "titulo": "DtMF",
+    "duracion": "3:57",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/ea/9c/d9ea9c1c-4b31-c448-0882-f9bae822e1fd/mzaf_3206041669449949150.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/dtmf/1787022393?i=1787023936"
+   },
+   {
+    "titulo": "LA MuDANZA",
+    "duracion": "3:33",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/97/81/0a9781e6-ed76-0a9c-74c0-9835cbddd543/mzaf_15456814033664478187.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-mudanza/1787022393?i=1787024161"
+   }
+  ]
+ },
+ "famouz": {
+  "anio": 2019,
+  "pistas": [
+   {
+    "titulo": "Subiendo De Nivel",
+    "duracion": "3:59",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/13/ae/0113ae1a-3c99-b90d-7ff5-3faf968639ad/mzaf_15995443368965327562.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/subiendo-de-nivel/1652079790?i=1652080176"
+   },
+   {
+    "titulo": "No Me Conoce (Remix)",
+    "duracion": "5:07",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/40/1c/89401ce1-1a07-3bdf-08af-1723621ecf67/mzaf_14833041632663356895.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/no-me-conoce-remix/1652079790?i=1652080289"
+   },
+   {
+    "titulo": "Easy",
+    "duracion": "3:57",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/3c/bb/763cbbb8-16bd-3bed-789e-a3e716e4edf0/mzaf_6317548513245462526.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/easy/1652079790?i=1652080296"
+   },
+   {
+    "titulo": "Cuando Bebe",
+    "duracion": "4:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/3f/69/723f690f-1341-867e-fcba-493521c83871/mzaf_11473109213628240834.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/cuando-bebe/1652079790?i=1652080532"
+   },
+   {
+    "titulo": "En La Mía",
+    "duracion": "3:52",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/07/46/47074667-9652-519b-9bf3-ba38a8be4bac/mzaf_15519641694244219969.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/en-la-m%C3%ADa/1652079790?i=1652080558"
+   },
+   {
+    "titulo": "Sabe",
+    "duracion": "3:31",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/70/17/db7017c2-8c9b-670f-a72c-154a0f4b9e11/mzaf_13350484348283566891.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sabe/1652079790?i=1652080561"
+   },
+   {
+    "titulo": "Costear",
+    "duracion": "3:57",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5b/28/435b286b-072d-8eaf-0d9a-fdef26205973/mzaf_2320594465679083146.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/costear/1652079790?i=1652080564"
+   },
+   {
+    "titulo": "Imaginaste",
+    "duracion": "3:18",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/81/9d/85819d59-74af-dec7-0b3e-e84ab21e1f17/mzaf_3962980689464777319.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/imaginaste/1652079790?i=1652080567"
+   },
+   {
+    "titulo": "Apaga Las Luces",
+    "duracion": "3:35",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/97/7e/dc977ee3-6e73-35e0-0a50-4a90086c5860/mzaf_1409357325751938681.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/apaga-las-luces/1652079790?i=1652080572"
+   },
+   {
+    "titulo": "¿Cuánto E$?",
+    "duracion": "3:05",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/87/41/db8741c8-11a4-86cc-fac9-6a858208975f/mzaf_7482431496517628637.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/cu%C3%A1nto-e%24/1652079790?i=1652080758"
+   },
+   {
+    "titulo": "Tocarte",
+    "duracion": "3:59",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/58/2d/35582d56-ef53-5d3c-5f9d-e1543e21f731/mzaf_8322873016178892971.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/tocarte/1652079790?i=1652080760"
+   },
+   {
+    "titulo": "Somos Iguales",
+    "duracion": "3:54",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/f0/78/65f07842-44a8-fd03-ae78-e44ce587ce96/mzaf_4168002401338522684.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/somos-iguales/1652079790?i=1652080771"
+   },
+   {
+    "titulo": "No Me Conoce",
+    "duracion": "3:59",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/ee/97/a7ee9755-b191-f149-910a-54c72c9e447f/mzaf_10853564544888021448.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/no-me-conoce/1652079790?i=1652080773"
+   }
+  ]
+ },
+ "gta-vi-the-album": {
+  "anio": 2026,
+  "pistas": [
+   {
+    "titulo": "Starting From Zero (con Michael McDonald)",
+    "artista": "Justice",
+    "duracion": "3:10",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/26/c5/e626c539-2b95-20b7-7421-a80f881374d9/mzaf_3568245790740408733.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/starting-from-zero-feat-michael-mcdonald/6812476961?i=6812476962"
+   },
+   {
+    "titulo": "That's It (con Future & Metro Boomin)",
+    "artista": "Yung Lean",
+    "duracion": "2:41",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/bf/12/2bbf1274-6f3c-f574-aab0-a70de1a3a10d/mzaf_1565034732902259445.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/thats-it-feat-future-metro-boomin/6812476961?i=6812476964"
+   },
+   {
+    "titulo": "AHH YEA",
+    "artista": "Playboi Carti",
+    "duracion": "2:00",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/96/9e/61969e54-a9f5-0462-6c2b-830fc4262fe6/mzaf_1226027321041824384.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ahh-yea/6812476961?i=6812477266"
+   },
+   {
+    "titulo": "RHYNO",
+    "artista": "Travis Scott",
+    "duracion": "3:00",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/aa/76/f6aa76a3-9608-1060-c02e-55b17564d1d9/mzaf_12967399375862671287.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/rhyno/6812476961?i=6812477268"
+   },
+   {
+    "titulo": "Sexy Magic",
+    "artista": "CA7RIEL & Paco Amoroso, PinkPantheress, Etienne de Crécy & Fred again..",
+    "duracion": "3:15",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/35/88/363588e8-82a0-f692-945c-f3b1564a1bcc/mzaf_2888319128146458393.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sexy-magic/6812476961?i=6812477269"
+   },
+   {
+    "titulo": "Flower In A Hurricane",
+    "artista": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+    "duracion": "3:41",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/db/77/6bdb7742-9e6d-88b1-f950-8e4647a54873/mzaf_6079466096977070813.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/flower-in-a-hurricane/6812476961?i=6812477273"
+   },
+   {
+    "titulo": "Go Easy",
+    "artista": "Dua Lipa",
+    "duracion": "3:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/e6/65/b2e6650d-f69b-4516-b001-971260f588a1/mzaf_5174736518170331568.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/go-easy/6812476961?i=6812477282"
+   },
+   {
+    "titulo": "Last Thing You Need",
+    "artista": "Morgan Wallen",
+    "duracion": "3:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/60/58/1760580d-0628-04e9-53d3-28d4ae5d9920/mzaf_12125293753992336654.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/last-thing-you-need/6812476961?i=6812477290"
+   },
+   {
+    "titulo": "X",
+    "artista": "JHAYCO",
+    "duracion": "3:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/2c/c3/f42cc378-5cc8-ca50-9188-3c192bf8cbf7/mzaf_10798459343281300015.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/x/6812476961?i=6812477297"
+   },
+   {
+    "titulo": "Suzuki",
+    "artista": "Fuerza Regida",
+    "duracion": "1:51",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/63/e0/1b63e0c1-a30b-3cfe-3411-eb3f3fd1a1c3/mzaf_1902713115604760600.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/suzuki/6812476961?i=6812477298"
+   },
+   {
+    "titulo": "Macacoa 2000",
+    "artista": "Rauw Alejandro",
+    "duracion": "2:53",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/dd/1c/4fdd1c3e-c276-03b1-340e-78c92e1fa467/mzaf_2156545775920756882.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/macacoa-2000/6812476961?i=6812477299"
+   },
+   {
+    "titulo": "Dance With Me (con elkan)",
+    "artista": "A Boogie wit da Hoodie",
+    "duracion": "2:28",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/70/a7/c570a75a-0830-b24c-6d35-27c04e0f8c77/mzaf_17743700135520344013.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/dance-with-me-feat-elkan/6812476961?i=6812477300"
+   },
+   {
+    "titulo": "Bigger",
+    "artista": "Burna Boy",
+    "duracion": "2:49",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/0d/77/f30d778a-15ae-3561-322e-9838a4d4ba1b/mzaf_16951329097055982416.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/bigger/6812476961?i=6812477301"
+   },
+   {
+    "titulo": "COUNT UP",
+    "artista": "Gunna",
+    "duracion": "3:01",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/69/fd/8e69fd94-5121-3cae-07a2-7b91413fc167/mzaf_4338667880593453318.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/count-up/6812476961?i=6812477302"
+   },
+   {
+    "titulo": "Let's Rock",
+    "artista": "Kodak Black & Don Toliver",
+    "duracion": "2:31",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/c5/33/c4c53347-5c98-0373-7e33-e72b4eee5b73/mzaf_351742628089234588.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/lets-rock/6812476961?i=6812477303"
+   },
+   {
+    "titulo": "WAKIN UP FLEX",
+    "artista": "Young Thug",
+    "duracion": "1:56",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/f3/30/11f33086-7898-c864-bf04-36c41a4ae15d/mzaf_2650355750691604918.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/wakin-up-flex/6812476961?i=6812477304"
+   },
+   {
+    "titulo": "IKYFL",
+    "artista": "Tee Grizzley",
+    "duracion": "2:28",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/af/5c/deaf5c3e-4bba-f3ea-06db-62aa72d4466e/mzaf_10779129019213010603.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ikyfl/6812476961?i=6812477305"
+   },
+   {
+    "titulo": "TF?",
+    "artista": "Don Toliver",
+    "duracion": "2:42",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/57/7f/58577f48-ab2c-0752-f7f3-9719f40bd52b/mzaf_6207680521877740331.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/tf/6812476961?i=6812477306"
+   },
+   {
+    "titulo": "Don't Chart",
+    "artista": "Cardi B",
+    "duracion": "2:44",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/3b/2b/ce3b2b77-3010-e40f-e503-1a5702755c19/mzaf_678366455347146331.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/dont-chart/6812476961?i=6812477308"
+   },
+   {
+    "titulo": "GMA",
+    "artista": "JT",
+    "duracion": "2:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/61/50/c4615036-d832-7cef-d724-345d5b1e53c9/mzaf_6633423415605767550.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/gma/6812476961?i=6812477309"
+   },
+   {
+    "titulo": "Power Trip",
+    "artista": "JENNIE",
+    "duracion": "3:16",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/33/66/e0336673-1420-ad10-92bc-d01315394c18/mzaf_7164046227145627031.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/power-trip/6812476961?i=6812477311"
+   },
+   {
+    "titulo": "Blood In Your Eyes",
+    "artista": "Tove Lo",
+    "duracion": "2:41",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/3d/59/c63d5988-7b60-d79a-71be-ada0e645dda0/mzaf_623269869900102144.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/blood-in-your-eyes/6812476961?i=6812477312"
+   },
+   {
+    "titulo": "Fast Emotion",
+    "artista": "Zara Larsson",
+    "duracion": "2:53",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/d9/75/8cd9753e-048c-2ff0-da15-7b519c550e96/mzaf_12395050927187698278.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/fast-emotion/6812476961?i=6812477313"
+   },
+   {
+    "titulo": "Sweet Like Candy",
+    "artista": "Camila Cabello",
+    "duracion": "3:04",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/63/12/8263129b-a78b-a9e5-3621-b70a95384f93/mzaf_17140710353561430168.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sweet-like-candy/6812476961?i=6812477314"
+   },
+   {
+    "titulo": "Only One",
+    "artista": "Fcukers",
+    "duracion": "2:25",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/64/54/026454ac-9f84-a963-c810-dfdd4f979d26/mzaf_15323098912022223909.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/only-one/6812476961?i=6812477315"
+   },
+   {
+    "titulo": "Sandunguea",
+    "artista": "Arca",
+    "duracion": "2:42",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/aa/83/34aa835c-3166-8bf2-5457-3f7def79d7ea/mzaf_11391970746151694206.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sandunguea/6812476961?i=6812477316"
+   },
+   {
+    "titulo": "TRDWFE",
+    "artista": "Rina Sawayama",
+    "duracion": "2:36",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/a1/94/21a1941c-57e3-736a-13bd-04a7882e7fd2/mzaf_7869031541420289672.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/trdwfe/6812476961?i=6812477317"
+   },
+   {
+    "titulo": "All Again",
+    "artista": "Rose Gray",
+    "duracion": "3:59",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/1d/d4/931dd43f-7f37-0eff-0333-b7f7041f7ba7/mzaf_12112242743825579251.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/all-again/6812476961?i=6812477318"
+   },
+   {
+    "titulo": "Crazy For You",
+    "artista": "Lana Del Rey",
+    "duracion": "3:43",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/bd/c5/84bdc596-7b10-12af-e4c2-865420786e9b/mzaf_2326287809580725541.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/crazy-for-you/6812476961?i=6812477319"
+   },
+   {
+    "titulo": "Largate",
+    "artista": "Kali Uchis & Helado Negro",
+    "duracion": "3:20",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/aa/b1/53aab1d9-ff56-25cc-4e49-2f4145aec48a/mzaf_15806075757129721603.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/largate/6812476961?i=6812477320"
+   },
+   {
+    "titulo": "NO ME BUSQUES",
+    "artista": "Omar Apollo",
+    "duracion": "2:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/3d/01/c03d0155-3a9c-7b0b-c420-53957b471414/mzaf_7631221088306598770.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/no-me-busques/6812476961?i=6812477321"
+   },
+   {
+    "titulo": "Bright Lights, Big City",
+    "artista": "Keith Richards",
+    "duracion": "3:30",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/9a/e8/4c9ae899-d4ec-a416-f798-3a7db2cb86f9/mzaf_8811109901553396954.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/bright-lights-big-city/6812476961?i=6812477507"
+   },
+   {
+    "titulo": "Stone Kold Krazy Luuv",
+    "artista": "Jesse Johnson & DāM FunK",
+    "duracion": "3:09",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/34/92/6b34923d-91df-46d5-4dfb-350c58403744/mzaf_15683138743001574456.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/stone-kold-krazy-luuv/6812476961?i=6812477515"
+   },
+   {
+    "titulo": "Overtown Lights",
+    "artista": "Stanley Clarke, Robert Glasper & Yussef Dayes",
+    "duracion": "3:01",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/95/48/8d954818-ab0a-19b9-0c91-4939c5608cab/mzaf_11156747509540587426.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/overtown-lights/6812476961?i=6812477516"
+   }
+  ]
+ },
+ "las-que-no-iban-a-salir": {
+  "anio": 2020,
+  "pistas": [
+   {
+    "titulo": "SI ELLA SALE",
+    "duracion": "2:23",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/4e/01/d54e01ad-9da1-f289-04f1-0f15982bf46f/mzaf_17019238488491230632.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/si-ella-sale/1512629429?i=1512629433"
+   },
+   {
+    "titulo": "MÁS DE UNA CITA",
+    "duracion": "3:03",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/e9/fa/9fe9fa78-ecb7-8135-9fca-db5ea6c9d51e/mzaf_10472923315729680327.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/m%C3%A1s-de-una-cita/1512629429?i=1512629434"
+   },
+   {
+    "titulo": "BYE ME FUI",
+    "duracion": "2:58",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/cd/8f/2ccd8fe8-3cd9-9429-3bd7-e9d05b060897/mzaf_12906610864282043894.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/bye-me-fui/1512629429?i=1512629435"
+   },
+   {
+    "titulo": "CANCIÓN CON YANDEL",
+    "duracion": "3:29",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/ab/7a/dbab7abc-6750-85fb-7fe1-9a4a078374c9/mzaf_5166028619687052901.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/canci%C3%B3n-con-yandel/1512629429?i=1512629467"
+   },
+   {
+    "titulo": "PA' ROMPERLA",
+    "duracion": "3:14",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/80/4f/64804f89-5e50-8edd-04e9-6513e1fb5bb8/mzaf_3870393552406243598.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/pa-romperla/1512629429?i=1512629479"
+   },
+   {
+    "titulo": "BAD CON NICKY",
+    "duracion": "3:22",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/c9/88/a4c988dd-1fbc-005f-1aa9-06fb7260c568/mzaf_4431801527603203728.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/bad-con-nicky/1512629429?i=1512629480"
+   },
+   {
+    "titulo": "BENDICIONES",
+    "duracion": "2:35",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/84/64/8c84641a-e834-baf4-4b5b-07c66092209e/mzaf_9770102052108053067.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/bendiciones/1512629429?i=1512629481"
+   },
+   {
+    "titulo": "CÓMO SE SIENTE (Remix)",
+    "duracion": "3:47",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/21/fd/9321fd2b-0431-29b8-a146-09c0610a1366/mzaf_18281736586911550217.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/c%C3%B3mo-se-siente-remix/1512629429?i=1512629482"
+   },
+   {
+    "titulo": "RONCA FREESTYLE",
+    "duracion": "2:30",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/37/e7/3637e774-0a9a-3622-1f93-a51572df46d2/mzaf_10026709317589282366.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/ronca-freestyle/1512629429?i=1512629483"
+   },
+   {
+    "titulo": "EN CASITA (con Gabriela)",
+    "duracion": "2:56",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/20/a2/7c20a2d7-9f3a-4394-4358-f908fb4fef54/mzaf_10692437717570242467.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/en-casita-feat-gabriela/1512629429?i=1512629485"
+   }
+  ]
+ },
+ "por-si-manana-no-estoy": {
+  "anio": 2026,
+  "pistas": [
+   {
+    "titulo": "OUTRO",
+    "duracion": "4:00",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/82/8f/4f828ffd-0641-4b63-c17b-f2154be8d22e/mzaf_6013449853703519883.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/outro/1877481995?i=1877482003"
+   },
+   {
+    "titulo": "EL MUNDO SE VA A ACABAR",
+    "duracion": "3:33",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/81/42/a081423b-9744-0172-6a28-5d5d3a06e552/mzaf_518444473744736979.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/el-mundo-se-va-a-acabar/1877481995?i=1877482424"
+   },
+   {
+    "titulo": "FOREVER TU GANTEL",
+    "duracion": "3:46",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/67/b5/7067b53f-239f-f1f8-1a1f-d70764c43bc8/mzaf_12390756697753522631.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/forever-tu-gantel/1877481995?i=1877482427"
+   },
+   {
+    "titulo": "L a k e n o s h i",
+    "duracion": "3:27",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/b0/95/c0b09532-d50e-1911-869a-deed56d639c9/mzaf_6553097654103960946.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/l-a-k-e-n-o-s-h-i/1877481995?i=1877482430"
+   },
+   {
+    "titulo": "VAMOaCOCHI",
+    "duracion": "3:19",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/40/6b/76406b7e-fccd-7eb5-a3c9-796932c96415/mzaf_5085960415165826144.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/vamoacochi/1877481995?i=1877482434"
+   },
+   {
+    "titulo": "SUSU",
+    "duracion": "2:59",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/c3/08/43c30859-1ada-f572-3b79-1b6cd38b7945/mzaf_16888640100855148768.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/susu/1877481995?i=1877482435"
+   },
+   {
+    "titulo": "SIRENA",
+    "duracion": "3:36",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/06/53/4d065357-6b3e-13dd-9ae5-5cf5d73dc8e4/mzaf_5105897946908842730.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sirena/1877481995?i=1877482617"
+   },
+   {
+    "titulo": "GANTEL y BELLAKz",
+    "duracion": "3:34",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/9b/c0/0b9bc089-106b-a834-f485-dfe4d08f1ef6/mzaf_5580042954473035572.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/gantel-y-bellakz/1877481995?i=1877482618"
+   },
+   {
+    "titulo": "SI ESTÁS CON ALGUIEN",
+    "duracion": "4:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/93/59/c79359b6-a8cb-33cf-7ab3-de053506f4fe/mzaf_4896808642627029175.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/si-est%C3%A1s-con-alguien/1877481995?i=1877482619"
+   },
+   {
+    "titulo": "Dulces SueñoZzz (+INTERLUDIO)",
+    "duracion": "5:51",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/ec/fd/00ecfd4e-52a1-a83c-3dbc-40e0b8da9a39/mzaf_12478950890440354670.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/dulces-sue%C3%B1ozzz-interludio/1877481995?i=1877482622"
+   },
+   {
+    "titulo": "$UELTA GATITA $UELTA",
+    "duracion": "3:51",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/72/3c/b1723ce9-c55b-e741-a8d3-074837d87d4e/mzaf_9793754682013891620.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/%24uelta-gatita-%24uelta/1877481995?i=1877482624"
+   },
+   {
+    "titulo": "WHAT U NEED? (SexPlaylist 2)",
+    "duracion": "4:25",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/65/01/2065017d-2dec-336c-6da2-300c4a04b930/mzaf_14853606178637391756.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/what-u-need-sexplaylist-2/1877481995?i=1877482627"
+   },
+   {
+    "titulo": "WO OH OH",
+    "duracion": "4:29",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/1e/e2/6c1ee274-6fa9-e9ae-58b8-d32c005b8334/mzaf_9200632034723619509.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/wo-oh-oh/1877481995?i=1877482628"
+   },
+   {
+    "titulo": "KOKO",
+    "duracion": "3:15",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/53/79/28537946-243b-1a52-6afa-099ae8730b6b/mzaf_8167427104880936555.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/koko/1877481995?i=1877482633"
+   },
+   {
+    "titulo": "COMERNOS",
+    "duracion": "3:41",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/b7/cd/1ab7cd30-9fb5-9b0d-ae01-3a15f5f47212/mzaf_3228887500578980312.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/comernos/1877481995?i=1877482732"
+   },
+   {
+    "titulo": "SKY",
+    "duracion": "3:33",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/5e/24/b55e2419-16e2-6b74-382d-4d5619da6485/mzaf_1606064533199212767.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sky/1877481995?i=1877482739"
+   },
+   {
+    "titulo": "MOONLIGHT",
+    "duracion": "4:15",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/33/81/ca33819e-253f-5952-14d9-b25324c830a1/mzaf_13353561873727516143.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/moonlight/1877481995?i=1877482847"
+   },
+   {
+    "titulo": "POR SI MAÑANA NO ESTOY",
+    "duracion": "4:24",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/29/aa/b829aaa2-1cb0-b57a-a960-d9e99d6d2d4d/mzaf_8896734935863180744.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/por-si-ma%C3%B1ana-no-estoy/1877481995?i=1877482849"
+   }
+  ]
+ },
+ "el-ultimo-tour-del-mundo": {
+  "anio": 2020,
+  "pistas": [
+   {
+    "titulo": "EL MUNDO ES MÍO",
+    "duracion": "2:45",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/79/bd/4b79bdba-00ef-5f08-78af-c5206818100a/mzaf_3383078246166281115.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/el-mundo-es-m%C3%ADo/1542102907?i=1542102917"
+   },
+   {
+    "titulo": "TE MUDASTE",
+    "duracion": "2:10",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/78/81/4778818d-1313-7dc5-3183-f4c1b8745374/mzaf_18130379589461580070.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/te-mudaste/1542102907?i=1542102922"
+   },
+   {
+    "titulo": "HOY COBRÉ",
+    "duracion": "2:42",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/24/97/2a249747-8a88-640a-fdc0-7b810fc6694f/mzaf_13635415238683473329.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/hoy-cobr%C3%A9/1542102907?i=1542102928"
+   },
+   {
+    "titulo": "MALDITA POBREZA",
+    "duracion": "3:33",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/e0/39/75e039d8-f18b-92e2-5f87-fee0494eead8/mzaf_14320473857455168528.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/maldita-pobreza/1542102907?i=1542103207"
+   },
+   {
+    "titulo": "LA NOCHE DE ANOCHE",
+    "duracion": "3:23",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/68/7d/e1687dbd-9fa8-6330-f8bc-9f2d539ab039/mzaf_6426845985048084789.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-noche-de-anoche/1542102907?i=1542103215"
+   },
+   {
+    "titulo": "TE DESEO LO MEJOR",
+    "duracion": "2:19",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/4e/03/be4e0378-623b-e6a5-5e7a-0e5acf28eb91/mzaf_8093477864854063091.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/te-deseo-lo-mejor/1542102907?i=1542103219"
+   },
+   {
+    "titulo": "YO VISTO ASÍ",
+    "duracion": "3:11",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/0e/60/230e6078-0550-7f1d-5b3a-83f9ba9c893c/mzaf_13043718732366245803.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/yo-visto-as%C3%AD/1542102907?i=1542103221"
+   },
+   {
+    "titulo": "HACIENDO QUE ME AMAS",
+    "duracion": "3:37",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/16/0d/db160de2-ce8c-582c-7f42-3a7bd44afd6d/mzaf_509961440627713465.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/haciendo-que-me-amas/1542102907?i=1542103228"
+   },
+   {
+    "titulo": "BOOKER T",
+    "duracion": "2:36",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/2b/8e/212b8eaf-b99c-e0e7-42e8-27f7fd701514/mzaf_4772784024094951049.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/booker-t/1542102907?i=1542103608"
+   },
+   {
+    "titulo": "LA DROGA",
+    "duracion": "2:42",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/7c/32/707c32ff-ed53-bce1-9d59-f75b6221554f/mzaf_10615787167876069673.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/la-droga/1542102907?i=1542103612"
+   },
+   {
+    "titulo": "DÁKITI",
+    "duracion": "3:25",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/ab/b9/91abb91c-4e28-b7ae-6b76-b2257b7ee7c4/mzaf_15037794813217074157.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/d%C3%A1kiti/1542102907?i=1542103620"
+   },
+   {
+    "titulo": "TRELLAS",
+    "duracion": "2:37",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/d7/d8/e1d7d898-90ca-b183-b10f-5b4ad66075a3/mzaf_6716485925856165417.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/trellas/1542102907?i=1542103623"
+   },
+   {
+    "titulo": "SORRY PAPI",
+    "duracion": "2:43",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/ea/0e/4bea0e6c-d711-9fc6-7b27-c65457b1cb57/mzaf_4333510431598304401.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/sorry-papi/1542102907?i=1542103867"
+   },
+   {
+    "titulo": "120",
+    "duracion": "2:31",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/17/62/2b1762f2-bd7d-41c0-839c-20c964ff45de/mzaf_1155106365794524557.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/120/1542102907?i=1542103871"
+   },
+   {
+    "titulo": "ANTES QUE SE ACABE",
+    "duracion": "3:41",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/3c/56/cb3c5622-9492-9e4a-fa06-6deed79cdb28/mzaf_7298375322820544282.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/antes-que-se-acabe/1542102907?i=1542103876"
+   },
+   {
+    "titulo": "CANTARES DE NAVIDAD",
+    "duracion": "3:19",
+    "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/88/b1/5f88b129-926b-3a0a-0363-c381ad920ffd/mzaf_11849851985631270288.plus.aac.p.m4a",
+    "enlace": "https://music.apple.com/es/album/cantares-de-navidad/1542102907?i=1542103877"
+   }
+  ]
+ }
+}

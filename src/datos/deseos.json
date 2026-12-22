@@ -4,6 +4,7 @@
     "titulo": "Un Verano Sin Ti",
     "artista": "Bad Bunny",
     "portada": "./deseos/un-verano-sin-ti.jpg",
+    "itunes": 1622045624,
     "estado": "no-oficial",
     "tiendas": [],
     "nota": "Los vinilos que se venden no son oficiales."
@@ -13,6 +14,7 @@
     "titulo": "TRES CREUS",
     "artista": "Hoke",
     "portada": "./deseos/tres-creus.jpg",
+    "itunes": 1784121564,
     "estado": "sin-confirmar",
     "tiendas": [
       {
@@ -37,6 +39,7 @@
     "titulo": "SAYONARA",
     "artista": "Álvaro Díaz",
     "portada": "./deseos/sayonara.jpg",
+    "itunes": 1742298801,
     "estado": "disponible",
     "tiendas": [
       {
@@ -61,6 +64,7 @@
     "titulo": "YHLQMDLG",
     "artista": "Bad Bunny",
     "portada": "./deseos/yhlqmdlg.jpg",
+    "itunes": 1500776322,
     "estado": "agotado",
     "tiendas": [],
     "nota": "Solo queda de segunda mano. Circulan copias falsas."
@@ -70,6 +74,7 @@
     "titulo": "Timelezz",
     "artista": "Jhayco",
     "portada": "./deseos/timelezz.jpg",
+    "itunes": 1582681346,
     "estado": "disponible",
     "tiendas": [
       {
@@ -87,6 +92,7 @@
     "titulo": "El Madrileño",
     "artista": "C. Tangana",
     "portada": "./deseos/el-madrileno.jpg",
+    "itunes": 1548535189,
     "estado": "disponible",
     "tiendas": [
       {
@@ -111,6 +117,7 @@
     "titulo": "X 100PRE",
     "artista": "Bad Bunny",
     "portada": "./deseos/x-100pre.jpg",
+    "itunes": 1447554595,
     "estado": "sin-confirmar",
     "tiendas": [
       {
@@ -128,6 +135,7 @@
     "titulo": "PRIMERA MUSA",
     "artista": "Omar Courtz",
     "portada": "./deseos/primera-musa.jpg",
+    "itunes": 1760193416,
     "estado": "agotado",
     "tiendas": [
       {
@@ -145,6 +153,7 @@
     "titulo": "EL BAIFO",
     "artista": "Quevedo",
     "portada": "./deseos/el-baifo.jpg",
+    "itunes": 1894271358,
     "estado": "disponible",
     "tiendas": [
       {
@@ -169,6 +178,7 @@
     "titulo": "nadie sabe lo que va a pasar mañana",
     "artista": "Bad Bunny",
     "portada": "./deseos/nadie-sabe-lo-que-va-a-pasar-manana.jpg",
+    "itunes": 1710982865,
     "estado": "sin-confirmar",
     "tiendas": [
       {
@@ -186,6 +196,7 @@
     "titulo": "DATA",
     "artista": "Tainy",
     "portada": "./deseos/data.jpg",
+    "itunes": 1709197767,
     "estado": "agotado",
     "tiendas": [],
     "nota": "Edición limitada. Solo queda de segunda mano, y varias copias nuevas no son oficiales."
@@ -195,6 +206,7 @@
     "titulo": "LOS DE LA NUEVA ERA",
     "artista": "Raul Clyde y Sergi El Combo",
     "portada": "./deseos/los-de-la-nueva-era.jpg",
+    "itunes": 1834126492,
     "estado": "agotado",
     "tiendas": [
       {
@@ -211,6 +223,7 @@
     "titulo": "OASIS",
     "artista": "J Balvin y Bad Bunny",
     "portada": "./deseos/oasis.jpg",
+    "itunes": 1470146332,
     "estado": "disponible",
     "tiendas": [
       {
@@ -227,6 +240,7 @@
     "titulo": "OMAKASE",
     "artista": "Álvaro Díaz",
     "portada": "./deseos/omakase.jpg",
+    "itunes": 6771082594,
     "estado": "disponible",
     "tiendas": [
       {
@@ -258,6 +272,7 @@
     "titulo": "DeBÍ TiRAR MáS FOToS",
     "artista": "Bad Bunny",
     "portada": "./deseos/debi-tirar-mas-fotos.jpg",
+    "itunes": 1787022393,
     "estado": "disponible",
     "tiendas": [
       {
@@ -282,6 +297,7 @@
     "titulo": "Famouz",
     "artista": "Jhayco",
     "portada": "./deseos/famouz.jpg",
+    "itunes": 1652079790,
     "estado": "disponible",
     "tiendas": [
       {
@@ -299,6 +315,7 @@
     "titulo": "Grand Theft Auto VI: The Album",
     "artista": "Varios artistas",
     "portada": "./deseos/gta-vi-the-album.jpg",
+    "itunes": 6812476961,
     "estado": "disponible",
     "tiendas": [
       {
@@ -330,6 +347,7 @@
     "titulo": "LAS QUE NO IBAN A SALIR",
     "artista": "Bad Bunny",
     "portada": "./deseos/las-que-no-iban-a-salir.jpg",
+    "itunes": 1512629429,
     "estado": "no-oficial",
     "tiendas": [],
     "nota": "Los vinilos que se venden no son oficiales."
@@ -339,6 +357,7 @@
     "titulo": "POR SI MAÑANA NO ESTOY",
     "artista": "Omar Courtz",
     "portada": "./deseos/por-si-manana-no-estoy.jpg",
+    "itunes": 1877481995,
     "estado": "disponible",
     "tiendas": [
       {
@@ -356,6 +375,7 @@
     "titulo": "EL ÚLTIMO TOUR DEL MUNDO",
     "artista": "Bad Bunny",
     "portada": "./deseos/el-ultimo-tour-del-mundo.jpg",
+    "itunes": 1542102907,
     "estado": "agotado",
     "tiendas": [
       {

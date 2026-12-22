@@ -19,6 +19,12 @@ try {
   if (guardado >= 0 && guardado <= 1) nivel = guardado;
 } catch { /* modo privado */ }
 
+/** Ganancia real de ahora mismo, para que los efectos suenen al nivel de las canciones. */
+export const ganancia = () => (regulable ? nivel : config.volumen) ** 2;
+
+/** Fragmentos de las próximas compras, que llegan aparte. */
+export const sumarFragmentos = (id, pistas) => { fragmentos[id] = pistas; };
+
 export const controlVolumen = () => (regulable
   ? `<label class="volumen">Volumen<input type="range" min="0" max="100" value="${Math.round(nivel * 100)}"></label>` : '');
 

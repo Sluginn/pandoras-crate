@@ -19,7 +19,7 @@ import { esc } from './util.js';
 crearSonido();
 crearCatalogo(discos);
 const pedir = crearPeticiones();
-const abrirFicha = crearFicha(discos, pedir);
+const abrirFicha = crearFicha(discos, deseos, pedir);
 crearCaja(discos, abrirFicha);
 crearPandora(discos, pedir);
 crearDeseos(deseos);

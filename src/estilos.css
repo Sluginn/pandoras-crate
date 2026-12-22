@@ -255,6 +255,13 @@ dialog:focus-visible { outline: none; }
 .lista-deseos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 32px 36px; }
 .lista-deseos > li { display: grid; grid-template-columns: clamp(116px, 34vw, 150px) minmax(0, 1fr); gap: 16px; align-items: start; }
 .lista-deseos > li > div:last-child { display: grid; justify-items: start; gap: 2px; }
+.lista-deseos a:has(.funda) { display: block; }
+.lista-deseos .ir { text-decoration: none; }
+.lista-deseos .ir:hover { text-decoration: underline; }
+.datos .disponible { padding: 14px 18px; border-radius: 6px; background: #2b091080; }
+.datos .disponible .estado { width: fit-content; margin-top: 0; border-color: currentColor; }
+.datos .disponible .estado:is(.disponible, .preventa) { background: var(--lima); border-color: var(--lima); color: var(--hondo); }
+summary small { display: block; font-size: 14px; color: var(--rosa); }
 .lista-deseos b { font: 400 19px/1.15 var(--titulo); overflow-wrap: anywhere; }
 .estado { margin: 8px 0 2px; padding: 3px 9px; border: 2px solid var(--hondo); border-radius: 4px; font-size: 14px; font-weight: 700; line-height: 1.25; }
 .estado.disponible, .estado.preventa { background: var(--hondo); color: var(--claro); }

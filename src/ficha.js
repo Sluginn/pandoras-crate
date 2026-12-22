@@ -4,12 +4,17 @@ import { estado, opciones } from './canciones.js';
 import { enlaceCompra, esc, sinMovimiento } from './util.js';
 import { girable } from './girar.js';
 import { crearLupa } from './lupa.js';
-import { botonLike, claveDisco } from './likes.js';
-import { callar } from './sonido.js';
+import { conAfiliados, disponibilidad } from './deseos.js';
+import { botonLike, claveDisco, claveFutura } from './likes.js';
+import { callar, sumarFragmentos } from './sonido.js';
 import { vinilo3d } from './vinilo.js';
 
 /** Ficha de un disco. Cada una tiene su enlace (#id), ideal para compartir en TikTok. */
-export function crearFicha(discos, pedir) {
+export function crearFicha(discos, deseos, pedir) {
+  // Las próximas compras tienen la misma ficha. Cuando una pasa a vinilos.json, su enlace no cambia.
+  const futuras = deseos.filter((d) => !discos.some((x) => x.id === d.id));
+  const todos = [...discos, ...futuras.map((d) => ({ ...d, futura: true, caras: [{ lado: '', pistas: [] }] }))];
+  let desdeLista = false;
   const dialogo = document.querySelector('#ficha');
   const cuerpo = document.querySelector('#ficha-cuerpo');
   const abrirCuaderno = crearCuaderno();
@@ -28,23 +33,35 @@ export function crearFicha(discos, pedir) {
   const pistasHTML = (d) => {
     const lado = d.caras[cara];
     if (!lado) return '<p class="pendiente">Estamos comprobando el tracklist de este disco.</p>';
-    return `<p class="nota">Toca una canción para pedirla o escucharla.</p><ol>${lado.pistas
+    return `<p class="nota">${d.futura ? 'Toca una canción para escucharla.' : 'Toca una canción para pedirla o escucharla.'}</p><ol>${lado.pistas
       .map((p, n) => `<li><details name="pista">
-        <summary><span>${n + 1}. ${esc(p.titulo)}${estado(d, p.titulo).video ? ' <em>En TikTok</em>' : ''}</span>${p.duracion ? `<time>${esc(p.duracion)}</time>` : ''}</summary>
+        <summary><span>${n + 1}. ${esc(p.titulo)}${p.artista ? ` <small>${esc(p.artista)}</small>` : ''}${estado(d, p.titulo).video ? ' <em>En TikTok</em>' : ''}</span>${p.duracion ? `<time>${esc(p.duracion)}</time>` : ''}</summary>
         <div class="opciones">
-          ${opciones(d, p.titulo)}
+          ${opciones(d, p.titulo, p.artista)}
         </div>
       </details></li>`)
-      .join('')}</ol>${lado.lado ? '' : '<p class="nota">Orden del álbum. El reparto por caras está sin confirmar.</p>'}`;
+      .join('')}</ol>${lado.lado ? '' : d.futura ? '<p class="nota">Canciones y orden del álbum digital. El vinilo puede cambiar alguna.</p>' : '<p class="nota">Orden del álbum. El reparto por caras está sin confirmar.</p>'}`;
   };
 
+  const datosFutura = (d) => `
+        <h2 id="ficha-titulo">${esc(d.titulo)}</h2>
+        <p class="quien">${esc(d.artista)}</p>
+        <p>${d.anio ? `Álbum de ${esc(d.anio)}. ` : ''}Todavía no está en la caja, pero lo quiero.</p>
+        <div class="disponible">${disponibilidad(d)}</div>
+        <div class="acciones">
+          <button class="boton suave" type="button" id="copiar">Copiar enlace</button>
+          ${botonLike(claveFutura(d), d.titulo)}
+        </div>
+        ${conAfiliados(d) ? '<p class="nota">El enlace a Amazon es de afiliado: si compras, gano una pequeña comisión y a ti te cuesta lo mismo.</p>' : ''}
+        <div id="pistas">${pistasHTML(d)}</div>`;
+
   function pintar(i) {
-    const d = discos[i];
+    const d = todos[i];
     const compra = enlaceCompra(d.compra);
     cara = 0;
     cuerpo.innerHTML = `
       <div class="escena"><div class="soporte">
-        <div class="estuche grande" tabindex="0" role="group" aria-label="Vinilo en 3D. Usa las flechas para girarlo.">${vinilo3d(d, i)}</div>
+        <div class="estuche grande" tabindex="0" role="group" aria-label="Vinilo en 3D. Usa las flechas para girarlo.">${vinilo3d(d, d.futura ? deseos.findIndex((x) => x.id === d.id) + 2 : i)}</div>
         <div class="mandos3d">
           <button type="button" class="voltear">Ver por detrás</button>
           ${d.interior ? '<button type="button" class="abrir">Abrir la funda</button>' : ''}
@@ -53,7 +70,7 @@ export function crearFicha(discos, pedir) {
         </div>
         <p>Arrástralo para girarlo y tócalo para ampliarlo</p>
       </div></div>
-      <div class="datos">
+      <div class="datos">${d.futura ? datosFutura(d) : `
         <h2 id="ficha-titulo">${esc(d.titulo)}</h2>
         <p class="quien">${esc(d.artista)}</p>
         ${d.anio ? `<p>Edición en vinilo de ${esc(d.anio)}${formato(d) && `<br>${formato(d)}`}</p>` : ''}
@@ -69,7 +86,7 @@ export function crearFicha(discos, pedir) {
         ${d.caras.length > 1 ? `<div class="caras" role="group" aria-label="Cara del disco">${d.caras
           .map((c, n) => `<button type="button" data-cara="${n}" aria-pressed="${n === 0}">Cara ${esc(c.lado)}</button>`)
           .join('')}</div>` : ''}
-        <div id="pistas">${pistasHTML(d)}</div>
+        <div id="pistas">${pistasHTML(d)}</div>`}
       </div>`;
 
     giro = girable(cuerpo.querySelector('.soporte'), (vista) => abrirLupa(d, vista));
@@ -128,9 +145,24 @@ export function crearFicha(discos, pedir) {
       .from('.datos > *', { y: 16, opacity: 0, duration: 0.4, stagger: 0.05, clearProps: 'all' }, 0.25);
   }
 
-  function segunHash() {
-    const i = discos.findIndex((d) => `#${d.id}` === location.hash);
+  /** Las canciones de las próximas compras se descargan al abrir la primera. */
+  async function completar(d) {
+    if (!d.futura || d.caras[0].pistas.length) return;
+    const { default: datos } = await import('./datos/canciones-deseos.json');
+    const suyo = datos[d.id];
+    if (!suyo) { d.caras = []; return; }
+    d.anio = suyo.anio;
+    d.caras = [{ lado: '', pistas: suyo.pistas }];
+    sumarFragmentos(d.id, Object.fromEntries(suyo.pistas.filter((p) => p.audio).map((p) => [p.titulo, p])));
+  }
+
+  async function segunHash(e) {
+    const pedido = location.hash;
+    const i = todos.findIndex((d) => `#${d.id}` === pedido);
     if (i < 0) { if (dialogo.open) dialogo.close(); return; }
+    desdeLista = Boolean(e?.oldURL?.endsWith('#deseos'));
+    try { await completar(todos[i]); } catch { /* sin conexión: la ficha sale sin canciones */ }
+    if (location.hash !== pedido) return;
     pintar(i);
     if (!dialogo.open) dialogo.showModal();
     dialogo.scrollTop = 0;
@@ -139,7 +171,9 @@ export function crearFicha(discos, pedir) {
 
   dialogo.addEventListener('close', () => {
     callar();
-    if (discos.some((d) => `#${d.id}` === location.hash)) history.replaceState(null, '', '#');
+    if (!todos.some((d) => `#${d.id}` === location.hash)) return;
+    if (desdeLista) location.hash = 'deseos'; // vuelve a la lista de la que venía
+    else history.replaceState(null, '', '#');
   });
   dialogo.addEventListener('click', (e) => {
     if (e.target === dialogo || e.target.closest('#cerrar')) dialogo.close();
