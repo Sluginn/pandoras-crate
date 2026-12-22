@@ -5,7 +5,7 @@
     "artista": "Raul Clyde",
     "anio": 2026,
     "colorVinilo": null,
-    "portada": null,
+    "portada": "./portadas/el-vendedor-de-rosas.jpg",
     "compra": "https://cuatronueve49.com/products/vinilo-vendedor-de-rosas?variant=66768288579933",
     "discogs": null,
     "caras": [
@@ -88,7 +88,7 @@
     "artista": "Mvrk",
     "anio": 2025,
     "colorVinilo": null,
-    "portada": null,
+    "portada": "./portadas/portate-bien.jpg",
     "compra": "https://www.mvrk.es/",
     "discogs": "https://www.discogs.com/release/36520393-Mvrk-P%C3%B3rtate-Bien",
     "caras": [
@@ -179,7 +179,7 @@
     "artista": "Mora",
     "anio": 2026,
     "colorVinilo": null,
-    "portada": null,
+    "portada": "./portadas/primer-dia-de-clases.jpg",
     "compra": "https://moramerch.com/es/products/lo-mismo-de-siempre-exclusivo-para-ustedes",
     "discogs": "https://www.discogs.com/release/37378299-Mora-PRIMER-D%C3%8DA-DE-CLASES",
     "caras": [
@@ -262,7 +262,7 @@
     "artista": "Mora",
     "anio": 2026,
     "colorVinilo": null,
-    "portada": null,
+    "portada": "./portadas/microdosis.jpg",
     "compra": "https://moramerch.com/es/products/lo-mismo-de-siempre-exclusivo-para-ustedes",
     "discogs": "https://www.discogs.com/release/37378485-Mora-MICRODOSIS",
     "caras": [
@@ -341,7 +341,7 @@
     "artista": "Mora",
     "anio": 2026,
     "colorVinilo": null,
-    "portada": null,
+    "portada": "./portadas/paraiso.jpg",
     "compra": "https://moramerch.com/es/products/lo-mismo-de-siempre-exclusivo-para-ustedes",
     "discogs": "https://www.discogs.com/release/37378560-Mora-Para%C3%ADso",
     "caras": [
@@ -421,7 +421,7 @@
     "artista": "Mora",
     "anio": 2026,
     "colorVinilo": null,
-    "portada": null,
+    "portada": "./portadas/estrella.jpg",
     "compra": "https://moramerch.com/es/products/lo-mismo-de-siempre-exclusivo-para-ustedes",
     "discogs": "https://www.discogs.com/release/37378611-Mora-ESTRELLA",
     "caras": [
@@ -500,7 +500,7 @@
     "artista": "Mora",
     "anio": 2026,
     "colorVinilo": null,
-    "portada": null,
+    "portada": "./portadas/lo-mismo-de-la-otra-vez.jpg",
     "compra": "https://moramerch.com/es/products/lo-mismo-de-siempre-exclusivo-para-ustedes",
     "discogs": "https://www.discogs.com/release/37378641-Mora-LO-MISMO-DE-SIEMPRE",
     "caras": [
@@ -587,7 +587,7 @@
     "artista": "Eladio Carrion",
     "anio": 2025,
     "colorVinilo": "#e9dcc0",
-    "portada": null,
+    "portada": "./portadas/don-kbrn.jpg",
     "compra": "https://shop.eladiocarrion.com/es-es/collections/don-kbrn",
     "discogs": "https://www.discogs.com/release/34733052-Eladio-Carrion-DON-KBRN",
     "caras": [
@@ -709,7 +709,7 @@
     "artista": "Quevedo",
     "anio": 2024,
     "colorVinilo": null,
-    "portada": null,
+    "portada": "./portadas/buenas-noches.jpg",
     "compra": "https://apparell.com/products/buenas-noches-edicion-en-vinilo",
     "discogs": "https://www.discogs.com/release/34685733-Quevedo-Buenas-Noches",
     "caras": [
@@ -815,7 +815,7 @@
     "artista": "Raul Clyde",
     "anio": 2025,
     "colorVinilo": null,
-    "portada": null,
+    "portada": "./portadas/destino-2014.jpg",
     "compra": "https://cuatronueve49.com/collections/frontpage",
     "discogs": "https://www.discogs.com/es/release/33815154-Raul-Clyde-Destino-2014",
     "caras": [
@@ -914,7 +914,7 @@
     "artista": "C Marí",
     "anio": 2026,
     "colorVinilo": null,
-    "portada": null,
+    "portada": "./portadas/sempre-cor.jpg",
     "compra": "https://apparell.com/collections/c-mari/products/sempre-cor-edicion-en-vinilo",
     "discogs": "https://www.discogs.com/es/release/38701431-C-Mar%C3%AD-Sempre-Cor",
     "caras": [
@@ -1013,7 +1013,7 @@
     "artista": "Akira Yamaoka, Marcin Przybyłowicz & P.T. Adamczyk",
     "anio": 2024,
     "colorVinilo": "#5b2a86",
-    "portada": null,
+    "portada": "./portadas/cyberpunk-edgerunners.jpg",
     "compra": "https://www.amazon.es/B-s-Cyberpunk-Edgerunners-Vinilo/dp/B0CLV6CSFH/ref=sr_1_1?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&sr=8-1",
     "discogs": "https://www.discogs.com/release/30171440-Akira-Yamaoka-Marcin-Przyby%C5%82owicz-PT-Adamczyk-Cyberpunk-Edgerunners-Original-Series-Soundtrack",
     "caras": [
