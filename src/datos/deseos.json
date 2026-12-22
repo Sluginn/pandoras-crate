@@ -119,13 +119,6 @@
         "precio": "24,99 $",
         "stock": "sin-confirmar",
         "comprobado": "2026-12-22"
-      },
-      {
-        "nombre": "Amazon España",
-        "enlace": "https://www.amazon.es/dp/B07TKNFSHS",
-        "precio": null,
-        "stock": "sin-confirmar",
-        "comprobado": "2026-12-22"
       }
     ],
     "nota": "2 discos de color. Desde EE. UU. la aduana va aparte."
@@ -167,13 +160,6 @@
         "precio": "49,99 €",
         "stock": "no",
         "comprobado": "2026-12-21"
-      },
-      {
-        "nombre": "Amazon España",
-        "enlace": "https://www.amazon.es/dp/B0HTR96MD6",
-        "precio": null,
-        "stock": "sin-confirmar",
-        "comprobado": "2026-12-22"
       }
     ],
     "nota": "2 discos, amarillo y azul."
