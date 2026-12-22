@@ -172,8 +172,39 @@ dialog::backdrop { background: #1a0509e6; }
 body:has(dialog[open]) { overflow: hidden; }
 .cerrar { position: absolute; z-index: 5; top: 10px; right: 10px; width: 48px; height: 48px; display: grid; place-items: center; border: 0; border-radius: 6px; background: var(--hondo); }
 .escena { background: var(--rosa); padding: 72px 0 40px; overflow: hidden; }
-.grande { width: min(56vw, 300px); margin-left: max(16px, calc(50% - min(56vw, 300px) * .74)); perspective: 900px; }
-.grande .disco { inset: 2% auto auto 48%; width: 96%; height: 96%; }
+.grande { width: min(56vw, 300px); margin-left: max(16px, calc(50% - min(56vw, 300px) * .74)); perspective: 1100px; cursor: grab; touch-action: pan-y; user-select: none; }
+.grande:active { cursor: grabbing; }
+.soporte > p { text-align: center; max-width: none; margin-top: 8px; font-size: 15px; color: var(--hondo); }
+.voltear { display: block; min-height: 44px; margin: 28px auto 0; padding: 6px 18px; border: 2px solid var(--hondo); border-radius: 6px; background: none; color: var(--hondo); font-weight: 650; }
+.voltear:hover { background: var(--hondo); color: var(--rosa); }
+.escena :focus-visible { outline-color: var(--hondo); }
+
+/* Funda en 3D. El eje va al centro del conjunto funda + disco, para que al girar no se salga */
+.bloque { --g: 8px; position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: 72% 50%; }
+.disco3d { position: absolute; left: 48%; top: 2%; width: 96%; height: 96%; transform-style: preserve-3d; }
+.disco3d .disco { inset: 0; backface-visibility: hidden; box-shadow: none; }
+.disco3d .disco + .disco { transform: rotateY(180deg); }
+.lado, .canto { outline: 1px solid #0000; }
+.lado { position: absolute; inset: 0; backface-visibility: hidden; transform: translateZ(calc(var(--g) / 2)); }
+.lado::after { content: ''; position: absolute; inset: 0; background: linear-gradient(105deg, #fff0 20%, #fff 50%, #fff0 80%); opacity: var(--reflejo, 0); }
+.lado .funda { box-shadow: none; border-radius: 0; }
+.detras {
+  transform: rotateY(180deg) translateZ(calc(var(--g) / 2)); background: var(--tono); color: var(--claro); container-type: inline-size;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 3cqw; padding: 7%; overflow: hidden;
+}
+.detras img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.detras > b { font: 400 7.5cqw/1.05 var(--titulo); }
+.detras small { font-size: 4cqw; font-weight: 600; line-height: 1.2; }
+.lista { flex: 1; font-size: 3.5cqw; line-height: 1.35; }
+.lista.doble { columns: 2; column-gap: 5cqw; }
+.lista div { margin-bottom: 2.5cqw; }
+.lista span, .lista strong { display: block; }
+.canto { position: absolute; background: var(--tono); font-style: normal; }
+.lomo, .boca { top: 0; width: var(--g); height: 100%; left: calc(var(--g) / -2); transform: rotateY(-90deg); }
+.boca { left: calc(100% - var(--g) / 2); transform: rotateY(90deg); background: #150508; }
+.arriba, .abajo { left: 0; width: 100%; height: var(--g); top: calc(var(--g) / -2); transform: rotateX(90deg); }
+.abajo { top: calc(100% - var(--g) / 2); transform: rotateX(-90deg); }
+.lomo span { position: absolute; top: 50%; left: 50%; width: 270px; transform: translate(-50%, -50%) rotate(90deg); color: var(--claro); font-size: 6px; font-weight: 700; line-height: 1; text-align: center; white-space: nowrap; overflow: hidden; }
 .grande .gira { animation: giro 1.8s linear infinite; }
 .datos { padding: 28px 20px 32px; display: grid; gap: 16px; align-content: start; }
 .datos h2 { font-size: clamp(28px, 4vw, 42px); overflow-wrap: break-word; }
@@ -225,7 +256,8 @@ summary em { font-style: normal; font-size: 14px; font-weight: 650; color: var(-
 @media (min-width: 800px) {
   #ficha-cuerpo { display: grid; grid-template-columns: 1.1fr 1fr; min-height: 600px; }
   .escena { padding: 40px 0; overflow: clip; }
-  .grande { width: 300px; margin-left: 48px; position: sticky; top: calc(min(50dvh, 320px) - 150px); }
+  .soporte { position: sticky; top: calc(min(50dvh, 320px) - 190px); padding-top: 20px; }
+  .grande { --w: min(300px, 27vw); width: var(--w); margin-left: calc(50% - var(--w) * .72); }
   .datos { padding: 48px 40px; }
   .datos h2 { padding-right: 32px; }
 }

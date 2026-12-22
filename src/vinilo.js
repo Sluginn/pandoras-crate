@@ -26,13 +26,38 @@ export function funda(disco, i) {
 }
 
 /** Disco: el brillo queda quieto y solo gira la galleta, como en un plato real. */
-export function vinilo(disco, i, cara = 'A') {
+export function vinilo(disco, i, cara = 'A', archivo = disco.fotoVinilo) {
   const [fondo, tinta] = TINTAS[i % TINTAS.length];
-  const foto = disco.fotoVinilo
-    ? `<img src="${esc(disco.fotoVinilo)}" alt="" draggable="false" onerror="this.remove()">`
+  const foto = archivo
+    ? `<img src="${esc(archivo)}" alt="" draggable="false" onerror="this.remove()">`
     : '';
   return `<div class="disco" style="--fondo:${fondo};--tinta:${tinta};--vinilo:${esc(disco.colorVinilo || '#17090c')}">
     <div class="gira"><div class="galleta"><span>${esc(disco.artista)}</span><b class="cara">${esc(cara)}</b></div>${foto}</div>
     <i class="brillo"></i>
+  </div>`;
+}
+
+/** Contraportada: la foto real si existe; si no, el tracklist sobre el color de la portada. */
+function contraportada(disco) {
+  if (disco.trasera) return `<img src="${esc(disco.trasera)}" alt="" draggable="false">`;
+  const total = disco.caras.reduce((n, c) => n + c.pistas.length, 0);
+  let n = 0;
+  return `<b>${esc(disco.titulo)}</b>
+    <div class="lista${total > 11 ? ' doble' : ''}">${disco.caras
+      .map((c) => `<div>${c.lado ? `<strong>Cara ${esc(c.lado)}</strong>` : ''}${c.pistas
+        .map((p) => `<span>${++n}. ${esc(p.titulo)}</span>`).join('')}</div>`)
+      .join('')}</div>
+    <small>${esc(disco.artista)}</small>`;
+}
+
+/** Funda completa en 3D: delante, detrás, cantos y el disco asomando con sus dos caras. */
+export function vinilo3d(disco, i) {
+  const [a = '', b = ''] = disco.caras.map((c) => c.lado || '');
+  return `<div class="bloque" style="--tono:${esc(disco.tono || '#2b0910')}">
+    <div class="disco3d">${vinilo(disco, i, a)}${vinilo(disco, i, b, disco.fotoViniloB || disco.fotoVinilo)}</div>
+    <div class="lado delante">${funda(disco, i)}</div>
+    <div class="lado detras">${contraportada(disco)}</div>
+    <i class="canto lomo"><span>${esc(disco.artista)} · ${esc(disco.titulo)}</span></i>
+    <i class="canto boca"></i><i class="canto arriba"></i><i class="canto abajo"></i>
   </div>`;
 }

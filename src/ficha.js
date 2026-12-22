@@ -1,13 +1,15 @@
 import gsap from 'gsap';
 import { estado, opciones } from './canciones.js';
 import { enlaceCompra, esc, sinMovimiento } from './util.js';
-import { funda, vinilo } from './vinilo.js';
+import { girable } from './girar.js';
+import { vinilo3d } from './vinilo.js';
 
 /** Ficha de un disco. Cada una tiene su enlace (#id), ideal para compartir en TikTok. */
 export function crearFicha(discos, pedir) {
   const dialogo = document.querySelector('#ficha');
   const cuerpo = document.querySelector('#ficha-cuerpo');
   let cara = 0;
+  let giro = null;
 
   const pistasHTML = (d) => {
     const lado = d.caras[cara];
@@ -27,7 +29,11 @@ export function crearFicha(discos, pedir) {
     const compra = enlaceCompra(d.compra);
     cara = 0;
     cuerpo.innerHTML = `
-      <div class="escena"><div class="estuche grande">${vinilo(d, i, d.caras[0]?.lado || '')}${funda(d, i)}</div></div>
+      <div class="escena"><div class="soporte">
+        <div class="estuche grande" tabindex="0" role="group" aria-label="Vinilo en 3D. Usa las flechas para girarlo.">${vinilo3d(d, i)}</div>
+        <button type="button" class="voltear">Ver por detrás</button>
+        <p>Arrástralo para girarlo</p>
+      </div></div>
       <div class="datos">
         <h2 id="ficha-titulo">${esc(d.titulo)}</h2>
         <p class="quien">${esc(d.artista)}</p>
@@ -46,6 +52,7 @@ export function crearFicha(discos, pedir) {
         <div id="pistas">${pistasHTML(d)}</div>
       </div>`;
 
+    giro = girable(cuerpo.querySelector('.grande'), cuerpo.querySelector('.voltear'));
     cuerpo.querySelector('.caras')?.addEventListener('click', (e) => {
       const n = Number(e.target.dataset.cara);
       if (e.target.dataset.cara && n !== cara) darLaVuelta(d, n);
@@ -72,21 +79,29 @@ export function crearFicha(discos, pedir) {
     cara = n;
     cuerpo.querySelectorAll('.caras button').forEach((b, k) => b.setAttribute('aria-pressed', k === n));
     cuerpo.querySelector('#pistas').innerHTML = pistasHTML(d);
-    const disco = cuerpo.querySelector('.disco');
-    const letra = disco.querySelector('.cara');
-    if (sinMovimiento()) { letra.textContent = d.caras[n].lado; return; }
+    const disco = cuerpo.querySelector('.disco3d');
+    const letras = disco.querySelectorAll('.cara');
+    const rotular = () => {
+      letras[0].textContent = d.caras[n].lado;
+      letras[1].textContent = d.caras[n % 2 ? n - 1 : n + 1]?.lado || '';
+    };
+    if (sinMovimiento()) { rotular(); return; }
+    // Sale del todo antes de voltearse: si no, atravesaría la funda
     gsap.timeline()
-      .to(disco, { rotateY: 90, duration: 0.25, ease: 'power2.in' })
-      .add(() => { letra.textContent = d.caras[n].lado; })
+      .to(disco, { xPercent: 56, duration: 0.3, ease: 'power2.out' })
+      .to(disco, { rotateY: 90, duration: 0.2, ease: 'power2.in' })
+      .add(rotular)
       .set(disco, { rotateY: -90 })
-      .to(disco, { rotateY: 0, duration: 0.35, ease: 'power2.out' });
+      .to(disco, { rotateY: 0, duration: 0.3, ease: 'power2.out' })
+      .to(disco, { xPercent: 0, duration: 0.35, ease: 'power2.inOut' });
   }
 
   function animarEntrada() {
     if (sinMovimiento()) return;
+    giro.entrar();
     gsap.timeline()
-      .from('.escena .funda', { y: 90, rotate: -5, opacity: 0, duration: 0.6, ease: 'back.out(1.4)' })
-      .from('.escena .disco', { left: '0%', duration: 0.9, ease: 'power3.out' }, 0.35)
+      .from('.soporte', { y: 70, opacity: 0, duration: 0.5, ease: 'back.out(1.4)' })
+      .from('.disco3d', { left: '2%', duration: 0.9, ease: 'power3.out' }, 0.35)
       .from('.datos > *', { y: 16, opacity: 0, duration: 0.4, stagger: 0.05, clearProps: 'all' }, 0.25);
   }
 

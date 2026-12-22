@@ -80,7 +80,9 @@
       }
     ],
     "agotado": false,
-    "notaCompra": null
+    "notaCompra": null,
+    "tono": "#4f2217",
+    "trasera": null
   },
   {
     "id": "portate-bien",
@@ -171,7 +173,9 @@
       }
     ],
     "agotado": true,
-    "notaCompra": null
+    "notaCompra": null,
+    "tono": "#172a4f",
+    "trasera": null
   },
   {
     "id": "primer-dia-de-clases",
@@ -254,7 +258,9 @@
       }
     ],
     "agotado": true,
-    "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto."
+    "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
+    "tono": "#4d3119",
+    "trasera": null
   },
   {
     "id": "microdosis",
@@ -333,7 +339,9 @@
       }
     ],
     "agotado": true,
-    "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto."
+    "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
+    "tono": "#3e3528",
+    "trasera": null
   },
   {
     "id": "paraiso",
@@ -413,7 +421,9 @@
       }
     ],
     "agotado": true,
-    "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto."
+    "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
+    "tono": "#4f3617",
+    "trasera": null
   },
   {
     "id": "estrella",
@@ -492,7 +502,9 @@
       }
     ],
     "agotado": true,
-    "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto."
+    "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
+    "tono": "#173c4f",
+    "trasera": null
   },
   {
     "id": "lo-mismo-de-siempre",
@@ -579,7 +591,9 @@
       }
     ],
     "agotado": true,
-    "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto."
+    "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
+    "tono": "#4a341c",
+    "trasera": null
   },
   {
     "id": "don-kbrn",
@@ -701,7 +715,9 @@
       }
     ],
     "agotado": true,
-    "notaCompra": null
+    "notaCompra": null,
+    "tono": "#4f2e17",
+    "trasera": null
   },
   {
     "id": "buenas-noches",
@@ -807,7 +823,9 @@
       }
     ],
     "agotado": true,
-    "notaCompra": null
+    "notaCompra": null,
+    "tono": "#3d2c29",
+    "trasera": null
   },
   {
     "id": "destino-2014",
@@ -906,7 +924,9 @@
       }
     ],
     "agotado": false,
-    "notaCompra": null
+    "notaCompra": null,
+    "tono": "#4f2117",
+    "trasera": null
   },
   {
     "id": "sempre-cor",
@@ -1005,7 +1025,9 @@
       }
     ],
     "agotado": true,
-    "notaCompra": null
+    "notaCompra": null,
+    "tono": "#1a374c",
+    "trasera": null
   },
   {
     "id": "cyberpunk-edgerunners",
@@ -1087,6 +1109,8 @@
     "agotado": false,
     "notaCompra": null,
     "busqueda": "Cyberpunk Edgerunners",
-    "fotoVinilo": "./discos/cyberpunk-edgerunners.jpg"
+    "fotoVinilo": "./discos/cyberpunk-edgerunners.jpg",
+    "tono": "#2b273f",
+    "trasera": null
   }
 ]

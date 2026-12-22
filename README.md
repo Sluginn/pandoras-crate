@@ -28,6 +28,9 @@ Copia un bloque de `vinilos.json` y cambia sus datos:
 - `portada`: `"./portadas/id.jpg"`, o `null` para usar la funda provisional.
 - `colorVinilo`: color CSS, o `null` para negro.
 - `fotoVinilo` (opcional): foto del disco de frente, recortada en cuadrado, en `public/discos/`.
+- `trasera` (opcional): foto de la contraportada, `"./portadas/id-detras.jpg"`. Sin ella se dibuja una con el tracklist.
+- `fotoViniloB` (opcional): foto de la otra cara del disco.
+- `tono`: color del lomo y de la contraportada provisional.
 - `caras`: una entrada por cara. Si no sabes el reparto, una sola con `"lado": null`.
 - `agotado`: `true` cambia el botón de compra.
 - `busqueda` (opcional): texto para buscar en Spotify, YouTube y Apple Music en lugar del artista.
