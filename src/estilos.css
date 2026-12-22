@@ -175,9 +175,14 @@ body:has(dialog[open]) { overflow: hidden; }
 .grande { width: min(56vw, 300px); margin-left: max(16px, calc(50% - min(56vw, 300px) * .74)); perspective: 1100px; cursor: grab; touch-action: pan-y; user-select: none; }
 .grande:active { cursor: grabbing; }
 .soporte > p { text-align: center; max-width: none; margin-top: 8px; font-size: 15px; color: var(--hondo); }
-.voltear { display: block; min-height: 44px; margin: 28px auto 0; padding: 6px 18px; border: 2px solid var(--hondo); border-radius: 6px; background: none; color: var(--hondo); font-weight: 650; }
-.voltear:hover { background: var(--hondo); color: var(--rosa); }
+.mandos3d { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 28px; }
+.mandos3d button { min-height: 44px; padding: 6px 18px; border: 2px solid var(--hondo); border-radius: 6px; background: none; color: var(--hondo); font-weight: 650; }
+.mandos3d button:hover { background: var(--hondo); color: var(--rosa); }
 .escena :focus-visible { outline-color: var(--hondo); }
+
+.hoja { position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: 0 50%; }
+.dentro { background-size: 200% 100%; visibility: hidden; }
+.abierta .dentro { visibility: visible; }
 
 /* Funda en 3D. El eje va al centro del conjunto funda + disco, para que al girar no se salga */
 .bloque { --g: 8px; position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: 72% 50%; }
@@ -188,6 +193,8 @@ body:has(dialog[open]) { overflow: hidden; }
 .lado { position: absolute; inset: 0; backface-visibility: hidden; transform: translateZ(calc(var(--g) / 2)); }
 .lado::after { content: ''; position: absolute; inset: 0; background: linear-gradient(105deg, #fff0 20%, #fff 50%, #fff0 80%); opacity: var(--reflejo, 0); }
 .lado .funda { box-shadow: none; border-radius: 0; }
+.dentro.der { background-position: 100% 0; transform: translateZ(calc(var(--g) / 2 - 2px)); }
+.dentro.izq { background-position: 0 0; transform: translateZ(calc(var(--g) / 2 - 1px)) rotateY(180deg); }
 .detras {
   transform: rotateY(180deg) translateZ(calc(var(--g) / 2)); background: var(--tono); color: var(--claro); container-type: inline-size;
   display: flex; flex-direction: column; justify-content: space-between; gap: 3cqw; padding: 7%; overflow: hidden;

@@ -53,9 +53,14 @@ function contraportada(disco) {
 /** Funda completa en 3D: delante, detrás, cantos y el disco asomando con sus dos caras. */
 export function vinilo3d(disco, i) {
   const [a = '', b = ''] = disco.numCaras ? ['A', 'B'] : disco.caras.map((c) => c.lado || '');
+  const dentro = disco.interior ? `background-image:url('${esc(disco.interior)}')` : '';
   return `<div class="bloque" style="--tono:${esc(disco.tono || '#2b0910')}">
     <div class="disco3d">${vinilo(disco, i, a)}${vinilo(disco, i, b, disco.fotoViniloB || disco.fotoVinilo)}</div>
-    <div class="lado delante">${funda(disco, i)}</div>
+    ${dentro ? `<div class="lado dentro der" style="${dentro}"></div>` : ''}
+    <div class="hoja">
+      <div class="lado delante">${funda(disco, i)}</div>
+      ${dentro ? `<div class="lado dentro izq" style="${dentro}"></div>` : ''}
+    </div>
     <div class="lado detras">${contraportada(disco)}</div>
     <i class="canto lomo"><span>${esc(disco.artista)} · ${esc(disco.titulo)}</span></i>
     <i class="canto boca"></i><i class="canto arriba"></i><i class="canto abajo"></i>

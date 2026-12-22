@@ -3,16 +3,28 @@ import { sinMovimiento } from './util.js';
 
 const REPOSO = { x: 4, y: -16 }; // un poco de lado, para que se vea que es 3D
 
-/** Permite girar un bloque 3D arrastrando, con las flechas o con el botón de voltear. */
-export function girable(marco, boton) {
+/** Permite girar el vinilo arrastrando, con las flechas o con el botón, y abrir la funda si es doble. */
+export function girable(soporte) {
+  const marco = soporte.querySelector('.grande');
+  const boton = soporte.querySelector('.voltear');
+  const botonAbrir = soporte.querySelector('.abrir');
   const bloque = marco.querySelector('.bloque');
-  const angulo = { ...REPOSO };
+  const hoja = marco.querySelector('.hoja');
+  const disco = marco.querySelector('.disco3d');
+  const angulo = { ...REPOSO, abierta: 0 }; // abierta: de 0 (cerrada) a 1 (de par en par)
+  let abierta = false;
   let agarre = null;
 
   const porDetras = () => Math.cos((angulo.y * Math.PI) / 180) < 0;
 
   function pintar() {
-    bloque.style.transform = `rotateX(${angulo.x}deg) rotateY(${angulo.y}deg)`;
+    const a = angulo.abierta;
+    // Al abrirse, el eje pasa del centro del conjunto (72 %) al lomo, sin moverse del sitio
+    bloque.style.transformOrigin = `${72 * (1 - a)}% 50%`;
+    bloque.style.transform = `translateX(${72 * a}%) scale(${1 - 0.2 * a}) rotateX(${angulo.x}deg) rotateY(${angulo.y}deg)`;
+    hoja.style.transform = `rotateY(${-176 * a}deg)`;
+    disco.style.left = `${48 - 46 * Math.min(1, a * 2.5)}%`;
+    bloque.classList.toggle('abierta', a > 0);
     bloque.style.setProperty('--reflejo', (Math.abs(Math.sin((angulo.y * Math.PI) / 180)) * 0.3).toFixed(3));
     boton.textContent = porDetras() ? 'Ver por delante' : 'Ver por detrás';
   }
@@ -53,6 +65,15 @@ export function girable(marco, boton) {
     irA({ y: angulo.y + paso }, { duration: 0.4 });
   });
 
+  function abrir(si) {
+    abierta = si;
+    botonAbrir.textContent = si ? 'Cerrar la funda' : 'Abrir la funda';
+    // La vuelta completa más cercana, para acabar viéndola de frente
+    const frente = Math.round((angulo.y - REPOSO.y) / 360) * 360;
+    irA({ x: si ? 10 : REPOSO.x, y: frente + (si ? 0 : REPOSO.y), abierta: si ? 1 : 0 }, { duration: 1.3, ease: 'power2.inOut' });
+  }
+  botonAbrir?.addEventListener('click', () => abrir(!abierta));
+
   boton.addEventListener('click', () => {
     // Media vuelta exacta hasta la postura de reposo de la cara contraria
     const vueltas = Math.round((angulo.y - REPOSO.y) / 180);
@@ -60,5 +81,9 @@ export function girable(marco, boton) {
   });
   pintar();
 
-  return { entrar: () => { angulo.y = REPOSO.y - 70; pintar(); irA({ ...REPOSO }, { duration: 1.4 }); } };
+  return {
+    entrar: () => { angulo.y = REPOSO.y - 70; pintar(); irA({ ...REPOSO }, { duration: 1.4 }); },
+    /** Cierra la funda si estaba abierta y dice si lo ha hecho. */
+    cerrar: () => { const estaba = abierta; if (estaba) abrir(false); return estaba; },
+  };
 }

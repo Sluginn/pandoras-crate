@@ -174,9 +174,10 @@
     ],
     "agotado": true,
     "notaCompra": null,
-    "tono": "#172a4f",
-    "trasera": null,
-    "numCaras": 2
+    "tono": "#2d6885",
+    "trasera": "./portadas/portate-bien-detras.jpg",
+    "numCaras": 2,
+    "interior": "./portadas/portate-bien-interior.jpg"
   },
   {
     "id": "primer-dia-de-clases",
@@ -825,8 +826,9 @@
     ],
     "agotado": true,
     "notaCompra": null,
-    "tono": "#3d2c29",
-    "trasera": null
+    "tono": "#565c5c",
+    "trasera": "./portadas/buenas-noches-detras.jpg",
+    "interior": "./portadas/buenas-noches-interior.jpg"
   },
   {
     "id": "destino-2014",
@@ -926,9 +928,10 @@
     ],
     "agotado": false,
     "notaCompra": null,
-    "tono": "#4f2117",
-    "trasera": null,
-    "numCaras": 4
+    "tono": "#545a5f",
+    "trasera": "./portadas/destino-2014-detras.jpg",
+    "numCaras": 4,
+    "interior": "./portadas/destino-2014-interior.jpg"
   },
   {
     "id": "sempre-cor",
@@ -1112,7 +1115,7 @@
     "notaCompra": null,
     "busqueda": "Cyberpunk Edgerunners",
     "fotoVinilo": "./discos/cyberpunk-edgerunners.jpg",
-    "tono": "#2b273f",
-    "trasera": null
+    "tono": "#405272",
+    "trasera": "./portadas/cyberpunk-edgerunners-detras.jpg"
   }
 ]

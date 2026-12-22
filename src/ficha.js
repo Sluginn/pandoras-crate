@@ -39,7 +39,10 @@ export function crearFicha(discos, pedir) {
     cuerpo.innerHTML = `
       <div class="escena"><div class="soporte">
         <div class="estuche grande" tabindex="0" role="group" aria-label="Vinilo en 3D. Usa las flechas para girarlo.">${vinilo3d(d, i)}</div>
-        <button type="button" class="voltear">Ver por detrás</button>
+        <div class="mandos3d">
+          <button type="button" class="voltear">Ver por detrás</button>
+          ${d.interior ? '<button type="button" class="abrir">Abrir la funda</button>' : ''}
+        </div>
         <p>Arrástralo para girarlo</p>
       </div></div>
       <div class="datos">
@@ -60,7 +63,7 @@ export function crearFicha(discos, pedir) {
         <div id="pistas">${pistasHTML(d)}</div>
       </div>`;
 
-    giro = girable(cuerpo.querySelector('.grande'), cuerpo.querySelector('.voltear'));
+    giro = girable(cuerpo.querySelector('.soporte'));
     cuerpo.querySelector('.caras')?.addEventListener('click', (e) => {
       const n = Number(e.target.dataset.cara);
       if (e.target.dataset.cara && n !== cara) darLaVuelta(d, n);
@@ -93,7 +96,8 @@ export function crearFicha(discos, pedir) {
       letras[0].textContent = d.caras[n].lado;
       letras[1].textContent = d.caras[n % 2 ? n - 1 : n + 1]?.lado || '';
     };
-    if (sinMovimiento()) { rotular(); return; }
+    // Con la funda abierta el disco está dentro: se cierra y ya sale por la otra cara
+    if (giro.cerrar() || sinMovimiento()) { rotular(); return; }
     // Sale del todo antes de voltearse: si no, atravesaría la funda
     gsap.timeline()
       .to(disco, { xPercent: 56, duration: 0.3, ease: 'power2.out' })
@@ -109,7 +113,7 @@ export function crearFicha(discos, pedir) {
     giro.entrar();
     gsap.timeline()
       .from('.soporte', { y: 70, opacity: 0, duration: 0.5, ease: 'back.out(1.4)' })
-      .from('.disco3d', { left: '2%', duration: 0.9, ease: 'power3.out' }, 0.35)
+      .from('.disco3d', { xPercent: -48, duration: 0.9, ease: 'power3.out' }, 0.35)
       .from('.datos > *', { y: 16, opacity: 0, duration: 0.4, stagger: 0.05, clearProps: 'all' }, 0.25);
   }
 
