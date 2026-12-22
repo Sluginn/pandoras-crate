@@ -75,6 +75,14 @@
           {
             "titulo": "22",
             "duracion": "3:03"
+          },
+          {
+            "titulo": "ENAMORAO DE UNA SICARIA (bonus track)",
+            "duracion": null
+          },
+          {
+            "titulo": "MALDAADES (bonus track)",
+            "duracion": null
           }
         ]
       }
@@ -442,7 +450,7 @@
     "discogs": "https://www.discogs.com/release/37378611-Mora-ESTRELLA",
     "caras": [
       {
-        "lado": null,
+        "lado": "A",
         "pistas": [
           {
             "titulo": "MEDIA LUNA",
@@ -471,7 +479,12 @@
           {
             "titulo": "EL CHACAL",
             "duracion": null
-          },
+          }
+        ]
+      },
+      {
+        "lado": "B",
+        "pistas": [
           {
             "titulo": "LAGUNA (con Arcángel)",
             "duracion": null
@@ -650,7 +663,7 @@
         "lado": "B",
         "pistas": [
           {
-            "titulo": "Tifanny (con Peso Pluma)",
+            "titulo": "Tiffany (con Peso Pluma)",
             "duracion": "4:24"
           },
           {
@@ -683,11 +696,11 @@
             "duracion": "2:51"
           },
           {
-            "titulo": "Mosh Put Muzik",
+            "titulo": "Mosh Pit Musik",
             "duracion": "2:40"
           },
           {
-            "titulo": "Comodo",
+            "titulo": "Cómodo",
             "duracion": "2:33"
           },
           {
@@ -695,7 +708,7 @@
             "duracion": "3:15"
           },
           {
-            "titulo": "Ozil",
+            "titulo": "Özil",
             "duracion": "2:39"
           }
         ]
@@ -879,7 +892,7 @@
             "duracion": "2:58"
           },
           {
-            "titulo": "climax (con Sergi El Combo)",
+            "titulo": "climax (con El Combo Perfecto)",
             "duracion": "2:27"
           },
           {
@@ -895,11 +908,15 @@
             "duracion": "2:27"
           },
           {
+            "titulo": "Tuenti Remix (con SAIKO)",
+            "duracion": null
+          },
+          {
             "titulo": "holaA:$ (extended version)",
             "duracion": "2:47"
           },
           {
-            "titulo": "SOLTERA49 (con Mushka y Soto Asa)",
+            "titulo": "SOLTERA 49 (con Soto Asa y Mushkaa)",
             "duracion": "3:53"
           },
           {
@@ -907,7 +924,7 @@
             "duracion": "2:54"
           },
           {
-            "titulo": "yasuni Pt,2 (con Jory Boy y J Alvarez)",
+            "titulo": "yasuni Pt.2 (con Jory Boy y J Alvarez)",
             "duracion": "4:03"
           },
           {
@@ -966,7 +983,7 @@
             "duracion": "3:12"
           },
           {
-            "titulo": "BACHATA Y REGGAETON",
+            "titulo": "BACHATA Y REGGAETON (con DJ RAM)",
             "duracion": "2:04"
           },
           {
@@ -974,15 +991,15 @@
             "duracion": "2:55"
           },
           {
-            "titulo": "SEMPAPA",
+            "titulo": "SEMPAPA (con Mushkaa y BLNCO)",
             "duracion": "3:31"
           },
           {
-            "titulo": "TAN LINES",
+            "titulo": "TAN LINES (con BLNCO)",
             "duracion": "2:45"
           },
           {
-            "titulo": "LA ROPA",
+            "titulo": "LA ROPA (con BLNCO)",
             "duracion": "2:25"
           },
           {
@@ -990,7 +1007,7 @@
             "duracion": "2:12"
           },
           {
-            "titulo": "CONTACTO",
+            "titulo": "CONTACTO (con John Pollõn)",
             "duracion": "2:56"
           },
           {
@@ -998,7 +1015,7 @@
             "duracion": "2:40"
           },
           {
-            "titulo": "MARTIÑO RIVAS FREESTYLE",
+            "titulo": "MARTIÑO RIVAS FREESTYLE (con BLNCO)",
             "duracion": "2:57"
           },
           {
@@ -1018,11 +1035,11 @@
             "duracion": "2:15"
           },
           {
-            "titulo": "BABALÀ",
+            "titulo": "BABALÀ (con AMEX)",
             "duracion": "3:10"
           },
           {
-            "titulo": "90%",
+            "titulo": "90% (con BLNCO)",
             "duracion": "3:35"
           },
           {
@@ -1030,7 +1047,7 @@
             "duracion": "2:26"
           },
           {
-            "titulo": "+DURO",
+            "titulo": "+DURO (con JAY CAS)",
             "duracion": "3:46"
           }
         ]

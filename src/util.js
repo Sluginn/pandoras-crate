@@ -7,9 +7,9 @@ export const esc = (texto) => String(texto ?? '').replace(/[&<>"']/g, (c) => ENT
 
 export const sinMovimiento = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/** Búsqueda de una canción en cada plataforma, sin los "(con ...)" que la estropean. */
+/** Búsqueda de una canción en cada plataforma, sin los "(con ...)" ni "(bonus track)", que la estropean. */
 export function dondeEscuchar(disco, titulo) {
-  const limpio = titulo.replace(/\s*\((?:con|feat\.?|part\.?) [^)]*\)/gi, '');
+  const limpio = titulo.replace(/\s*\((?:(?:con|feat\.?|part\.?) [^)]*|bonus track)\)/gi, '');
   const texto = encodeURIComponent(`${limpio} ${disco.busqueda || disco.artista}`);
   return [
     ['Spotify', `https://open.spotify.com/search/${texto}`],

@@ -1,4 +1,5 @@
 import gsap from 'gsap';
+import { crearCuaderno } from './cuaderno.js';
 import { estado, opciones } from './canciones.js';
 import { enlaceCompra, esc, sinMovimiento } from './util.js';
 import { girable } from './girar.js';
@@ -9,6 +10,7 @@ import { vinilo3d } from './vinilo.js';
 export function crearFicha(discos, pedir) {
   const dialogo = document.querySelector('#ficha');
   const cuerpo = document.querySelector('#ficha-cuerpo');
+  const abrirCuaderno = crearCuaderno();
   let cara = 0;
   let giro = null;
 
@@ -43,6 +45,7 @@ export function crearFicha(discos, pedir) {
         <div class="mandos3d">
           <button type="button" class="voltear">Ver por detrás</button>
           ${d.interior ? '<button type="button" class="abrir">Abrir la funda</button>' : ''}
+          ${d.cuaderno?.length ? '<button type="button" class="hojear">Hojear el cuaderno</button>' : ''}
         </div>
         <p>Arrástralo para girarlo</p>
       </div></div>
@@ -66,6 +69,7 @@ export function crearFicha(discos, pedir) {
       </div>`;
 
     giro = girable(cuerpo.querySelector('.soporte'));
+    cuerpo.querySelector('.hojear')?.addEventListener('click', () => abrirCuaderno(d));
     cuerpo.querySelector('.caras')?.addEventListener('click', (e) => {
       const n = Number(e.target.dataset.cara);
       if (e.target.dataset.cara && n !== cara) darLaVuelta(d, n);

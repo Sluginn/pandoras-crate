@@ -32,6 +32,7 @@ Copia un bloque de `vinilos.json` y cambia sus datos:
 - `trasera` (opcional): foto de la contraportada, `"./portadas/id-detras.jpg"`. Sin ella se dibuja una con el tracklist.
 - `interior` (opcional): foto de la funda abierta (el doble de ancha que de alta). Añade el botón «Abrir la funda».
 - `interiorPlateado` (opcional): `true` si el interior es papel plateado, como en Paraíso. Le añade un brillo que se mueve.
+- `cuaderno` (opcional): lista con una imagen por página, en orden y del mismo tamaño, por ejemplo `["./cuadernos/id/01.jpg", ...]`. Añade el botón «Hojear el cuaderno».
 - `fotoViniloB` (opcional): foto de la otra cara del disco.
 - `tono`: color del lomo y de la contraportada provisional.
 - `numCaras` (opcional): cuántas caras tiene, mientras no se sepa qué canciones van en cada una.
