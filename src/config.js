@@ -9,7 +9,7 @@ export const config = {
 
   // ID de Amazon Afiliados. Ej.: 'pandoras-21'
   // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.
-  amazonId: '',
+  amazonId: 'pandorascrate-21',
 
   // Datos del aviso legal
   titular: '',
