@@ -5,7 +5,7 @@ export const config = {
   tiktok: 'pandorascrate',
 
   // Enlace del formulario de Tally. Ej.: 'https://tally.so/r/abc123'
-  formulario: '',
+  formulario: 'https://tally.so/r/BEBXqQ',
 
   // ID de Amazon Afiliados. Ej.: 'pandoras-21'
   // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.

@@ -25,6 +25,10 @@ if (config.amazonId) {
   document.querySelector('#legal-compra').textContent =
     'En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. Los enlaces a otras tiendas no me dan comisión.';
 }
+if (config.formulario) {
+  document.querySelector('#legal-datos').innerHTML =
+    'Esta web no usa cookies propias. El formulario de peticiones es de <a href="https://tally.so/help/privacy-policy" target="_blank" rel="noopener">Tally</a>: lo que escribas ahí se guarda en su servicio y solo lo uso para elegir canciones. Si quieres que borre tu petición, escríbeme.';
+}
 const contacto = [
   config.titular && `Titular de la web: ${esc(config.titular)}.`,
   config.correo && `Contacto: <a href="mailto:${esc(config.correo)}">${esc(config.correo)}</a>.`,

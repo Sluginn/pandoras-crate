@@ -9,13 +9,13 @@ export function crearPeticiones() {
   if (config.formulario) {
     const url = new URL(config.formulario);
     url.pathname = url.pathname.replace('/r/', '/embed/');
-    url.searchParams.set('transparentBackground', '1');
+    for (const opcion of ['transparentBackground', 'hideTitle', 'alignLeft']) url.searchParams.set(opcion, '1');
     const marco = document.createElement('iframe');
     marco.src = url.href;
     marco.title = 'Formulario para pedir una canción';
     marco.loading = 'lazy';
     forma.replaceWith(marco);
-    guia.textContent = 'Rellena el formulario y tu canción entra en la caja.';
+    guia.textContent = 'Rellena el formulario y me llega tu petición.';
     return;
   }
 
