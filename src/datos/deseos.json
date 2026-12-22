@@ -230,6 +230,13 @@
     "estado": "disponible",
     "tiendas": [
       {
+        "nombre": "Amazon España",
+        "enlace": "https://www.amazon.es/dp/B0HJ2T1TKH",
+        "precio": "58,99 €",
+        "stock": "si",
+        "comprobado": "2026-12-22"
+      },
+      {
         "nombre": "Universal Music España",
         "enlace": "https://universalmusiconline.es/products/alvaro-diaz-omakase-vinilo-picture-disc-2lp",
         "precio": "59,99 €",
@@ -240,13 +247,6 @@
         "nombre": "iMusic",
         "enlace": "https://imusic.es/music/0600574160201/alvaro-diaz-2026-omakase-2lp-picture-disc-vinyl-lp",
         "precio": "47,99 €",
-        "stock": "sin-confirmar",
-        "comprobado": "2026-12-22"
-      },
-      {
-        "nombre": "Amazon España",
-        "enlace": "https://www.amazon.es/dp/B0HJ2T1TKH",
-        "precio": null,
         "stock": "sin-confirmar",
         "comprobado": "2026-12-22"
       }
