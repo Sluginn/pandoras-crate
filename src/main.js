@@ -12,9 +12,11 @@ import { crearFicha } from './ficha.js';
 import { crearLikes } from './likes.js';
 import { crearPandora } from './pandora.js';
 import { crearPeticiones, crearRecomendaciones } from './peticiones.js';
+import { crearSonido } from './sonido.js';
 import { crearTier } from './tier.js';
 import { esc } from './util.js';
 
+crearSonido();
 crearCatalogo(discos);
 const pedir = crearPeticiones();
 const abrirFicha = crearFicha(discos, pedir);

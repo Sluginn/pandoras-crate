@@ -7,7 +7,7 @@ import { funda } from './vinilo.js';
 const NIVELES = [['S', 0.75], ['A', 0.5], ['B', 0.25], ['C', 0]];
 const MAXIMO = 40; // para que la lista de canciones no sea infinita
 
-/** Tier list que se ordena sola con los likes. */
+/** Ranking que se ordena solo con los likes, en barras o en niveles. */
 export function crearTier(discos, deseos) {
   if (!config.firebase) return;
   const seccion = document.querySelector('#tier');
@@ -32,22 +32,43 @@ export function crearTier(discos, deseos) {
     pintar();
   });
 
-  function pintar() {
-    const orden = grupos[grupo].map((x) => ({ ...x, n: likes(x.clave) })).filter((x) => x.n > 0)
-      .sort((a, b) => b.n - a.n || a.titulo.localeCompare(b.titulo, 'es')).slice(0, MAXIMO);
-    seccion.hidden = false;
-    if (!orden.length) {
-      tabla.innerHTML = '<p class="vacia">Aún no hay votos aquí. Dale al corazón en lo que más te guste y estrena la lista.</p>';
-      return;
-    }
+  const enlazar = (x, dentro) => `<a href="#${esc(x.enlace)}">${dentro}</a>`;
+  const cuantos = (n) => `${n} ${n === 1 ? 'like' : 'likes'}`;
+
+  /** Barras horizontales con los 10 primeros. */
+  function barras(orden) {
+    const primeros = orden.slice(0, 10);
+    const tope = primeros[0].n;
+    // Con pocos votos la escala llega a 5: si no, un solo like llenaría la barra entera
+    const escala = Math.max(tope, 5);
+    return `<ol class="barras">${primeros
+      .map((x) => `<li class="${x.n === tope ? 'lider' : ''}">${enlazar(x, `
+        <b>${1 + orden.findIndex((o) => o.n === x.n)}</b>${funda(x.d, x.i)}<span>${esc(x.titulo)}</span>
+        <div class="barra" role="img" aria-label="${cuantos(x.n)}"><i style="--parte:${((x.n / escala) * 100).toFixed(1)}%">${x.n}</i></div>`)}</li>`)
+      .join('')}</ol><p class="unidad">Número de likes. Los empatados comparten puesto.</p>`;
+  }
+
+  /** Tier list S/A/B/C. */
+  function niveles(orden) {
     const tope = orden[0].n;
-    tabla.innerHTML = NIVELES.map(([letra, minimo], k) => {
+    return NIVELES.map(([letra, minimo], k) => {
       const techo = k ? NIVELES[k - 1][1] : Infinity;
-      const dentro = orden.filter((x) => x.n / tope >= minimo && x.n / tope < techo);
+      const dentro = orden.slice(0, MAXIMO).filter((x) => x.n / tope >= minimo && x.n / tope < techo);
       return `<div class="nivel"><b>${letra}</b><ul>${dentro
-        .map((x) => `<li><a href="#${esc(x.enlace)}">${funda(x.d, x.i)}<span>${esc(x.titulo)}</span><small>${x.n} ${x.n === 1 ? 'like' : 'likes'}</small></a></li>`)
+        .map((x) => `<li>${enlazar(x, `${funda(x.d, x.i)}<span>${esc(x.titulo)}</span><small>${cuantos(x.n)}</small>`)}</li>`)
         .join('')}</ul></div>`;
     }).join('');
+  }
+
+  const vista = new URLSearchParams(location.search).get('ranking') || config.ranking; // ?ranking=niveles para comparar
+
+  function pintar() {
+    const orden = grupos[grupo].map((x) => ({ ...x, n: likes(x.clave) })).filter((x) => x.n > 0)
+      .sort((a, b) => b.n - a.n || a.titulo.localeCompare(b.titulo, 'es'));
+    seccion.hidden = false;
+    tabla.innerHTML = !orden.length
+      ? '<p class="vacia">Aún no hay votos aquí. Dale al corazón en lo que más te guste y estrena la lista.</p>'
+      : (vista === 'niveles' ? niveles : barras)(orden);
   }
 
   // Solo aparece cuando los likes han cargado bien

@@ -50,20 +50,25 @@ function contraportada(disco) {
     <small>${esc(disco.artista)}</small>`;
 }
 
-/** Funda completa en 3D: delante, detrás, cantos y el disco asomando con sus dos caras. */
+/** Una tapa de cartón: cara de fuera, cara de dentro y los cantos que se ven (el del lomo queda tapado). */
+const tapa = (clase, fuera, dentro) => `<div class="carton ${clase}">
+    ${fuera}${dentro}
+    <i class="canto arriba"></i><i class="canto abajo"></i><i class="canto boca"></i>
+  </div>`;
+
+/** Funda completa en 3D: dos tapas iguales unidas por el lomo y el disco asomando entre ellas. */
 export function vinilo3d(disco, i) {
   const [a = '', b = ''] = disco.numCaras ? ['A', 'B'] : disco.caras.map((c) => c.lado || '');
-  const dentro = disco.interior ? `background-image:url('${esc(disco.interior)}')` : '';
   const papel = disco.interiorPlateado ? ' plata' : '';
+  const dentro = (lado) => (disco.interior
+    ? `<div class="lado dentro ${lado}${papel}" style="background-image:url('${esc(disco.interior)}')"></div>` : '');
   return `<div class="bloque" style="--tono:${esc(disco.tono || '#2b0910')}">
+    ${tapa('trasera', `<div class="lado detras">${contraportada(disco)}</div>`, dentro('hoja-der'))}
     <div class="disco3d">${vinilo(disco, i, a)}${vinilo(disco, i, b, disco.fotoViniloB || disco.fotoVinilo)}</div>
-    ${dentro ? `<div class="lado dentro der${papel}" style="${dentro}"></div>` : ''}
-    <div class="hoja">
-      <div class="lado delante">${funda(disco, i)}</div>
-      ${dentro ? `<div class="lado dentro izq${papel}" style="${dentro}"></div>` : ''}
+    <div class="lomo">
+      <div class="lado rotulo"><span>${esc(disco.artista)} · ${esc(disco.titulo)}</span></div>
+      ${dentro('pliegue')}
+      ${tapa('delantera', `<div class="lado delante">${funda(disco, i)}</div>`, dentro('hoja-izq'))}
     </div>
-    <div class="lado detras">${contraportada(disco)}</div>
-    <i class="canto lomo"><span>${esc(disco.artista)} · ${esc(disco.titulo)}</span></i>
-    <i class="canto boca"></i><i class="canto arriba"></i><i class="canto abajo"></i>
   </div>`;
 }

@@ -1,5 +1,6 @@
 import gsap from 'gsap';
 import { estado, opciones } from './canciones.js';
+import { callar, preparar, sonar } from './sonido.js';
 import { esc, sinMovimiento } from './util.js';
 import { funda, vinilo } from './vinilo.js';
 
@@ -21,6 +22,20 @@ export function crearPandora(discos, pedir) {
   let linea = null;
   let elegida = null;
 
+  /** El sonido se puede quitar, y el navegador lo recuerda. */
+  const silencio = dialogo.querySelector('#silencio');
+  let sinSonido = false;
+  try { sinSonido = localStorage.getItem('silencio') === '1'; } catch { /* modo privado */ }
+  const mudo = () => sinSonido;
+  const rotularSonido = () => { silencio.textContent = sinSonido ? 'Poner sonido' : 'Quitar sonido'; };
+  function cambiarSonido() {
+    sinSonido = !sinSonido;
+    try { localStorage.setItem('silencio', sinSonido ? '1' : '0'); } catch { /* modo privado */ }
+    rotularSonido();
+    if (sinSonido) callar(); else sonar(elegida.disco, elegida.titulo);
+  }
+  rotularSonido();
+
   /** Saca de una bolsa barajada: no repite hasta que han salido todas. */
   function sacar() {
     if (!bolsa.length) {
@@ -36,12 +51,15 @@ export function crearPandora(discos, pedir) {
     titulo.classList.remove('rueda');
     quien.innerHTML = `${esc(disco.artista)}<br>${esc(disco.titulo)}`;
     acciones.querySelector('.opciones').innerHTML = opciones(disco, nombre);
+    if (!mudo()) sonar(disco, nombre);
     voz.textContent = `Ha salido ${nombre}, de ${disco.artista}`;
   }
 
   function abrir() {
     linea?.kill();
+    callar();
     elegida = sacar();
+    if (!mudo()) preparar(elegida.disco, elegida.titulo);
     hueco.innerHTML = vinilo(elegida.disco, elegida.i) + funda(elegida.disco, elegida.i);
     quien.innerHTML = '&nbsp;<br>&nbsp;';
     voz.textContent = '';
@@ -82,12 +100,13 @@ export function crearPandora(discos, pedir) {
 
   dialogo.addEventListener('click', (e) => {
     const boton = e.target.closest('button');
-    if (!boton) return;
+    if (!boton || boton.dataset.sonar !== undefined || boton.dataset.like) return;
+    if (boton.id === 'silencio') { cambiarSonido(); return; }
     if (boton.id === 'otra') { abrir(); return; }
     dialogo.close();
     if (boton.id === 'ver-disco') location.hash = elegida.disco.id;
     if (boton.dataset.pedir) pedir(boton.dataset.pedir, elegida.disco.artista);
   });
-  dialogo.addEventListener('close', () => linea?.kill());
+  dialogo.addEventListener('close', () => { linea?.kill(); callar(); });
   document.querySelector('#abrir-pandora').addEventListener('click', abrir);
 }

@@ -3,7 +3,9 @@ import { crearCuaderno } from './cuaderno.js';
 import { estado, opciones } from './canciones.js';
 import { enlaceCompra, esc, sinMovimiento } from './util.js';
 import { girable } from './girar.js';
+import { crearLupa } from './lupa.js';
 import { botonLike, claveDisco } from './likes.js';
+import { callar } from './sonido.js';
 import { vinilo3d } from './vinilo.js';
 
 /** Ficha de un disco. Cada una tiene su enlace (#id), ideal para compartir en TikTok. */
@@ -11,6 +13,7 @@ export function crearFicha(discos, pedir) {
   const dialogo = document.querySelector('#ficha');
   const cuerpo = document.querySelector('#ficha-cuerpo');
   const abrirCuaderno = crearCuaderno();
+  const abrirLupa = crearLupa();
   let cara = 0;
   let giro = null;
 
@@ -45,9 +48,10 @@ export function crearFicha(discos, pedir) {
         <div class="mandos3d">
           <button type="button" class="voltear">Ver por detrás</button>
           ${d.interior ? '<button type="button" class="abrir">Abrir la funda</button>' : ''}
+          <button type="button" class="ampliar">Ampliar</button>
           ${d.cuaderno?.length ? '<button type="button" class="hojear">Hojear el cuaderno</button>' : ''}
         </div>
-        <p>Arrástralo para girarlo</p>
+        <p>Arrástralo para girarlo y tócalo para ampliarlo</p>
       </div></div>
       <div class="datos">
         <h2 id="ficha-titulo">${esc(d.titulo)}</h2>
@@ -68,7 +72,7 @@ export function crearFicha(discos, pedir) {
         <div id="pistas">${pistasHTML(d)}</div>
       </div>`;
 
-    giro = girable(cuerpo.querySelector('.soporte'));
+    giro = girable(cuerpo.querySelector('.soporte'), (vista) => abrirLupa(d, vista));
     cuerpo.querySelector('.hojear')?.addEventListener('click', () => abrirCuaderno(d));
     cuerpo.querySelector('.caras')?.addEventListener('click', (e) => {
       const n = Number(e.target.dataset.cara);
@@ -93,6 +97,7 @@ export function crearFicha(discos, pedir) {
   }
 
   function darLaVuelta(d, n) {
+    callar();
     cara = n;
     cuerpo.querySelectorAll('.caras button').forEach((b, k) => b.setAttribute('aria-pressed', k === n));
     cuerpo.querySelector('#pistas').innerHTML = pistasHTML(d);
@@ -133,6 +138,7 @@ export function crearFicha(discos, pedir) {
   }
 
   dialogo.addEventListener('close', () => {
+    callar();
     if (discos.some((d) => `#${d.id}` === location.hash)) history.replaceState(null, '', '#');
   });
   dialogo.addEventListener('click', (e) => {

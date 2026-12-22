@@ -166,6 +166,27 @@ input { min-height: 48px; padding: 8px 14px; width: 100%; font-size: 17px; backg
 .pestanas button { min-height: 44px; padding: 6px 18px; border: 2px solid currentColor; border-radius: 6px; background: none; font-weight: 600; }
 .pestanas button[aria-pressed=true] { background: var(--lima); border-color: var(--lima); color: var(--hondo); }
 .niveles { display: grid; gap: 6px; }
+/* Ranking de barras: portada y título a la izquierda, likes en la barra */
+.barras { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.barras a { display: grid; grid-template-columns: 1.6em 56px minmax(0, 15em) minmax(0, 1fr); align-items: center; gap: 14px; text-decoration: none; }
+.barras a > b { font: 400 22px/1 var(--titulo); text-align: right; }
+.barras a > span { font-weight: 650; line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.barras a:hover > span { color: var(--lima); }
+.barras .funda { border-radius: 3px; box-shadow: none; }
+.barra { height: 40px; background: var(--granate); border-radius: 3px; overflow: hidden; }
+.barra i { display: flex; align-items: center; justify-content: flex-end; width: var(--parte); min-width: 40px; height: 100%; padding: 0 12px; background: var(--rosa); color: var(--hondo); border-radius: 3px; font-style: normal; font-weight: 750; font-variant-numeric: tabular-nums; transition: width .5s cubic-bezier(.2, .8, .2, 1); }
+.barras .lider i { background: var(--lima); }
+.unidad { font-size: 15px; margin-top: 14px; max-width: none; }
+@media (max-width: 699px) {
+  .barras li:nth-child(n+8) { display: none; }
+  .barras { gap: 14px; }
+  .barras a { grid-template-columns: 1.3em 52px minmax(0, 1fr); gap: 4px 12px; }
+  .barras a > b, .barras .funda { grid-row: span 2; }
+  .barras a > span { align-self: end; -webkit-line-clamp: 1; }
+  .barra { height: 26px; align-self: start; }
+}
+
+/* Tier list S/A/B/C: la otra versión (ranking: 'niveles' en config.js) */
 .nivel { display: grid; grid-template-columns: clamp(56px, 9vw, 104px) minmax(0, 1fr); min-height: 104px; background: var(--granate); }
 .nivel > b { display: grid; place-items: center; font: 400 clamp(34px, 5vw, 56px)/1 var(--titulo); color: var(--hondo); background: var(--lima); }
 .nivel:nth-child(2) > b { background: var(--rosa); }
@@ -180,7 +201,12 @@ input { min-height: 48px; padding: 8px 14px; width: 100%; font-size: 17px; backg
 .vacia { padding: 28px; background: var(--granate); max-width: none; }
 
 /* Futuras compras: mismas tarjetas que el catálogo, sin disco porque aún no lo tengo */
-#deseos { background: #ee6a4d; color: var(--hondo); padding: 64px var(--margen) 72px; }
+#deseos { width: min(1180px, calc(100vw - 32px)); background: #ee6a4d; color: var(--hondo); }
+.contenido-deseos { padding: 48px clamp(20px, 4vw, 48px) 56px; }
+#deseos .cerrar { position: fixed; color: var(--claro); }
+dialog:focus-visible { outline: none; }
+@media (max-width: 799px) { #deseos { width: 100vw; max-width: none; } }
+.discreto { margin-top: 48px; max-width: none; text-align: center; }
 #deseos .cabecera { margin-bottom: 36px; }
 .lista-deseos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 32px 36px; }
 .lista-deseos > li { display: grid; grid-template-columns: clamp(116px, 34vw, 150px) minmax(0, 1fr); gap: 16px; align-items: start; }
@@ -224,37 +250,54 @@ dialog::backdrop { background: #1a0509e6; }
 body:has(dialog[open]) { overflow: hidden; }
 .cerrar { position: absolute; z-index: 5; top: 10px; right: 10px; width: 48px; height: 48px; display: grid; place-items: center; border: 0; border-radius: 6px; background: var(--hondo); }
 .escena { background: var(--rosa); padding: 72px 0 40px; overflow: hidden; }
-.grande { width: min(56vw, 300px); margin-left: max(16px, calc(50% - min(56vw, 300px) * .74)); perspective: 1100px; cursor: grab; touch-action: pan-y; user-select: none; }
+.grande { width: min(56vw, 300px); margin-left: max(16px, calc(50% - min(56vw, 300px) * .74)); perspective: 1600px; cursor: grab; touch-action: pan-y; user-select: none; }
 .grande:active { cursor: grabbing; }
 .soporte > p { text-align: center; max-width: none; margin-top: 8px; font-size: 15px; color: var(--hondo); }
-.mandos3d { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 28px; }
+.mandos3d { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 28px; }
 .mandos3d button { min-height: 44px; padding: 6px 18px; border: 2px solid var(--hondo); border-radius: 6px; background: none; color: var(--hondo); font-weight: 650; }
 .mandos3d button:hover { background: var(--hondo); color: var(--rosa); }
 .escena :focus-visible { outline-color: var(--hondo); }
 
-.hoja { position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: 0 50%; }
-.dentro { background-size: 200% 100%; visibility: hidden; }
-.abierta .dentro { visibility: visible; }
-
-/* Funda en 3D. El eje va al centro del conjunto funda + disco, para que al girar no se salga */
-.bloque { --g: 8px; position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: 72% 50%; }
+/* Funda en 3D: dos tapas de grosor --g unidas por un lomo de 2 × --g, como una funda doble de verdad.
+   El eje va al centro del conjunto funda + disco, para que al girar no se salga */
+.grande { container-type: inline-size; }
+.bloque { --g: 5px; position: absolute; inset: 0; transform-style: preserve-3d; transform-origin: 72% 50%; }
 .disco3d { position: absolute; left: 48%; top: 2%; width: 96%; height: 96%; transform-style: preserve-3d; }
-.disco3d .disco { inset: 0; backface-visibility: hidden; box-shadow: none; }
+/* overflow: agrupa las capas que giran; sin él, Chrome pinta trozos del disco por encima de la portada */
+.disco3d .disco { inset: 0; overflow: hidden; backface-visibility: hidden; box-shadow: none; }
 .disco3d .disco + .disco { transform: rotateY(180deg); }
+.carton { position: absolute; top: 0; left: 0; width: 100cqw; height: 100%; transform-style: preserve-3d; }
+.trasera { transform: translateZ(calc(var(--g) * -1)) rotateY(180deg); }
+.lomo { position: absolute; top: 0; left: 0; width: calc(var(--g) * 2); height: 100%; transform-style: preserve-3d; transform-origin: 0 50%; transform: translateZ(calc(var(--g) * -1)) rotateY(-90deg); }
+.delantera { left: 100%; transform-origin: 0 50%; transform: rotateY(90deg); }
 .lado, .canto { outline: 1px solid #0000; }
-.lado { position: absolute; inset: 0; backface-visibility: hidden; transform: translateZ(calc(var(--g) / 2)); }
+.lado { position: absolute; inset: 0; backface-visibility: hidden; }
 .lado::after { content: ''; position: absolute; inset: 0; background: linear-gradient(105deg, #fff0 20%, #fff 50%, #fff0 80%); opacity: var(--reflejo, 0); }
 .lado .funda { box-shadow: none; border-radius: 0; }
-.dentro.der { background-position: 100% 0; transform: translateZ(calc(var(--g) / 2 - 2px)); }
-.dentro.izq { background-position: 0 0; transform: translateZ(calc(var(--g) / 2 - 1px)) rotateY(180deg); }
+.dentro { background-size: 200cqw 100%; visibility: hidden; transform: translateZ(calc(var(--g) * -1)) rotateY(180deg); }
+.abierta .dentro { visibility: visible; }
+.hoja-izq { background-position: 0 0; }
+.hoja-der { background-position: 100% 0; }
+.pliegue { background-position: 50% 0; transform: rotateY(180deg); }
+.pliegue::after { opacity: 1; background: linear-gradient(90deg, #0009, #0003 50%, #0009); }
+.rotulo { background: var(--tono); overflow: hidden; }
+.rotulo::after { background: linear-gradient(90deg, #0004, #fff2 50%, #0004); opacity: 1; }
+.rotulo span { position: absolute; top: 50%; left: 50%; width: 270px; transform: translate(-50%, -50%) rotate(90deg); color: var(--claro); font-size: 7px; font-weight: 700; line-height: 1; text-align: center; white-space: nowrap; overflow: hidden; }
+.canto { position: absolute; top: 0; left: 0; background: color-mix(in srgb, var(--tono) 80%, #000); }
+.canto.arriba, .canto.abajo { width: 100%; height: var(--g); transform-origin: 50% 0; transform: rotateX(-90deg); }
+.canto.arriba { background: color-mix(in srgb, var(--tono) 82%, #fff); }
+.canto.abajo { top: 100%; }
+.canto.boca { width: var(--g); height: 100%; transform-origin: 0 50%; transform: rotateY(90deg); }
+.delantera .boca { left: 100%; }
+
 /* Papel plateado: la franja de luz cruza las dos hojas al girar la funda */
-.dentro.plata::after {
+.dentro.plata:not(.pliegue)::after {
   opacity: 1; mix-blend-mode: hard-light; background-size: 400% 100%; background-position: var(--luz, 50%) 0;
   background-image: linear-gradient(105deg, #8a8d92 30%, #c9ccd0 42%, #fff 49%, #fff 51%, #dfe8ee 56%, #8a8d92 70%);
 }
-.dentro.plata.der::after { background-position-x: calc(var(--luz, 50%) + 33.3%); }
+.dentro.plata.hoja-der::after { background-position-x: calc(var(--luz, 50%) + 33.3%); }
 .detras {
-  transform: rotateY(180deg) translateZ(calc(var(--g) / 2)); background: var(--tono); color: var(--claro); container-type: inline-size;
+  background: var(--tono); color: var(--claro); container-type: inline-size;
   display: flex; flex-direction: column; justify-content: space-between; gap: 3cqw; padding: 7%; overflow: hidden;
 }
 .detras img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -264,12 +307,6 @@ body:has(dialog[open]) { overflow: hidden; }
 .lista.doble { columns: 2; column-gap: 5cqw; }
 .lista div { margin-bottom: 2.5cqw; }
 .lista span, .lista strong { display: block; }
-.canto { position: absolute; background: var(--tono); font-style: normal; }
-.lomo, .boca { top: 0; width: var(--g); height: 100%; left: calc(var(--g) / -2); transform: rotateY(-90deg); }
-.boca { left: calc(100% - var(--g) / 2); transform: rotateY(90deg); background: #150508; }
-.arriba, .abajo { left: 0; width: 100%; height: var(--g); top: calc(var(--g) / -2); transform: rotateX(90deg); }
-.abajo { top: calc(100% - var(--g) / 2); transform: rotateX(-90deg); }
-.lomo span { position: absolute; top: 50%; left: 50%; width: 270px; transform: translate(-50%, -50%) rotate(90deg); color: var(--claro); font-size: 6px; font-weight: 700; line-height: 1; text-align: center; white-space: nowrap; overflow: hidden; }
 .grande .gira { animation: giro 1.8s linear infinite; }
 .datos { padding: 28px 20px 32px; display: grid; gap: 16px; align-content: start; }
 .datos h2 { font-size: clamp(28px, 4vw, 42px); overflow-wrap: break-word; }
@@ -291,6 +328,11 @@ summary:hover, details[open] summary { color: var(--lima); }
 .pendiente { padding: 14px 0; border-block: 1px solid #fbe9e433; }
 .acciones { display: flex; flex-wrap: wrap; gap: 10px; }
 .nota { font-size: 15px; }
+.sonar { position: relative; overflow: hidden; }
+.sonar::after { content: ''; position: absolute; inset: auto 0 0; height: 4px; background: var(--lima); transform: scaleX(0); transform-origin: 0 50%; }
+.sonar.sonando::after { animation: avance var(--dura) linear forwards; }
+@keyframes avance { to { transform: scaleX(1); } }
+.opciones .cortesia { flex-basis: 100%; font-size: 14px; max-width: none; }
 .espera { flex-basis: 100%; font-size: 16px; }
 summary em { font-style: normal; font-size: 14px; font-weight: 650; color: var(--rosa); white-space: nowrap; margin-left: 6px; }
 
@@ -326,6 +368,17 @@ summary em { font-style: normal; font-size: 14px; font-weight: 650; color: var(-
   .datos { padding: 48px 40px; }
   .datos h2 { padding-right: 32px; }
 }
+/* Lupa: foto a pantalla completa con zoom */
+#lupa { width: 100vw; max-width: none; height: 100dvh; max-height: none; border-radius: 0; background: #1a0509; overflow: hidden; }
+#lupa[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+.lente { overflow: hidden; display: grid; place-items: center; touch-action: none; user-select: none; cursor: zoom-in; }
+.lente.cerca { cursor: grab; }
+.lente.cerca:active { cursor: grabbing; }
+.lente img { grid-area: 1 / 1; width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.lente div { display: grid; width: 100%; height: 100%; min-height: 0; transform-origin: 0 0; }
+.lente .fina { opacity: 0; transition: opacity .2s; }
+.lente .fina.lista-ya { opacity: 1; }
+
 /* Cuaderno: --forma es el ancho entre el alto de una página */
 #cuaderno { --alto: min(72dvh, 44vw / var(--forma, .75)); width: 100vw; max-width: none; height: 100dvh; max-height: none; border-radius: 0; background: none; overflow: hidden; }
 #cuaderno::backdrop { background: #1a0509; }

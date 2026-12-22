@@ -1,6 +1,7 @@
 import videos from './datos/videos.json';
 import { config } from './config.js';
 import { botonLike, claveCancion } from './likes.js';
+import { botonSonido, fragmento } from './sonido.js';
 import { dondeEscuchar, esc } from './util.js';
 
 const clave = (id, titulo) => `${id}|${titulo.trim().toLowerCase()}`;
@@ -24,13 +25,17 @@ export function estado(disco, titulo) {
 export function opciones(disco, titulo) {
   const { video, espera } = estado(disco, titulo);
   const fecha = espera?.toLocaleDateString('es-ES', { day: 'numeric', month: 'long' });
+  const trozo = fragmento(disco, titulo);
   return `
     ${espera
       ? `<p class="espera">Ya ha salido en TikTok. Se podrá volver a pedir el ${fecha}.</p>`
       : `<button class="fuerte" type="button" data-pedir="${esc(titulo)}">Pedir canción</button>`}
     ${video ? `<a class="${espera ? 'fuerte' : ''}" href="${esc(video.enlace)}" target="_blank" rel="noopener">Ver el vídeo</a>` : ''}
+    ${botonSonido(disco, titulo)}
     ${dondeEscuchar(disco, titulo)
+      .map(([sitio, url]) => [sitio, sitio === 'Apple Music' && trozo ? trozo.enlace : url])
       .map(([sitio, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${sitio}</a>`)
       .join('')}
-    ${botonLike(claveCancion(disco, titulo), titulo)}`;
+    ${botonLike(claveCancion(disco, titulo), titulo)}
+    ${trozo ? '<p class="cortesia">Fragmento cortesía de iTunes.</p>' : ''}`;
 }

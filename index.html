@@ -53,25 +53,16 @@
     </div>
     <ul id="rejilla"></ul>
     <p id="vacio" hidden>Ese disco no está en la caja. <a href="#pedir">Pídelo</a> y a lo mejor acaba dentro.</p>
+    <p class="discreto" id="ver-deseos" hidden>¿Curiosidad por lo que viene? <a href="#deseos">Mira los vinilos que quiero comprar</a></p>
   </section>
 
   <section id="tier" hidden>
     <div class="cabecera">
-      <h2>La tier list de la caja</h2>
-      <p>Se ordena sola con vuestros likes.</p>
+      <h2>El ranking de la caja</h2>
+      <p>Se ordena solo con vuestros likes.</p>
       <div class="pestanas" role="group" aria-label="Qué ordenar"></div>
     </div>
     <div class="niveles"></div>
-  </section>
-
-  <section id="deseos" hidden>
-    <div class="cabecera">
-      <h2>Los próximos en entrar</h2>
-      <p>Vinilos que quiero comprar. Todavía no están en la caja.</p>
-    </div>
-    <ul class="lista-deseos"></ul>
-    <p class="revisado" hidden></p>
-    <p class="nota" hidden>Los enlaces a Amazon son de afiliado: si compras, gano una pequeña comisión y a ti te cuesta lo mismo.</p>
   </section>
 
   <section id="pedir">
@@ -105,6 +96,7 @@
     <p>Las carátulas, los títulos y las marcas pertenecen a sus artistas y discográficas. Aparecen solo para identificar cada disco. Si eres titular de alguna y quieres que la retire, escríbeme y lo hago.</p>
     <p id="legal-datos">Esta web no usa cookies ni guarda datos tuyos.</p>
     <p id="legal-likes" hidden>Los likes son anónimos y no hacen falta cuentas. Solo se suma uno a un contador público alojado en Firebase, de Google; no guardo quién lo da. Tu navegador recuerda tus likes para no repetirlos, y puedes borrarlos quitando el corazón o limpiando los datos de la web. Para mostrar y sumar los likes, tu navegador se conecta a Google, que recibe tu dirección IP. Más información en la <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">privacidad de Firebase</a>.</p>
+    <p>Los fragmentos de canciones son cortesía de iTunes y suenan directamente desde los servidores de Apple, que recibe tu dirección IP al reproducirlos. La web no guarda copias.</p>
     <p id="legal-historias" hidden>Al recomendar un vinilo puedes contarme por qué es especial para ti. Solo usaré tu historia y tu usuario en un vídeo de TikTok si marcas la casilla de permiso. Es voluntaria y puedes recomendar sin marcarla. Si cambias de idea, escríbeme a <span class="correo"></span>: dejaré de usar tu historia, borraré tus datos y retiraré el vídeo si ya está publicado.</p>
     <p id="legal-contacto" hidden></p>
   </div>
@@ -113,6 +105,28 @@
 <dialog id="ficha" aria-labelledby="ficha-titulo">
   <button type="button" id="cerrar" class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
   <div id="ficha-cuerpo"></div>
+</dialog>
+<dialog id="deseos" aria-labelledby="deseos-titulo">
+  <button type="button" class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <div class="contenido-deseos">
+    <div class="cabecera">
+      <h2 id="deseos-titulo">Los próximos en entrar</h2>
+      <p>Vinilos que quiero comprar. Todavía no están en la caja.</p>
+    </div>
+    <ul class="lista-deseos"></ul>
+    <p class="revisado" hidden></p>
+    <p class="nota" hidden>Los enlaces a Amazon son de afiliado: si compras, gano una pequeña comisión y a ti te cuesta lo mismo.</p>
+  
+  </div>
+</dialog>
+<dialog id="lupa" aria-label="Foto ampliada">
+  <button type="button" class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+  <div class="lente"><div></div></div>
+  <div class="pasar">
+    <button type="button" class="boton suave" data-zoom="0.625" aria-label="Alejar">−</button>
+    <p class="cuenta" role="status"></p>
+    <button type="button" class="boton suave" data-zoom="1.6" aria-label="Acercar">+</button>
+  </div>
 </dialog>
 <dialog id="cuaderno" aria-label="Cuaderno del vinilo">
   <button type="button" class="cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
@@ -138,7 +152,7 @@
     <p class="voz" role="status"></p>
     <div class="final">
       <div class="opciones"></div>
-      <div class="opciones"><button type="button" id="otra">Abrir otra vez</button><button type="button" id="ver-disco">Ver el disco</button></div>
+      <div class="opciones"><button type="button" id="otra">Abrir otra vez</button><button type="button" id="ver-disco">Ver el disco</button><button type="button" id="silencio">Quitar sonido</button></div>
     </div>
   </div>
 </dialog>

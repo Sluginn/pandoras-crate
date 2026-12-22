@@ -78,11 +78,13 @@
           },
           {
             "titulo": "ENAMORAO DE UNA SICARIA (bonus track)",
-            "duracion": null
+            "duracion": null,
+            "itunes": 6806997497
           },
           {
             "titulo": "MALDAADES (bonus track)",
-            "duracion": null
+            "duracion": null,
+            "itunes": 6806997499
           }
         ]
       }
@@ -91,7 +93,8 @@
     "notaCompra": null,
     "tono": "#2a4a94",
     "trasera": "./portadas/el-vendedor-de-rosas-detras.jpg",
-    "interior": "./portadas/el-vendedor-de-rosas-interior.jpg"
+    "interior": "./portadas/el-vendedor-de-rosas-interior.jpg",
+    "itunes": 1882365919
   },
   {
     "id": "portate-bien",
@@ -186,7 +189,8 @@
     "tono": "#2d6885",
     "trasera": "./portadas/portate-bien-detras.jpg",
     "numCaras": 2,
-    "interior": "./portadas/portate-bien-interior.jpg"
+    "interior": "./portadas/portate-bien-interior.jpg",
+    "itunes": 1815259114
   },
   {
     "id": "primer-dia-de-clases",
@@ -271,7 +275,8 @@
     "agotado": true,
     "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
     "tono": "#4d3119",
-    "trasera": null
+    "trasera": null,
+    "itunes": 1552010780
   },
   {
     "id": "microdosis",
@@ -353,7 +358,8 @@
     "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
     "tono": "#7d7360",
     "trasera": "./portadas/microdosis-detras.jpg",
-    "interior": "./portadas/microdosis-interior.jpg"
+    "interior": "./portadas/microdosis-interior.jpg",
+    "itunes": 1617073796
   },
   {
     "id": "paraiso",
@@ -437,7 +443,8 @@
     "tono": "#c93540",
     "trasera": "./portadas/paraiso-detras.jpg",
     "interior": "./portadas/paraiso-interior.jpg",
-    "interiorPlateado": true
+    "interiorPlateado": true,
+    "itunes": 1651264307
   },
   {
     "id": "estrella",
@@ -524,7 +531,8 @@
     "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
     "tono": "#55788c",
     "trasera": "./portadas/estrella-detras.jpg",
-    "interior": "./portadas/estrella-interior.jpg"
+    "interior": "./portadas/estrella-interior.jpg",
+    "itunes": 1704060516
   },
   {
     "id": "lo-mismo-de-siempre",
@@ -614,7 +622,8 @@
     "notaCompra": "Se vende dentro de una caja con cinco discos de Mora, no suelto.",
     "tono": "#8c3a4f",
     "trasera": "./portadas/lo-mismo-de-siempre-detras.jpg",
-    "interior": "./portadas/lo-mismo-de-siempre-interior.jpg"
+    "interior": "./portadas/lo-mismo-de-siempre-interior.jpg",
+    "itunes": 1811396930
   },
   {
     "id": "don-kbrn",
@@ -739,7 +748,8 @@
     "notaCompra": null,
     "tono": "#4a3350",
     "trasera": "./portadas/don-kbrn-detras.jpg",
-    "interior": "./portadas/don-kbrn-interior.jpg"
+    "interior": "./portadas/don-kbrn-interior.jpg",
+    "itunes": 1804749489
   },
   {
     "id": "buenas-noches",
@@ -848,7 +858,8 @@
     "notaCompra": null,
     "tono": "#17171a",
     "trasera": "./portadas/buenas-noches-detras.jpg",
-    "interior": "./portadas/buenas-noches-interior.jpg"
+    "interior": "./portadas/buenas-noches-interior.jpg",
+    "itunes": 1780125571
   },
   {
     "id": "destino-2014",
@@ -955,7 +966,8 @@
     "tono": "#545a5f",
     "trasera": "./portadas/destino-2014-detras.jpg",
     "numCaras": 4,
-    "interior": "./portadas/destino-2014-interior.jpg"
+    "interior": "./portadas/destino-2014-interior.jpg",
+    "itunes": 1801702629
   },
   {
     "id": "sempre-cor",
@@ -1057,7 +1069,8 @@
     "notaCompra": null,
     "tono": "#8a2742",
     "trasera": "./portadas/sempre-cor-detras.jpg",
-    "interior": "./portadas/sempre-cor-interior.jpg"
+    "interior": "./portadas/sempre-cor-interior.jpg",
+    "itunes": 6776345235
   },
   {
     "id": "cyberpunk-edgerunners",
@@ -1141,6 +1154,7 @@
     "busqueda": "Cyberpunk Edgerunners",
     "fotoVinilo": "./discos/cyberpunk-edgerunners.jpg",
     "tono": "#405272",
-    "trasera": "./portadas/cyberpunk-edgerunners-detras.jpg"
+    "trasera": "./portadas/cyberpunk-edgerunners-detras.jpg",
+    "itunes": 1711647903
   }
 ]

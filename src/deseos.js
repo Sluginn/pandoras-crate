@@ -15,7 +15,7 @@ const dia = (fecha) => new Date(`${fecha}T12:00`).toLocaleDateString('es-ES', { 
 /** Vinilos por comprar, en el orden de deseos.json. La sección no se muestra mientras la lista esté vacía. */
 export function crearDeseos(deseos) {
   if (!deseos.length) return;
-  const seccion = document.querySelector('#deseos');
+  const seccion = document.querySelector('#deseos'); // ventana aparte, que se abre con el enlace #deseos
   const ultima = deseos.flatMap((d) => d.tiendas || []).map((t) => t.comprobado).sort().at(-1);
   let hayAfiliados = false;
 
@@ -46,5 +46,19 @@ export function crearDeseos(deseos) {
   const revisado = seccion.querySelector('.revisado');
   revisado.hidden = !ultima;
   revisado.textContent = `Precios y stock comprobados el ${ultima && dia(ultima)}, salvo que ponga otra fecha. Pueden haber cambiado.`;
-  seccion.hidden = false;
+  document.querySelector('#ver-deseos').hidden = false;
+
+  const segunHash = () => {
+    if (location.hash !== '#deseos') { if (seccion.open) seccion.close(); return; }
+    if (!seccion.open) seccion.showModal();
+    seccion.scrollTop = 0;
+  };
+  seccion.addEventListener('close', () => {
+    if (location.hash === '#deseos') history.replaceState(null, '', '#');
+  });
+  seccion.addEventListener('click', (e) => {
+    if (e.target === seccion || e.target.closest('.cerrar')) seccion.close();
+  });
+  addEventListener('hashchange', segunHash);
+  segunHash();
 }

@@ -32,6 +32,7 @@ Copia un bloque de `vinilos.json` y cambia sus datos:
 - `trasera` (opcional): foto de la contraportada, `"./portadas/id-detras.jpg"`. Sin ella se dibuja una con el tracklist.
 - `interior` (opcional): foto de la funda abierta (el doble de ancha que de alta). Añade el botón «Abrir la funda».
 - `interiorPlateado` (opcional): `true` si el interior es papel plateado, como en Paraíso. Le añade un brillo que se mueve.
+- Las fotos `id-detras-grande.jpg` (1800 px) e `id-interior-grande.jpg` (2800 px) solo se cargan al ampliar. Si faltan, se amplía la normal.
 - `cuaderno` (opcional): lista con una imagen por página, en orden y del mismo tamaño, por ejemplo `["./cuadernos/id/01.jpg", ...]`. Añade el botón «Hojear el cuaderno».
 - `fotoViniloB` (opcional): foto de la otra cara del disco.
 - `tono`: color del lomo y de la contraportada provisional.
@@ -61,6 +62,8 @@ la versión anterior; el motivo sale en la pestaña Actions.
 
 ## Futuras compras
 
+Se ven en una ventana aparte, con el enlace `#deseos`.
+
 Salen en el orden de `src/datos/deseos.json`: para reordenarlos, mueve los bloques. Cada uno lleva:
 
 - `id`: único, en minúsculas y con guiones. No lo cambies: los likes se guardan con él.
@@ -75,9 +78,17 @@ Con la lista vacía, la sección no sale. La de recomendar vinilos tampoco, hast
 ## Likes y tier list
 
 Funcionan con Firestore, el plan gratuito de Firebase, sin tarjeta ni cuentas de usuario. Se activan poniendo el ID del
-proyecto en `firebase` (`src/config.js`) y publicando las reglas de `firestore.rules`. Se guarda un único documento,
+proyecto en `firebase` (`src/config.js`) y publicando las reglas de `firestore.rules`. `ranking` elige entre barras (`'barras'`) y la
+tier list S/A/B/C (`'niveles'`). Se guarda un único documento,
 `likes/totales`, con un contador por vinilo (`d_`), canción (`c_`) y futura compra (`f_`). No se guarda quién vota, así que
 el ranking es orientativo: alguien puede votar otra vez desde otro navegador.
+
+## Sonido
+
+`src/datos/fragmentos.json` enlaza cada canción con su fragmento oficial de iTunes. Se actualiza con
+`node herramientas/fragmentos.js`, a partir del campo `itunes` (ID del álbum) de cada vinilo. `inicio` es el segundo del
+fragmento en el que empieza a sonar (de 0 a 20): cámbialo a mano y se conservará. La duración está en `segundosFragmento`
+(`src/config.js`). Condiciones de Apple: no descargar el audio, no usarlo en vídeos y dejar al lado el enlace a la canción.
 
 ## Tally
 
