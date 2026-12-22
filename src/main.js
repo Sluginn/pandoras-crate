@@ -11,8 +11,8 @@ import { crearPeticiones } from './peticiones.js';
 import { esc } from './util.js';
 
 crearCatalogo(discos);
-crearPeticiones();
-const abrirFicha = crearFicha(discos);
+const pedir = crearPeticiones();
+const abrirFicha = crearFicha(discos, pedir);
 crearCaja(discos, abrirFicha);
 
 document.querySelectorAll('[data-tiktok]').forEach((a) => {

@@ -1,22 +1,31 @@
 import { config } from './config.js';
+import { esc, sinMovimiento } from './util.js';
 
-/** Con Tally configurado se incrusta su formulario; si no, se prepara un mensaje para copiar. */
+/** Formulario de Tally. Los campos ocultos "cancion" y "artista" lo rellenan solo. */
+function crearMarco(datos = {}) {
+  const url = new URL(config.formulario);
+  url.pathname = url.pathname.replace('/r/', '/embed/');
+  const opciones = { transparentBackground: 1, hideTitle: 1, alignLeft: 1, ...datos };
+  // encodeURIComponent y no searchParams: así los espacios van como %20 y no como +
+  url.search = Object.entries(opciones).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
+  const marco = document.createElement('iframe');
+  marco.src = url.href;
+  marco.title = 'Formulario para pedir una canción';
+  marco.loading = 'lazy';
+  return marco;
+}
+
+/** Prepara la sección y devuelve pedir(cancion, artista), que la abre ya rellena. */
 export function crearPeticiones() {
   const forma = document.querySelector('#peticion');
   const aviso = document.querySelector('#aviso');
-  const guia = document.querySelector('#guia');
+  const elegida = document.querySelector('#elegida');
+  let marco = null;
 
   if (config.formulario) {
-    const url = new URL(config.formulario);
-    url.pathname = url.pathname.replace('/r/', '/embed/');
-    for (const opcion of ['transparentBackground', 'hideTitle', 'alignLeft']) url.searchParams.set(opcion, '1');
-    const marco = document.createElement('iframe');
-    marco.src = url.href;
-    marco.title = 'Formulario para pedir una canción';
-    marco.loading = 'lazy';
+    marco = crearMarco();
     forma.replaceWith(marco);
-    guia.textContent = 'Rellena el formulario y me llega tu petición.';
-    return;
+    document.querySelector('#guia').textContent = 'Rellena el formulario y me llega tu petición.';
   }
 
   forma.addEventListener('submit', async (e) => {
@@ -30,4 +39,19 @@ export function crearPeticiones() {
       aviso.textContent = `Copia este texto y pégalo en TikTok: ${mensaje}`;
     }
   });
+
+  return function pedir(cancion, artista) {
+    if (marco) {
+      // Un marco nuevo en vez de cambiar su src: así el botón Atrás no se atasca
+      const nuevo = crearMarco({ cancion, artista });
+      marco.replaceWith(nuevo);
+      marco = nuevo;
+    } else {
+      forma.elements.cancion.value = cancion;
+      forma.elements.artista.value = artista;
+    }
+    elegida.innerHTML = `Vas a pedir: <b>${esc(cancion)}</b> ${esc(artista)}`;
+    elegida.hidden = false;
+    document.querySelector('#pedir').scrollIntoView({ behavior: sinMovimiento() ? 'auto' : 'smooth' });
+  };
 }

@@ -1,9 +1,9 @@
 import gsap from 'gsap';
-import { enlaceCompra, esc, sinMovimiento } from './util.js';
+import { dondeEscuchar, enlaceCompra, esc, sinMovimiento } from './util.js';
 import { funda, vinilo } from './vinilo.js';
 
 /** Ficha de un disco. Cada una tiene su enlace (#id), ideal para compartir en TikTok. */
-export function crearFicha(discos) {
+export function crearFicha(discos, pedir) {
   const dialogo = document.querySelector('#ficha');
   const cuerpo = document.querySelector('#ficha-cuerpo');
   let cara = 0;
@@ -11,8 +11,16 @@ export function crearFicha(discos) {
   const pistasHTML = (d) => {
     const lado = d.caras[cara];
     if (!lado) return '<p class="pendiente">Estamos comprobando el tracklist de este disco.</p>';
-    return `<ol start="1">${lado.pistas
-      .map((p) => `<li><span>${esc(p.titulo)}</span>${p.duracion ? `<time>${esc(p.duracion)}</time>` : ''}</li>`)
+    return `<p class="nota">Toca una canción para pedirla o escucharla.</p><ol>${lado.pistas
+      .map((p, n) => `<li><details name="pista">
+        <summary><span>${n + 1}. ${esc(p.titulo)}</span>${p.duracion ? `<time>${esc(p.duracion)}</time>` : ''}</summary>
+        <div class="opciones">
+          <button type="button" data-pedir="${n}">Pedir canción</button>
+          ${dondeEscuchar(d, p.titulo)
+            .map(([sitio, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${sitio}</a>`)
+            .join('')}
+        </div>
+      </details></li>`)
       .join('')}</ol>${lado.lado ? '' : '<p class="nota">Orden del álbum. El reparto por caras está sin confirmar.</p>'}`;
   };
 
@@ -37,12 +45,18 @@ export function crearFicha(discos) {
         ${d.caras.length > 1 ? `<div class="caras" role="group" aria-label="Cara del disco">${d.caras
           .map((c, n) => `<button type="button" data-cara="${n}" aria-pressed="${n === 0}">Cara ${esc(c.lado)}</button>`)
           .join('')}</div>` : ''}
-        <div id="pistas" aria-live="polite">${pistasHTML(d)}</div>
+        <div id="pistas">${pistasHTML(d)}</div>
       </div>`;
 
     cuerpo.querySelector('.caras')?.addEventListener('click', (e) => {
       const n = Number(e.target.dataset.cara);
       if (e.target.dataset.cara && n !== cara) darLaVuelta(d, n);
+    });
+    cuerpo.querySelector('#pistas').addEventListener('click', (e) => {
+      const n = e.target.dataset.pedir;
+      if (n === undefined) return;
+      dialogo.close();
+      pedir(d.caras[cara].pistas[n].titulo, d.artista);
     });
     cuerpo.querySelector('#copiar').addEventListener('click', async (e) => {
       const boton = e.currentTarget;

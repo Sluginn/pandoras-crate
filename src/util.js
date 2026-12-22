@@ -7,6 +7,17 @@ export const esc = (texto) => String(texto ?? '').replace(/[&<>"']/g, (c) => ENT
 
 export const sinMovimiento = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+/** Búsqueda de una canción en cada plataforma, sin los "(con ...)" que la estropean. */
+export function dondeEscuchar(disco, titulo) {
+  const limpio = titulo.replace(/\s*\((?:con|feat\.?|part\.?) [^)]*\)/gi, '');
+  const texto = encodeURIComponent(`${limpio} ${disco.busqueda || disco.artista}`);
+  return [
+    ['Spotify', `https://open.spotify.com/search/${texto}`],
+    ['YouTube', `https://www.youtube.com/results?search_query=${texto}`],
+    ['Apple Music', `https://music.apple.com/es/search?term=${texto}`],
+  ];
+}
+
 const esAmazon = (url) => /(^|\.)amazon\.[a-z.]+$/.test(url.hostname);
 
 /** Prepara un enlace de compra: tienda, URL limpia y si es de afiliado. */

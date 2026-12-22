@@ -28,3 +28,8 @@ Copia un bloque de `vinilos.json` y cambia sus datos:
 - `colorVinilo`: color CSS, o `null` para negro.
 - `caras`: una entrada por cara. Si no sabes el reparto, una sola con `"lado": null`.
 - `agotado`: `true` cambia el botón de compra.
+- `busqueda` (opcional): texto para buscar en Spotify, YouTube y Apple Music en lugar del artista.
+
+## Tally
+
+El formulario debe tener dos campos ocultos, `cancion` y `artista`, puestos como respuesta por defecto de sus preguntas. Así se rellena solo al pedir una canción desde un disco.
