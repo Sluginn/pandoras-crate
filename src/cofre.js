@@ -429,13 +429,17 @@ export async function crearCofre() {
   let cuadro = 0;
   let antes = 0;
   let reloj = 0;
+  let escalaFoto = 1;
 
   function colocarCamara() {
     const [a, b] = [ENCUADRES.inicio, ENCUADRES.abierto];
     const t = pose.encuadre;
     const mezcla = (k) => MathUtils.lerp(a[k], b[k], t);
     const tan = Math.tan(MathUtils.degToRad(camara.fov / 2));
-    const lejos = Math.max(mezcla('alto') / 2 / tan, mezcla('ancho') / 2 / tan / camara.aspect) + 0.8;
+    const lejos = mezcla('alto') / 2 / tan + 0.8;
+    // En pantallas estrechas se aleja con el zoom, sin cambiar la perspectiva: así coincide con el cartel
+    camara.zoom = Math.min(1, camara.aspect / (mezcla('ancho') / mezcla('alto'))) * escalaFoto;
+    camara.updateProjectionMatrix();
     const alza = 0.3 - t * 0.08 + raton.vy * 0.05;
     camara.position.set(0, mezcla('y') + Math.sin(alza) * lejos, Math.cos(alza) * lejos);
     camara.lookAt(0, mezcla('y'), 0);
@@ -537,7 +541,6 @@ export async function crearCofre() {
     renderer.setPixelRatio(detalle);
     renderer.setSize(w, h);
     camara.aspect = w / h;
-    camara.updateProjectionMatrix();
     dibujar(0);
   }
 
@@ -635,7 +638,19 @@ export async function crearCofre() {
     premio.visible = false;
   }
 
+  /** Imagen fija para el cartel que se ve mientras carga el 3D (herramientas/cartel.html). */
+  function foto(w, h, margen) {
+    renderer.setPixelRatio(1);
+    renderer.setSize(w, h);
+    camara.aspect = w / h;
+    escalaFoto = 1 / margen;
+    dibujar(0);
+    const c = lienzo(w, h, (g) => g.drawImage(tela, 0, 0));
+    escalaFoto = 1;
+    return c;
+  }
+
   camara.position.set(0, 2, 10);
   await renderer.compileAsync(escena, camara);
-  return { tela, montar, abrir, cerrar, ganas: (si) => { raton.quiere = si ? 1 : 0; if (quieto) dibujar(0); } };
+  return { tela, montar, abrir, cerrar, foto, ganas: (si) => { raton.quiere = si ? 1 : 0; if (quieto) dibujar(0); } };
 }

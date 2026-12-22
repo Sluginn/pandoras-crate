@@ -100,4 +100,5 @@ El formulario debe tener dos campos ocultos, `cancion` y `artista`, puestos como
 - Solo hay un cofre: `montar()` lo mueve del inicio a la ventana de la Caja de Pandora y al revés.
 - Si el móvil va justo, baja solo la resolución y después las sombras. Con las animaciones reducidas se queda quieto.
 - La caja plana de antes sigue guardada: sale si el navegador no tiene WebGL, o con `cofre: 'plano'` en `src/config.js`. Para compararlas: `?cofre=plano`.
-- El volumen de los fragmentos es `volumen` en `src/config.js`.
+- Mientras carga se ve `public/cofre.webp`, una foto del propio cofre en la misma postura. Si cambias el cofre, repítela: `npx vite` y abre `/herramientas/cartel.html`, que la descarga.
+- `volumen` en `src/config.js` es el volumen inicial de los fragmentos. Cada persona lo cambia con el control y el navegador lo recuerda; en iPhone no sale porque Apple no deja.

@@ -1,0 +1,17 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Cartel del cofre</title>
+<script type="module">
+  // Descarga la foto del cofre que se enseña mientras carga el 3D. Guárdala en public/cofre.webp
+  import { crearCofre } from '/src/cofre.js';
+  const cofre = await crearCofre();
+  const foto = cofre.foto(1540, 700, 1.25);
+  document.body.append(foto);
+  const a = document.createElement('a');
+  a.download = 'cofre.webp';
+  a.href = foto.toDataURL('image/webp', 0.86);
+  a.id = 'bajar';
+  a.textContent = 'Descargar';
+  document.body.append(a);
+  a.click();
+</script>

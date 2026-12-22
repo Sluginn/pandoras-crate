@@ -105,9 +105,9 @@ export function crearPandora(discos, pedir) {
     dialogo.scrollTop = 0;
 
     if (!cofre && !document.documentElement.classList.contains('cofre-plano')) {
-      titulo.textContent = '';
+      titulo.textContent = 'A ver qué sale…';
       gsap.set(acciones, { autoAlpha: 0 });
-      const llego = await Promise.race([llegada, pasa(5000)]);
+      const llego = await Promise.race([llegada, pasa(12000)]);
       if (mio !== turno || !dialogo.open) return;
       if (!llego) ponerPlano();
     }
@@ -117,6 +117,7 @@ export function crearPandora(discos, pedir) {
 
   function abrirCofre() {
     cofre.montar(sitioDialogo, true);
+    sitioDialogo.classList.add('listo');
     const { linea: cofreAbre, revela } = cofre.abrir(elegida.disco);
     if (!cofreAbre) { gsap.set(acciones, { autoAlpha: 1 }); revelar(); return; }
     linea = gsap.timeline()

@@ -1,7 +1,7 @@
 import videos from './datos/videos.json';
 import { config } from './config.js';
 import { botonLike, claveCancion } from './likes.js';
-import { botonSonido, fragmento } from './sonido.js';
+import { botonSonido, controlVolumen, fragmento } from './sonido.js';
 import { dondeEscuchar, esc } from './util.js';
 
 const clave = (id, titulo) => `${id}|${titulo.trim().toLowerCase()}`;
@@ -37,5 +37,5 @@ export function opciones(disco, titulo) {
       .map(([sitio, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener">${sitio}</a>`)
       .join('')}
     ${botonLike(claveCancion(disco, titulo), titulo)}
-    ${trozo ? '<p class="cortesia">Fragmento cortesía de iTunes.</p>' : ''}`;
+    ${trozo ? `<p class="cortesia">Fragmento cortesía de iTunes.${controlVolumen()}</p>` : ''}`;
 }

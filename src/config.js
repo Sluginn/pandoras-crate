@@ -22,8 +22,8 @@ export const config = {
   // Segundos que suena cada canción. El fragmento oficial de iTunes dura 30 como mucho
   segundosFragmento: 10,
 
-  // Volumen al que suena, de 0 a 1. En iPhone solo mandan los botones de volumen
-  volumen: 0.55,
+  // Posición inicial del control de volumen, de 0 a 1. Después manda lo que elija cada persona
+  volumen: 0.4,
 
   // ID de Amazon Afiliados. Ej.: 'pandoras-21'
   // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.

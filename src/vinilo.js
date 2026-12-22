@@ -17,7 +17,7 @@ export function funda(disco, i) {
   const largo = Math.max(...disco.titulo.split(' ').map((p) => p.length));
   const cuerpo = Math.min(17, 92 / Math.max(largo, 5), disco.titulo.length > 28 ? 10.5 : 17);
   const imagen = disco.portada
-    ? `<img src="${esc(disco.portada)}" alt="" draggable="false" loading="lazy" onerror="this.remove()">`
+    ? `<img src="${esc(disco.portada)}" alt="" draggable="false" loading="lazy" fetchpriority="low" onerror="this.remove()">`
     : '';
   return `<div class="funda" style="--fondo:${fondo};--tinta:${tinta};--forma:${forma};--cuerpo:${cuerpo.toFixed(1)}cqw;--giro:${i * 47}deg">
     <i class="forma f${i % 3}"></i>

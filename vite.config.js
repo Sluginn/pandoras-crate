@@ -20,5 +20,17 @@ function revisarVideos() {
   };
 }
 
+/** El cofre 3D empieza a bajar a la vez que el resto, sin esperar a que arranque la web. */
+const adelantarCofre = {
+  name: 'adelantar-cofre',
+  transformIndexHtml: {
+    order: 'post',
+    handler(html, { bundle }) {
+      const trozo = Object.values(bundle ?? {}).find((f) => f.type === 'chunk' && f.name === 'cofre');
+      return trozo ? [{ tag: 'link', attrs: { rel: 'modulepreload', crossorigin: true, href: `./${trozo.fileName}` }, injectTo: 'head' }] : [];
+    },
+  },
+};
+
 // base relativa: funciona igual en usuario.github.io/pandoras-crate/ que en un dominio propio
-export default defineConfig({ base: './', plugins: [revisarVideos()] });
+export default defineConfig({ base: './', plugins: [revisarVideos(), adelantarCofre] });

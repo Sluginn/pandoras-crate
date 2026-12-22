@@ -54,14 +54,20 @@ header { background: #1a0509; }
 #misterio .boton { min-height: 56px; padding-inline: 32px; font-size: 19px; }
 #misterio > a { min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 4px; }
 /* Cofre en 3D. La caja plana queda de reserva: sale sin WebGL o con cofre: 'plano' */
-.cofre3d { position: relative; }
+.cofre3d { position: relative; container-type: size; }
 .cofre3d canvas { position: absolute; inset: 0; }
 #misterio .cofre3d {
-  width: min(100vw, 860px); height: clamp(260px, 50svh, 520px); margin: 0 calc(var(--margen) * -1); cursor: pointer; opacity: 0; transition: opacity .7s;
-  -webkit-tap-highlight-color: transparent; 
+  width: min(100vw, 860px); height: clamp(260px, 50svh, 520px); margin: 0 calc(var(--margen) * -1); cursor: pointer; -webkit-tap-highlight-color: transparent; 
 }
-.cofre3d canvas { mask: linear-gradient(#0000, #000 16% 86%, #0000) intersect, linear-gradient(90deg, #0000, #000 12% 88%, #0000); }
-#misterio .cofre3d.listo { opacity: 1; }
+/* El cartel es una foto del cofre: se ve desde el principio y el 3D aparece encima, en el mismo sitio.
+   1.1833 es ancho / alto del encuadre 'inicio' de cofre.js, y 1.25 el margen de la foto */
+.cartel { position: absolute; inset: 0; overflow: hidden; }
+.cartel img { position: absolute; top: 50%; left: 50%; translate: -50% -50%; max-width: none; width: auto; height: calc(min(100cqh, 100cqw / 1.1833) * 1.25); }
+.cofre3d canvas { transition: opacity .4s; }
+.cofre3d:not(.listo) canvas, .listo .cartel { opacity: 0; }
+#misterio .cartel { transition: opacity .3s .4s; }
+#pandora .cofre3d:not(.listo) .cartel { animation: inquieta 1.4s infinite; transform-origin: 50% 80%; }
+.cofre3d :is(canvas, .cartel) { mask: linear-gradient(#0000, #000 16% 86%, #0000) intersect, linear-gradient(90deg, #0000, #000 12% 88%, #0000); }
 html:not(.cofre-plano) :is(.cofre, #pandora .mueble), .cofre-plano .cofre3d { display: none; }
 .cofre { position: relative; width: var(--c); height: calc(var(--c) * .72); margin: 24px 0 16px; cursor: pointer; animation: inquieta 5s infinite; transform-origin: 50% 100%; }
 .cofre > * { position: absolute; }
@@ -371,6 +377,9 @@ summary:hover, details[open] summary { color: var(--lima); }
 .sonar.sonando::after { animation: avance var(--dura) linear forwards; }
 @keyframes avance { to { transform: scaleX(1); } }
 .opciones .cortesia { flex-basis: 100%; font-size: 14px; max-width: none; }
+.cortesia { display: flex; flex-wrap: wrap; align-items: center; justify-content: inherit; gap: 0 20px; }
+.volumen { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 650; }
+.volumen input { width: 130px; height: 44px; margin: 0; accent-color: var(--lima); cursor: pointer; }
 .espera { flex-basis: 100%; font-size: 16px; }
 summary em { font-style: normal; font-size: 14px; font-weight: 650; color: var(--rosa); white-space: nowrap; margin-left: 6px; }
 
