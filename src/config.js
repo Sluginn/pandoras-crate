@@ -13,11 +13,17 @@ export const config = {
   // ID del proyecto de Firebase, para los likes y la tier list. Vacío: no se muestran. Ej.: 'pandoras-crate-1a2b3'
   firebase: 'pandoras-crate',
 
+  // Caja de Pandora: '3d' (cofre) o 'plano' (la caja de madera de antes)
+  cofre: '3d',
+
   // Ranking de likes: 'barras' (los 10 primeros) o 'niveles' (tier list S/A/B/C)
   ranking: 'barras',
 
   // Segundos que suena cada canción. El fragmento oficial de iTunes dura 30 como mucho
   segundosFragmento: 10,
+
+  // Volumen al que suena, de 0 a 1. En iPhone solo mandan los botones de volumen
+  volumen: 0.55,
 
   // ID de Amazon Afiliados. Ej.: 'pandoras-21'
   // Al ponerlo se añade a los enlaces de Amazon y aparece el aviso obligatorio.

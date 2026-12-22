@@ -93,3 +93,11 @@ fragmento en el que empieza a sonar (de 0 a 20): cámbialo a mano y se conservar
 ## Tally
 
 El formulario debe tener dos campos ocultos, `cancion` y `artista`, puestos como respuesta por defecto de sus preguntas. Así se rellena solo al pedir una canción desde un disco.
+
+## Cofre de la Caja de Pandora
+
+- `src/cofre.js` dibuja el cofre en 3D con Three.js. Todo está hecho con código, sin modelos ni texturas externas, y se descarga aparte para no frenar la web.
+- Solo hay un cofre: `montar()` lo mueve del inicio a la ventana de la Caja de Pandora y al revés.
+- Si el móvil va justo, baja solo la resolución y después las sombras. Con las animaciones reducidas se queda quieto.
+- La caja plana de antes sigue guardada: sale si el navegador no tiene WebGL, o con `cofre: 'plano'` en `src/config.js`. Para compararlas: `?cofre=plano`.
+- El volumen de los fragmentos es `volumen` en `src/config.js`.

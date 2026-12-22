@@ -53,6 +53,16 @@ header { background: #1a0509; }
 #misterio p { font-size: 19px; }
 #misterio .boton { min-height: 56px; padding-inline: 32px; font-size: 19px; }
 #misterio > a { min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: 4px; }
+/* Cofre en 3D. La caja plana queda de reserva: sale sin WebGL o con cofre: 'plano' */
+.cofre3d { position: relative; }
+.cofre3d canvas { position: absolute; inset: 0; }
+#misterio .cofre3d {
+  width: min(100vw, 860px); height: clamp(260px, 50svh, 520px); margin: 0 calc(var(--margen) * -1); cursor: pointer; opacity: 0; transition: opacity .7s;
+  -webkit-tap-highlight-color: transparent; 
+}
+.cofre3d canvas { mask: linear-gradient(#0000, #000 16% 86%, #0000) intersect, linear-gradient(90deg, #0000, #000 12% 88%, #0000); }
+#misterio .cofre3d.listo { opacity: 1; }
+html:not(.cofre-plano) :is(.cofre, #pandora .mueble), .cofre-plano .cofre3d { display: none; }
 .cofre { position: relative; width: var(--c); height: calc(var(--c) * .72); margin: 24px 0 16px; cursor: pointer; animation: inquieta 5s infinite; transform-origin: 50% 100%; }
 .cofre > * { position: absolute; }
 .rayos { left: -45%; width: 190%; height: 150%; bottom: 60%; opacity: .16; transform-origin: 50% 100%; animation: late 5s infinite; transition: opacity .4s; }
@@ -368,12 +378,14 @@ summary em { font-style: normal; font-size: 14px; font-weight: 650; color: var(-
 #pandora {
   --s: min(58vw, 31dvh); width: 100vw; height: 100dvh; max-height: none; border-radius: 0; padding: 12px var(--margen) 24px;
 }
-#pandora[open] { display: grid; justify-items: center; align-content: safe center; gap: 24px; overflow-x: hidden; }
+#pandora[open] { display: grid; grid-auto-rows: max-content; justify-items: center; align-content: safe center; gap: 24px; overflow-x: hidden; }
 #pandora .luz { opacity: .9; }
+#pandora { background: #1a0509; }
+#pandora .cofre3d { justify-self: stretch; margin: 0 calc(var(--margen) * -1); height: max(250px, 100dvh - 440px); }
 .ventana { inset: -20% -10% calc(var(--s) * .04); overflow: hidden; }
 .sorpresa { position: absolute; left: calc(var(--s) * .22); bottom: calc(var(--s) * .16); width: var(--s); }
 .sorpresa .gira { animation: giro 1.8s linear infinite; }
-.resultado { width: 100%; min-height: 350px; align-content: start; text-align: center; display: grid; gap: 12px; }
+.resultado { width: 100%; min-height: 350px; grid-auto-rows: max-content; align-content: start; text-align: center; display: grid; gap: 12px; }
 .resultado h2 { font-size: clamp(36px, 10vw, 76px); overflow-wrap: anywhere; min-height: 1.05em; }
 .resultado .rueda { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--rosa); }
 .resultado .quien { max-width: none; }
@@ -383,6 +395,7 @@ summary em { font-style: normal; font-size: 14px; font-weight: 650; color: var(-
 @media (min-width: 900px) {
   #pandora { --s: min(34vw, 48dvh); }
   #pandora[open] { grid-template-columns: 1fr 1.1fr; align-items: center; column-gap: 5vw; }
+  #pandora .cofre3d { margin-right: -5vw; height: calc(100dvh - 48px); }
   .resultado { text-align: left; align-content: center; }
   .resultado h2 { font-size: clamp(44px, 5.6vw, 84px); }
   .resultado .opciones { justify-content: flex-start; }

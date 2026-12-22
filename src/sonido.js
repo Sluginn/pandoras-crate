@@ -74,7 +74,7 @@ export function crearSonido() {
     const queda = tope - audio.currentTime;
     if (queda <= 0) { callar(); return; }
     // Entra y sale suave
-    audio.volume = Math.min(1, Math.max(0.05, (config.segundosFragmento - queda) / 0.6), Math.max(0.05, queda / 1.2));
+    audio.volume = config.volumen * Math.min(1, Math.max(0.05, (config.segundosFragmento - queda) / 0.6), Math.max(0.05, queda / 1.2));
   });
   audio.addEventListener('ended', callar);
   document.addEventListener('visibilitychange', () => { if (document.hidden) callar(); });
