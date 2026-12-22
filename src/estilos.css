@@ -184,9 +184,9 @@ time { float: right; margin-left: 12px; }
 .nota { font-size: 15px; }
 @media (min-width: 800px) {
   #ficha-cuerpo { display: grid; grid-template-columns: 1.1fr 1fr; min-height: 600px; }
-  .escena { display: grid; align-items: center; padding: 40px 0; }
-  .grande { width: 300px; margin-left: 48px; }
-  .datos { padding: 48px 40px; align-content: center; }
+  .escena { padding: 40px 0; overflow: clip; }
+  .grande { width: 300px; margin-left: 48px; position: sticky; top: calc(min(50dvh, 320px) - 150px); }
+  .datos { padding: 48px 40px; }
   .datos h2 { padding-right: 32px; }
 }
 @media (max-width: 799px) { dialog { min-height: 100dvh; border-radius: 0; } }

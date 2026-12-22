@@ -26,10 +26,6 @@ export function crearFicha(discos) {
         <h2 id="ficha-titulo">${esc(d.titulo)}</h2>
         <p class="quien">${esc(d.artista)}</p>
         ${d.anio ? `<p>Edición en vinilo de ${esc(d.anio)}</p>` : ''}
-        ${d.caras.length > 1 ? `<div class="caras" role="group" aria-label="Cara del disco">${d.caras
-          .map((c, n) => `<button type="button" data-cara="${n}" aria-pressed="${n === 0}">Cara ${esc(c.lado)}</button>`)
-          .join('')}</div>` : ''}
-        <div id="pistas" aria-live="polite">${pistasHTML(d)}</div>
         <div class="acciones">
           ${compra ? `<a class="boton${d.agotado ? ' suave' : ''}" href="${esc(compra.url)}" target="_blank" rel="noopener${compra.afiliado ? ' sponsored' : ''}">${d.agotado ? 'Agotado en' : 'Comprar en'} ${esc(compra.tienda)}</a>` : ''}
           ${d.discogs ? `<a class="boton suave" href="${esc(d.discogs)}" target="_blank" rel="noopener">Ver en Discogs</a>` : ''}
@@ -38,6 +34,10 @@ export function crearFicha(discos) {
         ${compra ? `<p class="nota">${d.notaCompra ? `${esc(d.notaCompra)} ` : ''}${compra.afiliado
           ? 'Enlace de afiliado: si compras, gano una pequeña comisión y a ti te cuesta lo mismo.'
           : 'Enlace a una tienda externa. No gano nada si compras.'}</p>` : ''}
+        ${d.caras.length > 1 ? `<div class="caras" role="group" aria-label="Cara del disco">${d.caras
+          .map((c, n) => `<button type="button" data-cara="${n}" aria-pressed="${n === 0}">Cara ${esc(c.lado)}</button>`)
+          .join('')}</div>` : ''}
+        <div id="pistas" aria-live="polite">${pistasHTML(d)}</div>
       </div>`;
 
     cuerpo.querySelector('.caras')?.addEventListener('click', (e) => {
