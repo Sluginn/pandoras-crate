@@ -1086,6 +1086,7 @@
     ],
     "agotado": false,
     "notaCompra": null,
-    "busqueda": "Cyberpunk Edgerunners"
+    "busqueda": "Cyberpunk Edgerunners",
+    "fotoVinilo": "./discos/cyberpunk-edgerunners.jpg"
   }
 ]

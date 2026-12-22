@@ -28,8 +28,11 @@ export function funda(disco, i) {
 /** Disco: el brillo queda quieto y solo gira la galleta, como en un plato real. */
 export function vinilo(disco, i, cara = 'A') {
   const [fondo, tinta] = TINTAS[i % TINTAS.length];
+  const foto = disco.fotoVinilo
+    ? `<img src="${esc(disco.fotoVinilo)}" alt="" draggable="false" onerror="this.remove()">`
+    : '';
   return `<div class="disco" style="--fondo:${fondo};--tinta:${tinta};--vinilo:${esc(disco.colorVinilo || '#17090c')}">
-    <div class="gira"><div class="galleta"><span>${esc(disco.artista)}</span><b class="cara">${esc(cara)}</b></div></div>
+    <div class="gira"><div class="galleta"><span>${esc(disco.artista)}</span><b class="cara">${esc(cara)}</b></div>${foto}</div>
     <i class="brillo"></i>
   </div>`;
 }
