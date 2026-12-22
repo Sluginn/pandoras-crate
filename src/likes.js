@@ -13,7 +13,7 @@ const limpio = (texto) => texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 55);
 
 export const claveDisco = (disco) => `d_${disco.id}`;
-export const claveFutura = (d) => `f_${limpio(`${d.artista} ${d.titulo}`)}`;
+export const claveFutura = (d) => `f_${d.id}`;
 export const claveCancion = (disco, titulo) => {
   // Si dos títulos del mismo disco quedan iguales al limpiarlos, el segundo lleva un número
   const iguales = [...new Set(disco.caras.flatMap((c) => c.pistas).map((p) => p.titulo))]

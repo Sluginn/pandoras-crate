@@ -61,8 +61,15 @@ la versión anterior; el motivo sale en la pestaña Actions.
 
 ## Futuras compras
 
-Cada vinilo de `src/datos/deseos.json` lleva `titulo` y `artista`, y si quieres `portada` y `enlace`. Con la lista vacía,
-la sección no sale. La de recomendar vinilos tampoco, hasta poner `formularioVinilos` en `src/config.js`.
+Salen en el orden de `src/datos/deseos.json`: para reordenarlos, mueve los bloques. Cada uno lleva:
+
+- `id`: único, en minúsculas y con guiones. No lo cambies: los likes se guardan con él.
+- `titulo`, `artista` y `portada` (`"./deseos/id.jpg"`).
+- `estado`: `disponible`, `preventa`, `agotado`, `no-existe`, `no-encontrado` o `null` si está sin mirar.
+- `tiendas`: lista de `{ "nombre", "enlace", "precio" }`. En Amazon el precio no se muestra.
+- `nota` (opcional): un detalle corto.
+
+La fecha de la última comprobación está en `index.html`. Con la lista vacía, la sección no sale. La de recomendar vinilos tampoco, hasta poner `formularioVinilos` en `src/config.js`.
 
 ## Likes y tier list
 

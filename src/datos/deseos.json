@@ -1,1 +1,162 @@
-[]
+[
+  {
+    "id": "un-verano-sin-ti",
+    "titulo": "Un Verano Sin Ti",
+    "artista": "Bad Bunny",
+    "portada": "./deseos/un-verano-sin-ti.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "tres-creus",
+    "titulo": "TRES CREUS",
+    "artista": "Hoke",
+    "portada": "./deseos/tres-creus.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "sayonara",
+    "titulo": "SAYONARA",
+    "artista": "Álvaro Díaz",
+    "portada": "./deseos/sayonara.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "yhlqmdlg",
+    "titulo": "YHLQMDLG",
+    "artista": "Bad Bunny",
+    "portada": "./deseos/yhlqmdlg.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "timelezz",
+    "titulo": "Timelezz",
+    "artista": "Jhayco",
+    "portada": "./deseos/timelezz.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "el-madrileno",
+    "titulo": "El Madrileño",
+    "artista": "C. Tangana",
+    "portada": "./deseos/el-madrileno.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "x-100pre",
+    "titulo": "X 100PRE",
+    "artista": "Bad Bunny",
+    "portada": "./deseos/x-100pre.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "primera-musa",
+    "titulo": "PRIMERA MUSA",
+    "artista": "Omar Courtz",
+    "portada": "./deseos/primera-musa.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "el-baifo",
+    "titulo": "EL BAIFO",
+    "artista": "Quevedo",
+    "portada": "./deseos/el-baifo.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "nadie-sabe-lo-que-va-a-pasar-manana",
+    "titulo": "nadie sabe lo que va a pasar mañana",
+    "artista": "Bad Bunny",
+    "portada": "./deseos/nadie-sabe-lo-que-va-a-pasar-manana.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "data",
+    "titulo": "DATA",
+    "artista": "Tainy",
+    "portada": "./deseos/data.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "los-de-la-nueva-era",
+    "titulo": "LOS DE LA NUEVA ERA",
+    "artista": "Raul Clyde y Sergi El Combo",
+    "portada": "./deseos/los-de-la-nueva-era.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "oasis",
+    "titulo": "OASIS",
+    "artista": "J Balvin y Bad Bunny",
+    "portada": "./deseos/oasis.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "omakase",
+    "titulo": "OMAKASE",
+    "artista": "Álvaro Díaz",
+    "portada": "./deseos/omakase.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "debi-tirar-mas-fotos",
+    "titulo": "DeBÍ TiRAR MáS FOToS",
+    "artista": "Bad Bunny",
+    "portada": "./deseos/debi-tirar-mas-fotos.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "famouz",
+    "titulo": "Famouz",
+    "artista": "Jhayco",
+    "portada": "./deseos/famouz.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "gta-vi-the-album",
+    "titulo": "Grand Theft Auto VI: The Album",
+    "artista": "Varios artistas",
+    "portada": "./deseos/gta-vi-the-album.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "las-que-no-iban-a-salir",
+    "titulo": "LAS QUE NO IBAN A SALIR",
+    "artista": "Bad Bunny",
+    "portada": "./deseos/las-que-no-iban-a-salir.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "por-si-manana-no-estoy",
+    "titulo": "POR SI MAÑANA NO ESTOY",
+    "artista": "Omar Courtz",
+    "portada": "./deseos/por-si-manana-no-estoy.jpg",
+    "estado": null,
+    "tiendas": []
+  },
+  {
+    "id": "el-ultimo-tour-del-mundo",
+    "titulo": "EL ÚLTIMO TOUR DEL MUNDO",
+    "artista": "Bad Bunny",
+    "portada": "./deseos/el-ultimo-tour-del-mundo.jpg",
+    "estado": null,
+    "tiendas": []
+  }
+]
